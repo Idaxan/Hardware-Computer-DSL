@@ -1,0 +1,50 @@
+(* Computer Hardware DSL — Phase 3 Approved Structural + Expression Grammar *)
+(* EBNF specification, frozen 2026-11-17. Token classes: Identifier, String, Number. *)
+(* Identifiers and registered units are checked by the lexer and semantic validator. *)
+
+Program = { TopLevelDeclaration } ;
+TopLevelDeclaration = Ruleset | ComputerModel ;
+
+ComputerModel = ModelType, String, "{", { ModelItem }, "}" ;
+ModelType = "Desktop" | "Laptop" | "Server" ;
+ModelItem = Component | ConfigGroup | ConstraintsBlock ;
+
+Component = Identifier, Identifier, "{", { Property }, "}" ;
+Property = Identifier, ":", Value ;
+
+ConfigGroup = "Config", Identifier, "{", { ConfigItem }, "}" ;
+ConfigItem = Property | ConfigOption ;
+ConfigOption = Identifier, "{", { Property }, "}" ;
+
+Ruleset = "Ruleset", Identifier, "{", { RequireRule }, "}" ;
+ConstraintsBlock = "Constraints", "{", { ConstraintItem }, "}" ;
+ConstraintItem = RequireRule | ApplyRule ;
+RequireRule = "require", Expression, "else", String ;
+ApplyRule = "apply", Identifier ;
+
+Value = String | Number, [ Unit ] | Boolean | Null | Array | Object ;
+Array = "[", [ Value, { ",", Value } ], "]" ;
+Object = "{", [ ObjectProperty, { ",", ObjectProperty } ], "}" ;
+ObjectProperty = ( Identifier | String ), ":", Value ;
+Boolean = "true" | "false" ;
+Null = "null" ;
+Unit = Identifier ;
+
+Reference = Identifier, ".", Identifier, { ".", Identifier } ;
+
+Expression = ComparisonExpression ;
+ComparisonExpression = AdditiveExpression,
+                       [ ComparisonOperator, AdditiveExpression ] ;
+ComparisonOperator = "==" | "!=" | "<" | "<=" | ">" | ">="
+                   | "contains" | "in" ;
+AdditiveExpression = MultiplicativeExpression,
+                     { ( "+" | "-" ), MultiplicativeExpression } ;
+MultiplicativeExpression = UnaryExpression,
+                           { ( "*" | "/" ), UnaryExpression } ;
+UnaryExpression = { "+" | "-" }, PrimaryExpression ;
+PrimaryExpression = Literal | Reference | "(", Expression, ")" ;
+Literal = String | Number, [ Unit ] | Boolean | Null | Array ;
+
+(* Semantic validation is separate from syntax. Examples: no empty rulesets,
+   no empty configuration groups, valid registered unit, valid catalog ID,
+   no duplicate identifiers, minSelections/maxSelections, Quantity > 0. *)
