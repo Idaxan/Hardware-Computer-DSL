@@ -1,0 +1,3 @@
+# Optional MongoDB adapter dependencies verified in the project environments.
+pymongo==4.20.0
+dnspython==2.9.2

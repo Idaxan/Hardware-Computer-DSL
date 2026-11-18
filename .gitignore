@@ -1,4 +1,8 @@
 .venv/
+.venv311/
+.review-build/
+build/
+tmp/pdfs/
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -7,3 +11,6 @@ coverage.xml
 *.egg-info/
 .env
 .codex/
+step_4_*_review.zip
+hardware_dsl_documentation.zip
+phase4_checkpoint.zip

@@ -1,0 +1,496 @@
+{
+  "schema_version": 1,
+  "categories": [
+    {
+      "name": "CPU",
+      "description": "Synthetic starter examples; not vendor-verified products."
+    },
+    {
+      "name": "RAM",
+      "description": "Synthetic starter examples; not vendor-verified products."
+    },
+    {
+      "name": "SSD",
+      "description": "Synthetic starter examples; not vendor-verified products."
+    },
+    {
+      "name": "HDD",
+      "description": "Synthetic starter examples; not vendor-verified products."
+    },
+    {
+      "name": "GPU",
+      "description": "Synthetic starter examples; not vendor-verified products."
+    },
+    {
+      "name": "Fan",
+      "description": "Synthetic starter examples; not vendor-verified products."
+    },
+    {
+      "name": "Motherboard",
+      "description": "Synthetic starter examples; not vendor-verified products."
+    },
+    {
+      "name": "PSU",
+      "description": "Synthetic starter examples; not vendor-verified products."
+    },
+    {
+      "name": "Chassis",
+      "description": "Synthetic starter examples; not vendor-verified products."
+    }
+  ],
+  "models": [
+    {
+      "id": "sample-cpu-a6",
+      "name": "SAMPLE CPU a6",
+      "category": "CPU",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Socket": "SampleSocketA",
+        "Architecture": "Sample64",
+        "CoreCount": 6,
+        "TDP": {
+          "value": 65,
+          "unit": "W"
+        },
+        "IntegratedGraphics": true
+      }
+    },
+    {
+      "id": "sample-cpu-a12",
+      "name": "SAMPLE CPU a12",
+      "category": "CPU",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Socket": "SampleSocketA",
+        "Architecture": "Sample64",
+        "CoreCount": 12,
+        "TDP": {
+          "value": 120,
+          "unit": "W"
+        },
+        "IntegratedGraphics": false
+      }
+    },
+    {
+      "id": "sample-cpu-b8",
+      "name": "SAMPLE CPU b8",
+      "category": "CPU",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Socket": "SampleSocketB",
+        "Architecture": "Sample64",
+        "CoreCount": 8,
+        "TDP": {
+          "value": 90,
+          "unit": "W"
+        },
+        "IntegratedGraphics": true
+      }
+    },
+    {
+      "id": "sample-ram-ddr4-16",
+      "name": "SAMPLE RAM ddr4-16",
+      "category": "RAM",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Standards": [
+          "DDR4"
+        ],
+        "Capacity": {
+          "value": 16,
+          "unit": "GB"
+        },
+        "FormFactor": "DIMM",
+        "Frequency": {
+          "value": 1600,
+          "unit": "MHz"
+        }
+      }
+    },
+    {
+      "id": "sample-ram-ddr5-32",
+      "name": "SAMPLE RAM ddr5-32",
+      "category": "RAM",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Standards": [
+          "DDR5"
+        ],
+        "Capacity": {
+          "value": 32,
+          "unit": "GB"
+        },
+        "FormFactor": "DIMM",
+        "Frequency": {
+          "value": 2400,
+          "unit": "MHz"
+        }
+      }
+    },
+    {
+      "id": "sample-ram-ddr5-mobile-16",
+      "name": "SAMPLE RAM ddr5-mobile-16",
+      "category": "RAM",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Standards": [
+          "DDR5"
+        ],
+        "Capacity": {
+          "value": 16,
+          "unit": "GB"
+        },
+        "FormFactor": "SODIMM",
+        "Frequency": {
+          "value": 2400,
+          "unit": "MHz"
+        }
+      }
+    },
+    {
+      "id": "sample-ssd-nvme-500",
+      "name": "SAMPLE SSD nvme-500",
+      "category": "SSD",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Interface": "NVMe",
+        "Capacity": {
+          "value": 500,
+          "unit": "GB"
+        },
+        "FormFactor": "M.2-2280"
+      }
+    },
+    {
+      "id": "sample-ssd-nvme-1000",
+      "name": "SAMPLE SSD nvme-1000",
+      "category": "SSD",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Interface": "NVMe",
+        "Capacity": {
+          "value": 1000,
+          "unit": "GB"
+        },
+        "FormFactor": "M.2-2280"
+      }
+    },
+    {
+      "id": "sample-ssd-sata-2000",
+      "name": "SAMPLE SSD sata-2000",
+      "category": "SSD",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Interface": "SATA",
+        "Capacity": {
+          "value": 2000,
+          "unit": "GB"
+        },
+        "FormFactor": "2.5-inch"
+      }
+    },
+    {
+      "id": "sample-hdd-sata-1000",
+      "name": "SAMPLE HDD sata-1000",
+      "category": "HDD",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Interface": "SATA",
+        "Capacity": {
+          "value": 1000,
+          "unit": "GB"
+        },
+        "FormFactor": "3.5-inch"
+      }
+    },
+    {
+      "id": "sample-hdd-sata-2000",
+      "name": "SAMPLE HDD sata-2000",
+      "category": "HDD",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Interface": "SATA",
+        "Capacity": {
+          "value": 2000,
+          "unit": "GB"
+        },
+        "FormFactor": "3.5-inch"
+      }
+    },
+    {
+      "id": "sample-hdd-sata-4000",
+      "name": "SAMPLE HDD sata-4000",
+      "category": "HDD",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Interface": "SATA",
+        "Capacity": {
+          "value": 4000,
+          "unit": "GB"
+        },
+        "FormFactor": "3.5-inch"
+      }
+    },
+    {
+      "id": "sample-gpu-compact-6",
+      "name": "SAMPLE GPU compact-6",
+      "category": "GPU",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "GPUType": "discrete",
+        "VRAM": {
+          "value": 6,
+          "unit": "GB"
+        },
+        "TDP": {
+          "value": 100,
+          "unit": "W"
+        },
+        "Length_mm": {
+          "value": 190,
+          "unit": "mm"
+        }
+      }
+    },
+    {
+      "id": "sample-gpu-standard-12",
+      "name": "SAMPLE GPU standard-12",
+      "category": "GPU",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "GPUType": "discrete",
+        "VRAM": {
+          "value": 12,
+          "unit": "GB"
+        },
+        "TDP": {
+          "value": 220,
+          "unit": "W"
+        },
+        "Length_mm": {
+          "value": 280,
+          "unit": "mm"
+        }
+      }
+    },
+    {
+      "id": "sample-gpu-large-24",
+      "name": "SAMPLE GPU large-24",
+      "category": "GPU",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "GPUType": "discrete",
+        "VRAM": {
+          "value": 24,
+          "unit": "GB"
+        },
+        "TDP": {
+          "value": 350,
+          "unit": "W"
+        },
+        "Length_mm": {
+          "value": 340,
+          "unit": "mm"
+        }
+      }
+    },
+    {
+      "id": "sample-fan-80",
+      "name": "SAMPLE Fan 80",
+      "category": "Fan",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Size": {
+          "value": 80,
+          "unit": "mm"
+        },
+        "PowerDraw": {
+          "value": 2,
+          "unit": "W"
+        },
+        "Speed": {
+          "value": 2000,
+          "unit": "rpm"
+        }
+      }
+    },
+    {
+      "id": "sample-fan-120",
+      "name": "SAMPLE Fan 120",
+      "category": "Fan",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Size": {
+          "value": 120,
+          "unit": "mm"
+        },
+        "PowerDraw": {
+          "value": 3,
+          "unit": "W"
+        },
+        "Speed": {
+          "value": 1500,
+          "unit": "rpm"
+        }
+      }
+    },
+    {
+      "id": "sample-fan-140",
+      "name": "SAMPLE Fan 140",
+      "category": "Fan",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Size": {
+          "value": 140,
+          "unit": "mm"
+        },
+        "PowerDraw": {
+          "value": 4,
+          "unit": "W"
+        },
+        "Speed": {
+          "value": 1200,
+          "unit": "rpm"
+        }
+      }
+    },
+    {
+      "id": "sample-motherboard-a-ddr5",
+      "name": "SAMPLE Motherboard a-ddr5",
+      "category": "Motherboard",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Socket": "SampleSocketA",
+        "FormFactor": "ATX",
+        "RAM_Type": "DDR5",
+        "RAM_FormFactor": "DIMM",
+        "RAMSlots": 4,
+        "StorageInterfaces": [
+          "NVMe",
+          "SATA"
+        ]
+      }
+    },
+    {
+      "id": "sample-motherboard-b-ddr4",
+      "name": "SAMPLE Motherboard b-ddr4",
+      "category": "Motherboard",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Socket": "SampleSocketB",
+        "FormFactor": "MicroATX",
+        "RAM_Type": "DDR4",
+        "RAM_FormFactor": "DIMM",
+        "RAMSlots": 2,
+        "StorageInterfaces": [
+          "NVMe",
+          "SATA"
+        ]
+      }
+    },
+    {
+      "id": "sample-motherboard-a-mobile",
+      "name": "SAMPLE Motherboard a-mobile",
+      "category": "Motherboard",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Socket": "SampleSocketA",
+        "FormFactor": "SampleLaptopBoard",
+        "RAM_Type": "DDR5",
+        "RAM_FormFactor": "SODIMM",
+        "RAMSlots": 2,
+        "StorageInterfaces": [
+          "NVMe",
+          "SATA"
+        ]
+      }
+    },
+    {
+      "id": "sample-psu-450",
+      "name": "SAMPLE PSU 450",
+      "category": "PSU",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Wattage": {
+          "value": 450,
+          "unit": "W"
+        },
+        "FormFactor": "ATX"
+      }
+    },
+    {
+      "id": "sample-psu-650",
+      "name": "SAMPLE PSU 650",
+      "category": "PSU",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Wattage": {
+          "value": 650,
+          "unit": "W"
+        },
+        "FormFactor": "ATX"
+      }
+    },
+    {
+      "id": "sample-psu-850",
+      "name": "SAMPLE PSU 850",
+      "category": "PSU",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "Wattage": {
+          "value": 850,
+          "unit": "W"
+        },
+        "FormFactor": "ATX"
+      }
+    },
+    {
+      "id": "sample-chassis-compact",
+      "name": "SAMPLE Chassis compact",
+      "category": "Chassis",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "SupportedFormFactors": [
+          "MicroATX"
+        ],
+        "MaxGPU_mm": {
+          "value": 230,
+          "unit": "mm"
+        }
+      }
+    },
+    {
+      "id": "sample-chassis-tower",
+      "name": "SAMPLE Chassis tower",
+      "category": "Chassis",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "SupportedFormFactors": [
+          "ATX",
+          "MicroATX"
+        ],
+        "MaxGPU_mm": {
+          "value": 320,
+          "unit": "mm"
+        }
+      }
+    },
+    {
+      "id": "sample-chassis-large",
+      "name": "SAMPLE Chassis large",
+      "category": "Chassis",
+      "manufacturer": "Fictional Sample Hardware",
+      "specifications": {
+        "SupportedFormFactors": [
+          "E-ATX",
+          "ATX",
+          "MicroATX"
+        ],
+        "MaxGPU_mm": {
+          "value": 400,
+          "unit": "mm"
+        }
+      }
+    }
+  ]
+}

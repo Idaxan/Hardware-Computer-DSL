@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "categories": [
+    {
+      "name": "CPU"
+    },
+    {
+      "name": "GPU"
+    },
+    {
+      "name": "Motherboard"
+    },
+    {
+      "name": "Chassis"
+    },
+    {
+      "name": "PSU"
+    },
+    {
+      "name": "RAM"
+    }
+  ],
+  "models": []
+}

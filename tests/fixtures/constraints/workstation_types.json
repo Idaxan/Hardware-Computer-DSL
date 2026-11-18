@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "units": [
+    {
+      "symbol": "W",
+      "dimension": "power",
+      "factor": "1"
+    },
+    {
+      "symbol": "kW",
+      "dimension": "power",
+      "factor": "1000"
+    },
+    {
+      "symbol": "mm",
+      "dimension": "length",
+      "factor": "1"
+    },
+    {
+      "symbol": "cm",
+      "dimension": "length",
+      "factor": "10"
+    }
+  ],
+  "canonical": {
+    "power": "W",
+    "length": "mm"
+  },
+  "categories": {
+    "CPU": {
+      "Brand": {
+        "type": {
+          "kind": "string"
+        }
+      },
+      "Socket": {
+        "type": {
+          "kind": "string"
+        }
+      },
+      "TDP": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "power"
+        }
+      }
+    },
+    "GPU": {
+      "Length_mm": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "length"
+        }
+      },
+      "TDP": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "power"
+        }
+      }
+    },
+    "Motherboard": {
+      "Socket": {
+        "type": {
+          "kind": "string"
+        }
+      },
+      "FormFactor": {
+        "type": {
+          "kind": "string"
+        }
+      },
+      "RAM_Type": {
+        "type": {
+          "kind": "string"
+        }
+      }
+    },
+    "Chassis": {
+      "Brand": {
+        "type": {
+          "kind": "string"
+        }
+      },
+      "SupportedFormFactors": {
+        "type": {
+          "kind": "array",
+          "element": {
+            "kind": "string"
+          }
+        }
+      },
+      "MaxGPU_mm": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "length"
+        }
+      }
+    },
+    "PSU": {
+      "Brand": {
+        "type": {
+          "kind": "string"
+        }
+      },
+      "Wattage": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "power"
+        }
+      }
+    },
+    "RAM": {
+      "Standards": {
+        "type": {
+          "kind": "array",
+          "element": {
+            "kind": "string"
+          }
+        }
+      }
+    }
+  }
+}

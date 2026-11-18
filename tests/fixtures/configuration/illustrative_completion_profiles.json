@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "name": "illustrative-desktop",
+      "model_type": "Desktop",
+      "minimum_counts": {"Motherboard": 1, "CPU": 1, "RAM": 1, "SSD": 1},
+      "capabilities": [{"name": "graphics", "alternatives": [
+        {"category": "GPU"},
+        {"category": "CPU", "property": ["IntegratedGraphics"], "equals": true}
+      ]}]
+    },
+    {
+      "name": "illustrative-laptop",
+      "model_type": "Laptop",
+      "minimum_counts": {"Motherboard": 1, "CPU": 1, "RAM": 1, "SSD": 1},
+      "capabilities": [{"name": "graphics", "alternatives": [
+        {"category": "GPU"},
+        {"category": "CPU", "property": ["IntegratedGraphics"], "equals": true}
+      ]}]
+    }
+  ]
+}

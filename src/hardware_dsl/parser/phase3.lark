@@ -1,0 +1,70 @@
+// Translation of frozen phase3.ebnf/phase3.cfg; lexical adapters approved for 4.2.
+program: declaration*
+?declaration: ruleset | computer_model
+computer_model: model_type STRING LBRACE model_item* RBRACE
+model_type: DESKTOP | LAPTOP | SERVER
+?model_item: component | config_group | constraints_block
+component: IDENTIFIER IDENTIFIER LBRACE property* RBRACE
+property: PROPERTY_NAME COLON value
+config_group: CONFIG IDENTIFIER LBRACE config_item* RBRACE
+?config_item: property | config_option
+config_option: IDENTIFIER LBRACE property* RBRACE
+ruleset: RULESET IDENTIFIER LBRACE require_rule* RBRACE
+constraints_block: CONSTRAINTS LBRACE constraint_item* RBRACE
+?constraint_item: require_rule | apply_rule
+require_rule: REQUIRE expression ELSE STRING
+apply_rule: APPLY IDENTIFIER
+?value: string | value_quantity | boolean | null | array | object
+value_quantity: value_number unit?
+value_number: (PLUS | MINUS)? UNSIGNED_NUMBER
+array: LBRACKET (value (COMMA value)*)? RBRACKET
+object: LBRACE (object_property (COMMA object_property)*)? RBRACE
+object_property: (PROPERTY_NAME | STRING) COLON value
+boolean: TRUE | FALSE
+null: NULL
+string: STRING
+unit: IDENTIFIER
+reference: IDENTIFIER DOT IDENTIFIER (DOT IDENTIFIER)*
+?expression: comparison_expression
+comparison_expression: additive_expression (comparison_operator additive_expression)?
+comparison_operator: EQ | NE | LT | LE | GT | GE | CONTAINS | IN
+additive_expression: multiplicative_expression ((PLUS | MINUS) multiplicative_expression)*
+multiplicative_expression: unary_expression ((STAR | SLASH) unary_expression)*
+unary_expression: (PLUS | MINUS)* primary_expression
+?primary_expression: literal | reference | grouped_expression
+grouped_expression: LPAR expression RPAR
+?literal: string | expression_quantity | boolean | null | array
+expression_quantity: UNSIGNED_NUMBER unit?
+
+%declare PROPERTY_NAME DESKTOP LAPTOP SERVER CONFIG CONSTRAINTS RULESET
+%declare REQUIRE ELSE APPLY CONTAINS IN TRUE FALSE NULL
+IDENTIFIER: /[A-Za-z_][A-Za-z0-9_]*/
+UNSIGNED_NUMBER: /[0-9]+(?:\.[0-9]+)?/
+STRING: /"(?:[^"\\]|\\[\s\S])*"/
+UNTERMINATED_STRING: /"(?:[^"\\]|\\[\s\S])*\\?\Z/
+UNTERMINATED_COMMENT.3: /\/\*(?:(?!\*\/)[\s\S])*\Z/
+BLOCK_COMMENT.2: /\/\*(?:(?!\*\/)[\s\S])*\*\//
+LINE_COMMENT.2: /\/\/[^\r\n]*/
+WS: /[ \t\r\n\f]+/
+%ignore WS
+%ignore BLOCK_COMMENT
+%ignore LINE_COMMENT
+LBRACE: "{"
+RBRACE: "}"
+LBRACKET: "["
+RBRACKET: "]"
+LPAR: "("
+RPAR: ")"
+COLON: ":"
+COMMA: ","
+DOT: "."
+PLUS: "+"
+MINUS: "-"
+STAR: "*"
+SLASH: "/"
+EQ: "=="
+NE: "!="
+LE: "<="
+GE: ">="
+LT: "<"
+GT: ">"

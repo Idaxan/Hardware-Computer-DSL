@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "units": [
+    {"symbol": "W", "dimension": "power", "factor": "1"},
+    {"symbol": "kW", "dimension": "power", "factor": "1000"},
+    {"symbol": "mm", "dimension": "length", "factor": "1"},
+    {"symbol": "cm", "dimension": "length", "factor": "10"},
+    {"symbol": "B", "dimension": "capacity", "factor": "1"},
+    {"symbol": "GB", "dimension": "capacity", "factor": "1000000000"},
+    {"symbol": "GiB", "dimension": "capacity", "factor": "1073741824"}
+  ],
+  "canonical": {"power": "W", "length": "mm", "capacity": "B"},
+  "categories": {
+    "CPU": {
+      "Socket": {"type": {"kind": "string"}},
+      "TDP": {"type": {"kind": "quantity", "dimension": "power"}, "infer_unit": true},
+      "Price": {"type": {"kind": "decimal"}},
+      "CoreCount": {"type": {"kind": "integer"}},
+      "Enabled": {"type": {"kind": "boolean"}},
+      "Label": {"type": {"kind": "string", "nullable": true}},
+      "Tags": {"type": {"kind": "array", "element": {"kind": "string"}}},
+      "Details": {"type": {"kind": "object", "properties": {
+        "Revision": {"type": {"kind": "integer"}, "required": true}
+      }}}
+    },
+    "RAM": {
+      "Capacity": {"type": {"kind": "quantity", "dimension": "capacity"}},
+      "Standards": {"type": {"kind": "array", "element": {"kind": "string"}}}
+    },
+    "GPU": {
+      "TDP": {"type": {"kind": "quantity", "dimension": "power"}},
+      "Length_mm": {"type": {"kind": "quantity", "dimension": "length"}}
+    },
+    "Accelerator": {"Lanes": {"type": {"kind": "integer"}}}
+  }
+}

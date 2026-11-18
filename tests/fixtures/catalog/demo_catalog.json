@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "categories": [
+    {"name": "CPU"},
+    {"name": "RAM"},
+    {"name": "GPU"},
+    {"name": "Accelerator", "description": "Synthetic extensible-category example"}
+  ],
+  "models": [
+    {"id": "cpu-demo", "name": "Example CPU", "category": "CPU", "manufacturer": "Example Vendor",
+     "specifications": {"Socket": "ExampleSocket", "TDP": {"value": 120, "unit": "W"}, "Price": 100.25}},
+    {"id": "ram-demo", "name": "Example memory", "category": "RAM",
+     "specifications": {"Capacity": {"value": 16, "unit": "GB"}, "Standards": ["ExampleDDR"]}},
+    {"id": "accelerator-demo", "name": "Example accelerator", "category": "Accelerator",
+     "specifications": {"Lanes": 8}}
+  ]
+}
