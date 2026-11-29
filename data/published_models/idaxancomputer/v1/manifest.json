@@ -1,0 +1,361 @@
+{
+  "id": "idaxancomputer",
+  "version": 1,
+  "computer": "IdaxanComputer",
+  "catalogId": "real-json",
+  "catalogRevision": "real-hardware-v1",
+  "catalogSnapshot": "98d9e0865085fce83b09db2dce4b69aae5bacf63ae413ce80ba7c6e7ac2214c1",
+  "typeProfileId": "real-types",
+  "completionProfileId": null,
+  "mode": "draft",
+  "exampleSelections": {
+    "MemoryChoise": [
+      "Basic8"
+    ]
+  },
+  "publicationCheck": {
+    "status": "passed",
+    "mode": "draft",
+    "computer": "IdaxanComputer",
+    "catalogId": "publication-catalog",
+    "catalogRevision": "real-hardware-v1",
+    "typeProfileId": "publication-types",
+    "completionProfileId": null,
+    "completion": {
+      "status": "profile_missing",
+      "profile_name": null,
+      "missing": []
+    },
+    "constraintsEvaluated": true,
+    "diagnostics": [],
+    "stage": "constraints",
+    "instances": [
+      {
+        "name": "MainCPU",
+        "category": "CPU",
+        "catalogModelId": "amd-ryzen-7600"
+      },
+      {
+        "name": "Board",
+        "category": "Motherboard",
+        "catalogModelId": "msi-pro-b650-p-wifi"
+      },
+      {
+        "name": "SystemDisk",
+        "category": "SSD",
+        "catalogModelId": "samsung-990-pro-1tb"
+      },
+      {
+        "name": "ArchiveDisk",
+        "category": "HDD",
+        "catalogModelId": "seagate-st1000dm010"
+      },
+      {
+        "name": "Graphics",
+        "category": "GPU",
+        "catalogModelId": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc"
+      },
+      {
+        "name": "caseFan",
+        "category": "Fan",
+        "catalogModelId": "noctua-nf-a12x25-pwm"
+      },
+      {
+        "name": "supply",
+        "category": "PSU",
+        "catalogModelId": "corsair-cp-9020233"
+      },
+      {
+        "name": "case",
+        "category": "Chassis",
+        "catalogModelId": "fractal-pop-air-rgb-black-tg"
+      },
+      {
+        "name": "Memory_1",
+        "category": "RAM",
+        "catalogModelId": "kingston-kvr48u40bs6-8"
+      }
+    ],
+    "selected": [
+      {
+        "group": "MemoryChoise",
+        "option": "Basic8"
+      }
+    ],
+    "requirements": [
+      {
+        "occurrence": 1,
+        "status": "passed",
+        "message": null,
+        "ruleset": "DesktopChecks",
+        "span": {
+          "source_id": "idaxancomputer/v1/model.dsl",
+          "start": {
+            "offset": 28,
+            "line": 2,
+            "column": 5
+          },
+          "end": {
+            "offset": 111,
+            "line": 2,
+            "column": 88
+          }
+        },
+        "applicationSpan": {
+          "source_id": "idaxancomputer/v1/model.dsl",
+          "start": {
+            "offset": 1598,
+            "line": 52,
+            "column": 9
+          },
+          "end": {
+            "offset": 1617,
+            "line": 52,
+            "column": 28
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Board",
+            "category": "Motherboard",
+            "catalogModelId": "msi-pro-b650-p-wifi",
+            "span": {
+              "source_id": "idaxancomputer/v1/model.dsl",
+              "start": {
+                "offset": 507,
+                "line": 11,
+                "column": 5
+              },
+              "end": {
+                "offset": 572,
+                "line": 13,
+                "column": 6
+              }
+            }
+          },
+          {
+            "name": "MainCPU",
+            "category": "CPU",
+            "catalogModelId": "amd-ryzen-7600",
+            "span": {
+              "source_id": "idaxancomputer/v1/model.dsl",
+              "start": {
+                "offset": 448,
+                "line": 8,
+                "column": 5
+              },
+              "end": {
+                "offset": 502,
+                "line": 10,
+                "column": 6
+              }
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 2,
+        "status": "passed",
+        "message": null,
+        "ruleset": "DesktopChecks",
+        "span": {
+          "source_id": "idaxancomputer/v1/model.dsl",
+          "start": {
+            "offset": 116,
+            "line": 3,
+            "column": 5
+          },
+          "end": {
+            "offset": 231,
+            "line": 3,
+            "column": 120
+          }
+        },
+        "applicationSpan": {
+          "source_id": "idaxancomputer/v1/model.dsl",
+          "start": {
+            "offset": 1598,
+            "line": 52,
+            "column": 9
+          },
+          "end": {
+            "offset": 1617,
+            "line": 52,
+            "column": 28
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Board",
+            "category": "Motherboard",
+            "catalogModelId": "msi-pro-b650-p-wifi",
+            "span": {
+              "source_id": "idaxancomputer/v1/model.dsl",
+              "start": {
+                "offset": 507,
+                "line": 11,
+                "column": 5
+              },
+              "end": {
+                "offset": 572,
+                "line": 13,
+                "column": 6
+              }
+            }
+          },
+          {
+            "name": "Memory_1",
+            "category": "RAM",
+            "catalogModelId": "kingston-kvr48u40bs6-8",
+            "span": {
+              "source_id": "idaxancomputer/v1/model.dsl",
+              "start": {
+                "offset": 1132,
+                "line": 37,
+                "column": 17
+              },
+              "end": {
+                "offset": 1209,
+                "line": 37,
+                "column": 94
+              }
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 3,
+        "status": "passed",
+        "message": null,
+        "ruleset": "DesktopChecks",
+        "span": {
+          "source_id": "idaxancomputer/v1/model.dsl",
+          "start": {
+            "offset": 236,
+            "line": 4,
+            "column": 5
+          },
+          "end": {
+            "offset": 323,
+            "line": 4,
+            "column": 92
+          }
+        },
+        "applicationSpan": {
+          "source_id": "idaxancomputer/v1/model.dsl",
+          "start": {
+            "offset": 1598,
+            "line": 52,
+            "column": 9
+          },
+          "end": {
+            "offset": 1617,
+            "line": 52,
+            "column": 28
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Graphics",
+            "category": "GPU",
+            "catalogModelId": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc",
+            "span": {
+              "source_id": "idaxancomputer/v1/model.dsl",
+              "start": {
+                "offset": 712,
+                "line": 20,
+                "column": 5
+              },
+              "end": {
+                "offset": 795,
+                "line": 22,
+                "column": 6
+              }
+            }
+          },
+          {
+            "name": "case",
+            "category": "Chassis",
+            "catalogModelId": "fractal-pop-air-rgb-black-tg",
+            "span": {
+              "source_id": "idaxancomputer/v1/model.dsl",
+              "start": {
+                "offset": 927,
+                "line": 29,
+                "column": 5
+              },
+              "end": {
+                "offset": 996,
+                "line": 31,
+                "column": 6
+              }
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 4,
+        "status": "passed",
+        "message": null,
+        "ruleset": "DesktopChecks",
+        "span": {
+          "source_id": "idaxancomputer/v1/model.dsl",
+          "start": {
+            "offset": 328,
+            "line": 5,
+            "column": 5
+          },
+          "end": {
+            "offset": 414,
+            "line": 5,
+            "column": 91
+          }
+        },
+        "applicationSpan": {
+          "source_id": "idaxancomputer/v1/model.dsl",
+          "start": {
+            "offset": 1598,
+            "line": 52,
+            "column": 9
+          },
+          "end": {
+            "offset": 1617,
+            "line": 52,
+            "column": 28
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Memory_1",
+            "category": "RAM",
+            "catalogModelId": "kingston-kvr48u40bs6-8",
+            "span": {
+              "source_id": "idaxancomputer/v1/model.dsl",
+              "start": {
+                "offset": 1132,
+                "line": 37,
+                "column": 17
+              },
+              "end": {
+                "offset": 1209,
+                "line": 37,
+                "column": 94
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "sha256": {
+    "model.dsl": "3f66d8f94f8d48fc6cd1a439cd069c322a6d3ecc281e2ec787bc4c4395d61268",
+    "catalog.json": "98d9e0865085fce83b09db2dce4b69aae5bacf63ae413ce80ba7c6e7ac2214c1",
+    "types.json": "873fe79117be0762d986026caed78d541ee97bd999e9bd97dd4b9171917f1322",
+    "backend.json": "ea50688d9e03589572c615e3e41e1119b1b6c1f9a18ad0faf4eda3e98e631e96",
+    "definition.json": "7ae5061e1bf7e95c8f5308e0a42c342a4f2e7113f30d1ba3befe21b35827d3e4"
+  }
+}

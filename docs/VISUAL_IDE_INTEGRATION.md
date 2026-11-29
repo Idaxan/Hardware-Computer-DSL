@@ -1,8 +1,24 @@
 # Visual DSL IDE integration proposal
 
-**PROPOSED — AWAITING APPROVAL. Documentation only, 2026-11-18.**
-The owner requested integration advice and documentation. No frontend, HTTP server,
-new dependencies, grammar change or subsequent implementation phase is authorized.
+**DIRECTION APPROVED; IDE STEP 1 AUTHORIZED SEPARATELY, 2026-11-18.**
+The owner approved beginning the IDE step by step and explicitly approved FastAPI,
+Uvicorn and HTTPX installation for the local parsing service. See IDE_STEP_1_IMPLEMENTATION.md.
+The broader endpoints/milestones below remain a proposal beyond that narrow scope.
+The owner subsequently accepted Step 1 and authorized Step 2's validation endpoint;
+see IDE_STEP_2_IMPLEMENTATION.md for its implemented contract. No frontend or grammar
+change is authorized yet. Broader milestones below remain proposed.
+
+Current status (2026-11-20): Steps 1-8 are approved. Step 8 catalog picker
+is approved with documented verification limitations; see [its approval](IDE_STEP_8_APPROVAL_RECORD.md).
+Step 9 real hardware catalog was subsequently approved; see [its walkthrough](IDE_STEP_9_IMPLEMENTATION.md).
+Step 10 configuration/bundle authoring is approved; see
+[its walkthrough](IDE_STEP_10_IMPLEMENTATION.md). Step 11 guided rules authoring
+is approved; see [its walkthrough](IDE_STEP_11_IMPLEMENTATION.md). Step 12 catalog
+management is approved; see [its walkthrough](IDE_STEP_12_IMPLEMENTATION.md).
+Step 13 is implemented as a local review candidate; see the [current user guide](IDE_USER_GUIDE.md)
+and [verification/open acceptance items](IDE_STEP_13_VERIFICATION.md).
+No later step is authorized.
+Earlier milestone proposals remain historical context.
 
 ## Recommendation
 
@@ -180,3 +196,31 @@ Open decisions: browser app versus VS Code; initial editable subset; canonical g
 versus source-preserving edits; catalog enumeration API; curated completion profiles;
 worker cancellation/concurrency; local project save format and permissions. No dates,
 dependency versions or implementation commitments are approved here.
+
+## Step 14 GUI redesign — 2026-11-21
+
+Implemented, awaiting owner review: [design](IDE_STEP_14_DESIGN.md),
+[changes and usage](IDE_STEP_14_IMPLEMENTATION.md), and
+[verification](IDE_STEP_14_VERIFICATION.md). Step 13 browser/live-mirror checks
+remain open. Step 15 drag and drop has not started.
+
+Step 14 refinement separates Computer Builder, Catalog Manager and Validation
+into hash-routed views; see the current Step 14 walkthrough. Restart the backend
+for the new navigation asset route. No Step 15 work is included.
+
+## Step 15 — catalog drag and drop
+
+Implemented, awaiting review: [design](IDE_STEP_15_DESIGN.md),
+[usage and changes](IDE_STEP_15_IMPLEMENTATION.md),
+[verification](IDE_STEP_15_VERIFICATION.md). Drag a product card directly to fixed hardware or an option bundle. Earlier statements that Step 15 has
+not started are historical; native browser acceptance is still pending.
+
+## Published versions and website API
+
+The [API guide](PUBLISHED_MODELS_API.md) describes immutable model publication,
+explicit-version loading and selection validation. See [design](PUBLISHED_MODELS_DESIGN.md)
+and [test evidence](PUBLISHED_MODELS_VERIFICATION.md). Publishing currently uses
+the API, not an IDE button. The saved demo is synthetic. No website deployment
+or commerce integration has been performed.
+
+Current UI refinement: [sidebar, compact dialogs and verification](IDE_SIDEBAR_DIALOG_REFINEMENT.md).

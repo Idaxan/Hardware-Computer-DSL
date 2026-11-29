@@ -1,0 +1,555 @@
+{
+  "apiVersion": 1,
+  "id": "demo-desktop",
+  "version": 1,
+  "computer": "Starter",
+  "catalogId": "starter-json",
+  "catalogRevision": "starter-samples-v1",
+  "catalogSnapshot": "dd46a609a9b7ba38ad4a7f96d102b9913865ef90f78fed4d368d49ab37d0b203",
+  "typeProfileId": "starter-types",
+  "completionProfileId": "illustrative-desktop",
+  "mode": "complete",
+  "exampleSelections": {
+    "Processor": [
+      "Standard"
+    ]
+  },
+  "publicationCheck": {
+    "status": "passed",
+    "mode": "complete",
+    "computer": "Starter",
+    "catalogId": "publication-catalog",
+    "catalogRevision": "starter-samples-v1",
+    "typeProfileId": "publication-types",
+    "completionProfileId": "publication-completion",
+    "completion": {
+      "status": "satisfied",
+      "profile_name": "illustrative-desktop",
+      "missing": []
+    },
+    "constraintsEvaluated": true,
+    "diagnostics": [],
+    "stage": "constraints",
+    "instances": [
+      {
+        "name": "MainCPU",
+        "category": "CPU",
+        "catalogModelId": "sample-cpu-a6"
+      },
+      {
+        "name": "Board",
+        "category": "Motherboard",
+        "catalogModelId": "sample-motherboard-a-ddr5"
+      },
+      {
+        "name": "Memory",
+        "category": "RAM",
+        "catalogModelId": "sample-ram-ddr5-32"
+      },
+      {
+        "name": "SystemDisk",
+        "category": "SSD",
+        "catalogModelId": "sample-ssd-nvme-1000"
+      },
+      {
+        "name": "ArchiveDisk",
+        "category": "HDD",
+        "catalogModelId": "sample-hdd-sata-2000"
+      },
+      {
+        "name": "Graphics",
+        "category": "GPU",
+        "catalogModelId": "sample-gpu-standard-12"
+      },
+      {
+        "name": "CaseFan",
+        "category": "Fan",
+        "catalogModelId": "sample-fan-120"
+      },
+      {
+        "name": "Supply",
+        "category": "PSU",
+        "catalogModelId": "sample-psu-650"
+      },
+      {
+        "name": "Case",
+        "category": "Chassis",
+        "catalogModelId": "sample-chassis-tower"
+      }
+    ],
+    "selected": [
+      {
+        "group": "Processor",
+        "option": "Standard"
+      }
+    ],
+    "requirements": [
+      {
+        "occurrence": 1,
+        "status": "passed",
+        "message": null,
+        "ruleset": null,
+        "span": {
+          "source_id": "demo-desktop/v1/model.dsl",
+          "start": {
+            "offset": 773,
+            "line": 18,
+            "column": 9
+          },
+          "end": {
+            "offset": 838,
+            "line": 18,
+            "column": 74
+          }
+        },
+        "applicationSpan": null,
+        "rounded": false
+      },
+      {
+        "occurrence": 2,
+        "status": "passed",
+        "message": null,
+        "ruleset": null,
+        "span": {
+          "source_id": "demo-desktop/v1/model.dsl",
+          "start": {
+            "offset": 847,
+            "line": 19,
+            "column": 9
+          },
+          "end": {
+            "offset": 923,
+            "line": 19,
+            "column": 85
+          }
+        },
+        "applicationSpan": null,
+        "rounded": false
+      },
+      {
+        "occurrence": 3,
+        "status": "passed",
+        "message": null,
+        "ruleset": null,
+        "span": {
+          "source_id": "demo-desktop/v1/model.dsl",
+          "start": {
+            "offset": 932,
+            "line": 20,
+            "column": 9
+          },
+          "end": {
+            "offset": 1016,
+            "line": 20,
+            "column": 93
+          }
+        },
+        "applicationSpan": null,
+        "rounded": false
+      },
+      {
+        "occurrence": 4,
+        "status": "passed",
+        "message": null,
+        "ruleset": null,
+        "span": {
+          "source_id": "demo-desktop/v1/model.dsl",
+          "start": {
+            "offset": 1025,
+            "line": 21,
+            "column": 9
+          },
+          "end": {
+            "offset": 1116,
+            "line": 21,
+            "column": 100
+          }
+        },
+        "applicationSpan": null,
+        "rounded": false
+      },
+      {
+        "occurrence": 5,
+        "status": "passed",
+        "message": null,
+        "ruleset": null,
+        "span": {
+          "source_id": "demo-desktop/v1/model.dsl",
+          "start": {
+            "offset": 1125,
+            "line": 22,
+            "column": 9
+          },
+          "end": {
+            "offset": 1217,
+            "line": 22,
+            "column": 101
+          }
+        },
+        "applicationSpan": null,
+        "rounded": false
+      },
+      {
+        "occurrence": 6,
+        "status": "passed",
+        "message": null,
+        "ruleset": null,
+        "span": {
+          "source_id": "demo-desktop/v1/model.dsl",
+          "start": {
+            "offset": 1226,
+            "line": 23,
+            "column": 9
+          },
+          "end": {
+            "offset": 1317,
+            "line": 23,
+            "column": 100
+          }
+        },
+        "applicationSpan": null,
+        "rounded": false
+      },
+      {
+        "occurrence": 7,
+        "status": "passed",
+        "message": null,
+        "ruleset": null,
+        "span": {
+          "source_id": "demo-desktop/v1/model.dsl",
+          "start": {
+            "offset": 1326,
+            "line": 24,
+            "column": 9
+          },
+          "end": {
+            "offset": 1394,
+            "line": 24,
+            "column": 77
+          }
+        },
+        "applicationSpan": null,
+        "rounded": false
+      },
+      {
+        "occurrence": 8,
+        "status": "passed",
+        "message": null,
+        "ruleset": null,
+        "span": {
+          "source_id": "demo-desktop/v1/model.dsl",
+          "start": {
+            "offset": 1403,
+            "line": 25,
+            "column": 9
+          },
+          "end": {
+            "offset": 1509,
+            "line": 25,
+            "column": 115
+          }
+        },
+        "applicationSpan": null,
+        "rounded": false
+      }
+    ]
+  },
+  "name": "Starter",
+  "modelType": "Desktop",
+  "fixedComponents": [
+    {
+      "productId": "sample-motherboard-a-ddr5",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "sample-motherboard-a-ddr5"
+      },
+      "instanceName": "Board",
+      "category": "Motherboard"
+    },
+    {
+      "productId": "sample-ram-ddr5-32",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "sample-ram-ddr5-32"
+      },
+      "instanceName": "Memory",
+      "category": "RAM"
+    },
+    {
+      "productId": "sample-ssd-nvme-1000",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "sample-ssd-nvme-1000"
+      },
+      "instanceName": "SystemDisk",
+      "category": "SSD"
+    },
+    {
+      "productId": "sample-hdd-sata-2000",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "sample-hdd-sata-2000"
+      },
+      "instanceName": "ArchiveDisk",
+      "category": "HDD"
+    },
+    {
+      "productId": "sample-gpu-standard-12",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "sample-gpu-standard-12"
+      },
+      "instanceName": "Graphics",
+      "category": "GPU"
+    },
+    {
+      "productId": "sample-fan-120",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "sample-fan-120"
+      },
+      "instanceName": "CaseFan",
+      "category": "Fan"
+    },
+    {
+      "productId": "sample-psu-650",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "sample-psu-650"
+      },
+      "instanceName": "Supply",
+      "category": "PSU"
+    },
+    {
+      "productId": "sample-chassis-tower",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "sample-chassis-tower"
+      },
+      "instanceName": "Case",
+      "category": "Chassis"
+    }
+  ],
+  "configurationGroups": [
+    {
+      "id": "Processor",
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "Standard",
+          "components": [
+            {
+              "productId": "sample-cpu-a6",
+              "quantity": 1,
+              "instancePrefix": null,
+              "properties": {
+                "ModelRef": "sample-cpu-a6",
+                "Instance": "MainCPU"
+              }
+            }
+          ],
+          "properties": {
+            "ModelRef": "sample-cpu-a6",
+            "Instance": "MainCPU"
+          }
+        },
+        {
+          "id": "IncompatibleDemo",
+          "components": [
+            {
+              "productId": "sample-cpu-b8",
+              "quantity": 1,
+              "instancePrefix": null,
+              "properties": {
+                "ModelRef": "sample-cpu-b8",
+                "Instance": "MainCPU"
+              }
+            }
+          ],
+          "properties": {
+            "ModelRef": "sample-cpu-b8",
+            "Instance": "MainCPU"
+          }
+        }
+      ]
+    }
+  ],
+  "products": {
+    "sample-chassis-tower": {
+      "id": "sample-chassis-tower",
+      "name": "SAMPLE Chassis tower",
+      "category": "Chassis",
+      "specifications": {
+        "SupportedFormFactors": [
+          "ATX",
+          "MicroATX"
+        ],
+        "MaxGPU_mm": {
+          "value": 320,
+          "unit": "mm"
+        }
+      },
+      "manufacturer": "Fictional Sample Hardware"
+    },
+    "sample-cpu-a6": {
+      "id": "sample-cpu-a6",
+      "name": "SAMPLE CPU a6",
+      "category": "CPU",
+      "specifications": {
+        "Socket": "SampleSocketA",
+        "Architecture": "Sample64",
+        "CoreCount": 6,
+        "TDP": {
+          "value": 65,
+          "unit": "W"
+        },
+        "IntegratedGraphics": true
+      },
+      "manufacturer": "Fictional Sample Hardware"
+    },
+    "sample-cpu-b8": {
+      "id": "sample-cpu-b8",
+      "name": "SAMPLE CPU b8",
+      "category": "CPU",
+      "specifications": {
+        "Socket": "SampleSocketB",
+        "Architecture": "Sample64",
+        "CoreCount": 8,
+        "TDP": {
+          "value": 90,
+          "unit": "W"
+        },
+        "IntegratedGraphics": true
+      },
+      "manufacturer": "Fictional Sample Hardware"
+    },
+    "sample-fan-120": {
+      "id": "sample-fan-120",
+      "name": "SAMPLE Fan 120",
+      "category": "Fan",
+      "specifications": {
+        "Size": {
+          "value": 120,
+          "unit": "mm"
+        },
+        "PowerDraw": {
+          "value": 3,
+          "unit": "W"
+        },
+        "Speed": {
+          "value": 1500,
+          "unit": "rpm"
+        }
+      },
+      "manufacturer": "Fictional Sample Hardware"
+    },
+    "sample-gpu-standard-12": {
+      "id": "sample-gpu-standard-12",
+      "name": "SAMPLE GPU standard-12",
+      "category": "GPU",
+      "specifications": {
+        "GPUType": "discrete",
+        "VRAM": {
+          "value": 12,
+          "unit": "GB"
+        },
+        "TDP": {
+          "value": 220,
+          "unit": "W"
+        },
+        "Length_mm": {
+          "value": 280,
+          "unit": "mm"
+        }
+      },
+      "manufacturer": "Fictional Sample Hardware"
+    },
+    "sample-hdd-sata-2000": {
+      "id": "sample-hdd-sata-2000",
+      "name": "SAMPLE HDD sata-2000",
+      "category": "HDD",
+      "specifications": {
+        "Interface": "SATA",
+        "Capacity": {
+          "value": 2000,
+          "unit": "GB"
+        },
+        "FormFactor": "3.5-inch"
+      },
+      "manufacturer": "Fictional Sample Hardware"
+    },
+    "sample-motherboard-a-ddr5": {
+      "id": "sample-motherboard-a-ddr5",
+      "name": "SAMPLE Motherboard a-ddr5",
+      "category": "Motherboard",
+      "specifications": {
+        "Socket": "SampleSocketA",
+        "FormFactor": "ATX",
+        "RAM_Type": "DDR5",
+        "RAM_FormFactor": "DIMM",
+        "RAMSlots": 4,
+        "StorageInterfaces": [
+          "NVMe",
+          "SATA"
+        ]
+      },
+      "manufacturer": "Fictional Sample Hardware"
+    },
+    "sample-psu-650": {
+      "id": "sample-psu-650",
+      "name": "SAMPLE PSU 650",
+      "category": "PSU",
+      "specifications": {
+        "Wattage": {
+          "value": 650,
+          "unit": "W"
+        },
+        "FormFactor": "ATX"
+      },
+      "manufacturer": "Fictional Sample Hardware"
+    },
+    "sample-ram-ddr5-32": {
+      "id": "sample-ram-ddr5-32",
+      "name": "SAMPLE RAM ddr5-32",
+      "category": "RAM",
+      "specifications": {
+        "Standards": [
+          "DDR5"
+        ],
+        "Capacity": {
+          "value": 32,
+          "unit": "GB"
+        },
+        "FormFactor": "DIMM",
+        "Frequency": {
+          "value": 2400,
+          "unit": "MHz"
+        }
+      },
+      "manufacturer": "Fictional Sample Hardware"
+    },
+    "sample-ssd-nvme-1000": {
+      "id": "sample-ssd-nvme-1000",
+      "name": "SAMPLE SSD nvme-1000",
+      "category": "SSD",
+      "specifications": {
+        "Interface": "NVMe",
+        "Capacity": {
+          "value": 1000,
+          "unit": "GB"
+        },
+        "FormFactor": "M.2-2280"
+      },
+      "manufacturer": "Fictional Sample Hardware"
+    }
+  }
+}

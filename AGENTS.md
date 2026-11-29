@@ -17,6 +17,26 @@
 - Step 4.8: COMPLETE AND APPROVED under the owner's conditional authorization; necessary checks passed. See `docs/STEP_4_8_APPROVAL_RECORD.md`. No separate freeze action was requested.
 - Phase 4's implementation sequence is complete for its documented scope. Stop here; further steps and separate freeze actions require explicit approval.
 
+- IDE Step 1: COMPLETE AND APPROVED by the owner. See `docs/IDE_STEP_1_APPROVAL_RECORD.md`. No separate freeze action.
+- IDE Step 2: COMPLETE AND APPROVED. See `docs/IDE_STEP_2_APPROVAL_RECORD.md`. No separate freeze action.
+- IDE Step 3: COMPLETE AND APPROVED. See `docs/IDE_STEP_3_APPROVAL_RECORD.md`. No separate freeze action.
+- IDE Step 4: COMPLETE AND APPROVED. See `docs/IDE_STEP_4_APPROVAL_RECORD.md`. No separate freeze.
+- IDE Step 5: COMPLETE AND APPROVED. See `docs/IDE_STEP_5_APPROVAL_RECORD.md`. No separate freeze.
+- IDE Step 6: COMPLETE AND APPROVED. See `docs/IDE_STEP_6_APPROVAL_RECORD.md`. No separate freeze.
+- IDE Step 7: COMPLETE AND APPROVED. See `docs/IDE_STEP_7_APPROVAL_RECORD.md`. No separate freeze.
+- IDE Step 8: COMPLETE AND APPROVED for its documented scope and verification limitations. See `docs/IDE_STEP_8_APPROVAL_RECORD.md`. Stop before later steps; no commit or freeze authorized.
+- IDE Step 9: COMPLETE AND APPROVED. See `docs/IDE_STEP_9_APPROVAL_RECORD.md`. No separate freeze.
+- IDE Step 10: COMPLETE AND APPROVED. See `docs/IDE_STEP_10_APPROVAL_RECORD.md`. No separate freeze.
+- IDE Step 11: COMPLETE AND APPROVED. See `docs/IDE_STEP_11_APPROVAL_RECORD.md`. No separate freeze.
+- IDE Step 12: COMPLETE AND APPROVED. See `docs/IDE_STEP_12_APPROVAL_RECORD.md`. No separate freeze.
+- IDE Step 13: local usability/release candidate IMPLEMENTED - AWAITING OWNER REVIEW. See `docs/IDE_STEP_13_IMPLEMENTATION.md` and `docs/IDE_STEP_13_VERIFICATION.md`. Browser/live-mirror acceptance items remain explicit; Step 14 is separately authorized. No commit or freeze authorized.
+- IDE Step 14: GUI redesign with separate Builder/Catalog/Validation views IMPLEMENTED - AWAITING OWNER REVIEW. See `docs/IDE_STEP_14_IMPLEMENTATION.md` and `docs/IDE_STEP_14_VERIFICATION.md`. Step 15 separately authorized by the owner’s continue instruction; no commit or freeze authorized.
+- IDE Step 15: catalog drag and drop IMPLEMENTED - AWAITING OWNER REVIEW. See `docs/IDE_STEP_15_IMPLEMENTATION.md` and `docs/IDE_STEP_15_VERIFICATION.md`. Stop before Step 16; no commit or freeze authorized.
+- Published model repository/API: IMPLEMENTED - AWAITING OWNER REVIEW under explicit owner authorization. See `docs/PUBLISHED_MODELS_API.md` and `docs/PUBLISHED_MODELS_VERIFICATION.md`. JSON snapshots and a local demo publication are implemented; no public deployment, next milestone, commit or freeze authorized.
+- Sidebar/dialog UI refinement: IMPLEMENTED - AWAITING OWNER REVIEW. See `docs/IDE_SIDEBAR_DIALOG_REFINEMENT.md`. No next milestone, commit or freeze authorized.
+- Jastax website integration: IMPLEMENTED - AWAITING OWNER REVIEW. See `docs/WEBSITE_INTEGRATION.md`. Separate clone under integrations/; npm ci authorized for its locked dependencies. No commit, push, public deployment or next milestone authorized.
+- Phase 4 is checkpointed in local Git commit `65a3c85`; no push was requested. IDE changes require separate diff review before a commit.
+
 - Step 4.2 resource policy: APPROVED; bounded-execution IMPLEMENTATION AUTHORIZED. See `docs/STEP_4_2_RESOURCE_POLICY.md`. The owner approved `docs/STEP_4_2_BOUNDED_EXECUTION_DESIGN.md`, including its transport and aggregate job limits, and authorized implementation. This does not freeze Step 4.2.
 
 ## Selected technology direction (Step 4.1 approved and frozen)

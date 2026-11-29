@@ -1,0 +1,167 @@
+{
+  "name": "IdaxanComputer",
+  "modelType": "Desktop",
+  "fixedComponents": [
+    {
+      "productId": "amd-ryzen-7600",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "amd-ryzen-7600"
+      },
+      "instanceName": "MainCPU",
+      "category": "CPU"
+    },
+    {
+      "productId": "msi-pro-b650-p-wifi",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "msi-pro-b650-p-wifi"
+      },
+      "instanceName": "Board",
+      "category": "Motherboard"
+    },
+    {
+      "productId": "samsung-990-pro-1tb",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "samsung-990-pro-1tb"
+      },
+      "instanceName": "SystemDisk",
+      "category": "SSD"
+    },
+    {
+      "productId": "seagate-st1000dm010",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "seagate-st1000dm010"
+      },
+      "instanceName": "ArchiveDisk",
+      "category": "HDD"
+    },
+    {
+      "productId": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc"
+      },
+      "instanceName": "Graphics",
+      "category": "GPU"
+    },
+    {
+      "productId": "noctua-nf-a12x25-pwm",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "noctua-nf-a12x25-pwm"
+      },
+      "instanceName": "caseFan",
+      "category": "Fan"
+    },
+    {
+      "productId": "corsair-cp-9020233",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "corsair-cp-9020233"
+      },
+      "instanceName": "supply",
+      "category": "PSU"
+    },
+    {
+      "productId": "fractal-pop-air-rgb-black-tg",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "fractal-pop-air-rgb-black-tg"
+      },
+      "instanceName": "case",
+      "category": "Chassis"
+    }
+  ],
+  "configurationGroups": [
+    {
+      "id": "MemoryChoise",
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "Basic8",
+          "components": [
+            {
+              "productId": "kingston-kvr48u40bs6-8",
+              "quantity": 1,
+              "instancePrefix": "Memory",
+              "properties": {
+                "ModelRef": "kingston-kvr48u40bs6-8",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "kingston-kvr48u40bs6-8",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            ]
+          }
+        },
+        {
+          "id": "standard16",
+          "components": [
+            {
+              "productId": "kingston-kvr48u40bs8-16",
+              "quantity": 1,
+              "instancePrefix": "Memory",
+              "properties": {
+                "ModelRef": "kingston-kvr48u40bs8-16",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "kingston-kvr48u40bs8-16",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Standard32",
+          "components": [
+            {
+              "productId": "kingston-kvr48u40bs8-16",
+              "quantity": 2,
+              "instancePrefix": "Memory",
+              "properties": {
+                "ModelRef": "kingston-kvr48u40bs8-16",
+                "Quantity": 2,
+                "InstancePrefix": "Memory"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "kingston-kvr48u40bs8-16",
+                "Quantity": 2,
+                "InstancePrefix": "Memory"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

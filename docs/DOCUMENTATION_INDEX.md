@@ -3,14 +3,34 @@
 **Consolidated reference — 2026-11-18 (America/Managua).**
 
 The Python DSL engine and CLI are implemented. Phase 4 is complete and approved for
-its documented scope; no visual IDE or HTTP/LSP service is implemented. This index
+its documented scope. IDE Step 1's local parsing HTTP service is approved; Step 2
+validation and Step 3 catalog browsing are approved. Step 4 visual viewing is approved. Step 5 initial new-document authoring/export is approved. Step 6 integration hardening is approved. Step 7 editable project save/open is implemented for review; an LSP service and full imported-source editing are not implemented. This index
 organizes the actual project documents, not the full chat transcript.
+
+Current IDE status (2026-11-21): Steps 1–12 approved; Step 13 local usability/release
+candidate implemented for review. Earlier status text above describes historical milestones.
+
+- [Current IDE user guide](IDE_USER_GUIDE.md): startup and all implemented workflows.
+- [Confirmed IDE publication](IDE_PUBLISH_BUTTON.md): validate, confirm and publish a computer version without PowerShell requests.
+- [Beginner desktop walkthrough](DESKTOP_THREE_OPTIONS_WALKTHROUGH.md): three hardware options, explicit rules, validation, and local website publication.
+- [Inline validation and compact catalog editing](IDE_VALIDATION_FEEDBACK.md): implementation, evidence, and visual acceptance limitations.
+- [Mongo connection fix and troubleshooting](MONGO_CONNECTION_FIX.md): local defaults, read-only checks, diagnostics and verification.
+- [Step 13 design](IDE_STEP_13_DESIGN.md), [implementation](IDE_STEP_13_IMPLEMENTATION.md), [verification and open acceptance checks](IDE_STEP_13_VERIFICATION.md).
+
+- [Step 12 design](IDE_STEP_12_DESIGN.md), [usage and implementation](IDE_STEP_12_IMPLEMENTATION.md), [verification](IDE_STEP_12_VERIFICATION.md).
+
+- [Step 11 design](IDE_STEP_11_DESIGN.md), [usage and implementation](IDE_STEP_11_IMPLEMENTATION.md), [verification](IDE_STEP_11_VERIFICATION.md).
+
+- [Step 10 design](IDE_STEP_10_DESIGN.md), [usage and implementation](IDE_STEP_10_IMPLEMENTATION.md), [verification](IDE_STEP_10_VERIFICATION.md).
+
+- [Step 9 design](IDE_STEP_9_DESIGN.md), [usage and implementation](IDE_STEP_9_IMPLEMENTATION.md), [verification](IDE_STEP_9_VERIFICATION.md).
+- [Real hardware catalog and manufacturer source index](../data/real_hardware/README.md).
 
 ## Start here
 
 - [User guide](USER_GUIDE.md): setup, terminal use, MongoDB, results and limits.
 - [Implementation guide](IMPLEMENTATION_GUIDE.md): modules, Python APIs and extension boundaries.
-- [Visual IDE proposal](VISUAL_IDE_INTEGRATION.md): recommendation, transport and next steps. PROPOSED, not implemented.
+- [Visual IDE direction](VISUAL_IDE_INTEGRATION.md): roadmap; see Step 4 for the current implementation.
 - [Project README](../README.md): quick start.
 - [Starter catalog](../data/starter/README.md): 27 fictional products and validation evidence.
 
@@ -31,6 +51,43 @@ frozen documents are not silently rewritten.
 - [Phase 4 sequence and closure](PHASE4_PROPOSAL.md)
 
 ## Complete Phase 4 record
+
+IDE work is separate from the completed Phase 4 baseline:
+
+- [IDE Step 1 design](IDE_STEP_1_DESIGN.md)
+- [IDE Step 1 run instructions](IDE_STEP_1_IMPLEMENTATION.md)
+- [IDE Step 1 verification](IDE_STEP_1_VERIFICATION.md)
+- [IDE Step 1 approval](IDE_STEP_1_APPROVAL_RECORD.md)
+- [IDE Step 2 design](IDE_STEP_2_DESIGN.md)
+- [IDE Step 2 walkthrough](IDE_STEP_2_IMPLEMENTATION.md)
+- [IDE Step 2 verification](IDE_STEP_2_VERIFICATION.md)
+- [IDE Step 2 approval](IDE_STEP_2_APPROVAL_RECORD.md)
+- [IDE Step 3 design](IDE_STEP_3_DESIGN.md)
+- [IDE Step 3 walkthrough](IDE_STEP_3_IMPLEMENTATION.md)
+- [IDE Step 3 verification](IDE_STEP_3_VERIFICATION.md)
+- [IDE Step 3 approval](IDE_STEP_3_APPROVAL_RECORD.md)
+- [IDE Step 4 design](IDE_STEP_4_DESIGN.md)
+- [IDE Step 4 browser walkthrough](IDE_STEP_4_IMPLEMENTATION.md)
+- [IDE Step 4 verification](IDE_STEP_4_VERIFICATION.md)
+- [IDE Step 4 approval](IDE_STEP_4_APPROVAL_RECORD.md)
+- [IDE Step 5 design](IDE_STEP_5_DESIGN.md)
+- [IDE Step 5 authoring walkthrough](IDE_STEP_5_IMPLEMENTATION.md)
+- [IDE Step 5 verification](IDE_STEP_5_VERIFICATION.md)
+- [IDE Step 5 approval](IDE_STEP_5_APPROVAL_RECORD.md)
+- [IDE Step 6 design](IDE_STEP_6_DESIGN.md)
+- [IDE Step 6 changes and usage](IDE_STEP_6_IMPLEMENTATION.md)
+- [IDE Step 6 verification](IDE_STEP_6_VERIFICATION.md)
+- [IDE Step 6 approval](IDE_STEP_6_APPROVAL_RECORD.md)
+- [IDE Step 7 design](IDE_STEP_7_DESIGN.md)
+- [IDE Step 7 save/open walkthrough](IDE_STEP_7_IMPLEMENTATION.md)
+- [IDE Step 7 verification](IDE_STEP_7_VERIFICATION.md)
+- [IDE Step 7 approval](IDE_STEP_7_APPROVAL_RECORD.md)
+- [IDE Step 8 catalog picker design](IDE_STEP_8_DESIGN.md)
+- [IDE Step 8 usage](IDE_STEP_8_IMPLEMENTATION.md)
+- [IDE Step 8 verification](IDE_STEP_8_VERIFICATION.md)
+
+Phase 4 checkpoint: local Git commit `65a3c85`; no push. IDE changes remain uncommitted.
+Step 7 is approved; its historical review package is `ide_step_7_review.zip`. Step 8 catalog picker is implemented for review; current package is `ide_step_8_review.zip`.
 
 ### Step 4.1: Architecture and AST
 
@@ -129,3 +186,35 @@ Documentation verification: 95 local links in the README/new guides resolved. Th
 implementation guide Python example ran on Python 3.11 and returned True with
 profile_missing, as documented. No production code changed or broad test rerun was
 needed for this documentation-only update.
+
+## Step 14 GUI redesign — 2026-11-21
+
+Implemented, awaiting owner review: [design](IDE_STEP_14_DESIGN.md),
+[changes and usage](IDE_STEP_14_IMPLEMENTATION.md), and
+[verification](IDE_STEP_14_VERIFICATION.md). Step 13 browser/live-mirror checks
+remain open. Step 15 drag and drop has not started.
+
+Step 14 refinement separates Computer Builder, Catalog Manager and Validation
+into hash-routed views; see the current Step 14 walkthrough. Restart the backend
+for the new navigation asset route. No Step 15 work is included.
+
+## Step 15 — catalog drag and drop
+
+Implemented, awaiting review: [design](IDE_STEP_15_DESIGN.md),
+[usage and changes](IDE_STEP_15_IMPLEMENTATION.md),
+[verification](IDE_STEP_15_VERIFICATION.md). Drag a product card directly to fixed hardware or an option bundle. Earlier statements that Step 15 has
+not started are historical; native browser acceptance is still pending.
+
+## Published versions and website API
+
+The [API guide](PUBLISHED_MODELS_API.md) describes immutable model publication,
+explicit-version loading and selection validation. See [design](PUBLISHED_MODELS_DESIGN.md)
+and [test evidence](PUBLISHED_MODELS_VERIFICATION.md). Publishing currently uses
+the API, not an IDE button. The saved demo is synthetic. No website deployment
+or commerce integration has been performed.
+
+Current UI refinement: [sidebar, compact dialogs and verification](IDE_SIDEBAR_DIALOG_REFINEMENT.md).
+
+[Jastax website integration and startup](WEBSITE_INTEGRATION.md) — separate React/Vite checkout connected to the published-model API (local development).
+
+[Complete website models guide](WEBSITE_MODELS_USER_GUIDE.md): startup, publishing custom models, switching versions, endpoint map, troubleshooting and deployment boundaries.

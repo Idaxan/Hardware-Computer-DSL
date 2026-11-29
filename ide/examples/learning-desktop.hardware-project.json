@@ -1,0 +1,222 @@
+{
+  "format": "hardware-dsl-project",
+  "version": 3,
+  "draft": {
+    "modelType": "Desktop",
+    "name": "LearningDesktop",
+    "components": [
+      {
+        "category": "CPU",
+        "name": "MainCPU",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "amd-ryzen-7600",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "Motherboard",
+        "name": "Board",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "msi-pro-b650-p-wifi",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "SSD",
+        "name": "SystemDisk",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "samsung-990-pro-1tb",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "HDD",
+        "name": "ArchiveDisk",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "seagate-st1000dm010",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "GPU",
+        "name": "Graphics",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "Fan",
+        "name": "CaseFan",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "noctua-nf-a12x25-pwm",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "PSU",
+        "name": "Supply",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "corsair-cp-9020233",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "Chassis",
+        "name": "Case",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "fractal-pop-air-rgb-black-tg",
+            "unit": ""
+          }
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "name": "MemoryChoice",
+        "minSelections": "1",
+        "maxSelections": "1",
+        "options": [
+          {
+            "name": "Basic8",
+            "components": [
+              {
+                "modelRef": "kingston-kvr48u40bs6-8",
+                "quantity": "1",
+                "instancePrefix": "Memory"
+              }
+            ]
+          },
+          {
+            "name": "Standard16",
+            "components": [
+              {
+                "modelRef": "kingston-kvr48u40bs8-16",
+                "quantity": "1",
+                "instancePrefix": "Memory"
+              }
+            ]
+          },
+          {
+            "name": "Expanded32",
+            "components": [
+              {
+                "modelRef": "kingston-kvr48u40bs8-16",
+                "quantity": "2",
+                "instancePrefix": "Memory"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "rules": {
+      "rulesets": [
+        {
+          "name": "DesktopChecks",
+          "requirements": [
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "MainCPU.Socket",
+                "unit": ""
+              },
+              "operator": "==",
+              "right": {
+                "type": "reference",
+                "value": "Board.Socket",
+                "unit": ""
+              },
+              "message": "CPU and motherboard sockets must match"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Memory_1.Standards",
+                "unit": ""
+              },
+              "operator": "contains",
+              "right": {
+                "type": "reference",
+                "value": "Board.RAM_Type",
+                "unit": ""
+              },
+              "message": "First memory module generation must match the motherboard"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Graphics.Length_mm",
+                "unit": ""
+              },
+              "operator": "<=",
+              "right": {
+                "type": "reference",
+                "value": "Case.MaxGPU_mm",
+                "unit": ""
+              },
+              "message": "GPU exceeds baseline case clearance"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Memory_1.Capacity",
+                "unit": ""
+              },
+              "operator": ">=",
+              "right": {
+                "type": "number",
+                "value": "8",
+                "unit": "GiB"
+              },
+              "message": "First memory module must have at least 8 GiB"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        [
+          {
+            "kind": "apply",
+            "ruleset": "DesktopChecks"
+          }
+        ]
+      ]
+    }
+  }
+}

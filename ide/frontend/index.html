@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hardware Studio · DSL workspace</title><link rel="stylesheet" href="/ui/style.css"><script src="/ui/workspace.js" defer></script><script src="/ui/config.js" defer></script><script src="/ui/rules.js" defer></script><script src="/ui/author.js" defer></script><script src="/ui/project.js" defer></script><script src="/ui/app.js" defer></script><script src="/ui/author-ui.js" defer></script><script src="/ui/picker.js" defer></script><script src="/ui/picker-ui.js" defer></script><script src="/ui/config-ui.js" defer></script><script src="/ui/rules-ui.js" defer></script><script src="/ui/catalog-ui.js" defer></script><script src="/ui/publish-ui.js" defer></script><script src="/ui/views.js" defer></script></head>
+<body>
+<header class="top"><a class="brand" href="/">▦ <span>Hardware Studio</span></a><span class="badge">LOCAL WORKSPACE</span><span class="top-note">Computer design workspace</span><button id="disconnect" hidden>Disconnect</button></header>
+<main>
+<section id="connection" class="connection"><div><p class="eyebrow">YOUR HARDWARE, EXPLAINED</p><h1>From source to system.</h1><p>Explore a computer’s components, inspect its configuration, and check the rules that hold it together.</p></div><form id="connect-form"><label for="token">Local session token</label><div class="input-row"><input id="token" type="password" autocomplete="off" required minlength="32" placeholder="Token from your server terminal"><button class="primary" type="submit">Connect</button></div><small>The token stays in memory for this tab. Nothing is uploaded to a cloud service.</small></form></section>
+<div id="notice" role="status" aria-live="polite">Connect to your local backend to begin.</div>
+<section id="workspace" hidden><aside class="app-sidebar"><p class="eyebrow">WORKSPACE</p><nav class="workspace-nav" aria-label="Workspace pages"><a id="nav-builder" href="#/builder">Computer Builder</a><a id="nav-catalog" href="#/catalog">Catalog Manager</a><a id="nav-validation" href="#/validation">Validation</a></nav><p class="sidebar-note">Local engine<br>Drafts stay in this tab.</p></aside><div class="workspace-content">
+<div class="toolbar"><div><p class="eyebrow">DOCUMENT</p><h1 id="document-name">No document loaded</h1></div><div class="actions"><button id="author-open">Author a computer</button><button id="save-project" disabled>Save project</button><label class="file-button">Open project<input id="project-file" type="file" accept=".json,application/json"></label><button id="download-dsl" disabled>Download DSL</button><button id="starter">Load starter</button><label class="file-button">Open .dsl<input id="file" type="file" accept=".dsl,text/plain"></label></div></div>
+<div class="workspace-context"><div class="setting-field"><label for="catalog">Active catalog</label><select id="catalog"></select></div><p id="edit-status" role="status" aria-live="polite">No editable project open.</p></div>
+
+<section id="view-builder" aria-labelledby="builder-heading"><h2 id="builder-heading" tabindex="-1">Computer Builder</h2><p class="hint">Build with catalog products or open a saved project.</p>
+<section id="author-panel" class="author-panel" hidden>
+<div class="canvas-heading"><div><p class="eyebrow">NEW DOCUMENT AUTHORING</p><h2>Computer canvas</h2></div><div class="actions"><button id="computer-settings" type="button">Computer settings</button><button id="component-open" type="button">Component editor</button><button id="apply-author" class="primary">Apply &amp; review</button></div></div>
+<p class="hint">Save project for editing; export DSL after applying.</p>
+<dialog id="component-dialog" aria-labelledby="component-dialog-title"><div class="dialog-heading"><h2 id="component-dialog-title">Component editor</h2><button type="button" data-close-dialog="component-dialog" aria-label="Close component editor">Close</button></div>
+<form id="component-form"><div class="author-grid"><div><label for="component-category">Category</label><input id="component-category" placeholder="CPU" required></div><div><label for="component-name">Component name</label><input id="component-name" placeholder="MainCPU" required></div></div>
+<p class="hint">Use ModelRef for catalog hardware, or add inline properties. Validate checks units and types.</p>
+<div id="author-properties"></div><div class="actions"><button type="button" id="add-modelref">Add ModelRef</button><button type="button" id="add-property">Add property</button><button type="submit" id="component-action">Add component</button><button type="button" id="discard-component">Discard component form</button></div></form>
+</dialog><dialog id="computer-dialog" aria-labelledby="computer-dialog-title"><div class="dialog-heading"><h2 id="computer-dialog-title">Computer settings</h2><button type="button" data-close-dialog="computer-dialog">Done</button></div><div class="author-grid"><div><label for="author-type">Computer type</label><select id="author-type"><option>Desktop</option><option>Laptop</option><option>Server</option></select></div><div><label for="author-name">Computer name</label><textarea id="author-name" class="property-value" rows="1">MyComputer</textarea></div></div>
+<p class="hint">Changes stay in the draft. Save project to keep them.</p></dialog><div class="author-workspace">
+<aside class="catalog-column" aria-label="Catalog products">
+<details id="catalog-picker" open><summary>Browse catalog products</summary>
+<p class="hint">Drag products into the canvas. Each fixed component needs a unique name.</p>
+<button id="picker-load" type="button">Load catalog</button>
+<label for="picker-category">Product category</label><select id="picker-category"><option value="">All categories</option></select>
+<label for="picker-query">Product search</label><input id="picker-query" maxlength="256" placeholder="Name, ID or manufacturer">
+<button id="picker-search" type="button" disabled>Search products</button><p id="picker-status" role="status">Load the catalog to browse products.</p>
+<label for="picker-name">New instance name</label><input id="picker-name" placeholder="MainCPU">
+<button id="picker-add" type="button" disabled>Add selected product</button><p class="hint compact-help">Drag a card to the canvas or an option.</p><div id="picker-results" aria-label="Draggable catalog products"></div><div class="actions"><button id="picker-previous" type="button" disabled>Previous products</button><button id="picker-next" type="button" disabled>Next products</button></div>
+<dialog id="product-dialog" class="side-drawer" aria-labelledby="product-dialog-title"><div class="dialog-heading"><h2 id="product-dialog-title">Product details</h2><button type="button" data-close-dialog="product-dialog">Close</button></div><pre id="picker-details"></pre><p class="hint">Close to drag this product into your computer.</p></dialog></details>
+</aside>
+<section class="draft-column" aria-label="Computer draft">
+<h2>Computer draft</h2><section id="fixed-drop" class="drop-zone" aria-label="Fixed component drop area"><h3>Fixed components</h3><p class="hint">Drag hardware here or use Component editor.</p><p class="drop-hint">Drop a catalog product here</p><div id="author-components"></div></section>
+<details class="draft-disclosure"><summary>Configuration alternatives</summary>
+<section id="configuration-editor"><h2>Configuration alternatives</h2>
+<p class="hint">Bundle products into options. Select active options on Validation after Apply.</p>
+<button id="config-add-group" type="button">Add configuration group</button><div id="config-groups"></div></section>
+</details>
+<details class="draft-disclosure"><summary>Compatibility rules</summary>
+<section id="rules-editor"><h2>Compatibility rules</h2>
+<p class="hint">Compare references or values. Apply rulesets in Constraints; renaming does not update references.</p>
+<button id="rule-add-set" type="button">Add reusable ruleset</button><button id="rule-add-block" type="button">Add Constraints block</button><div id="rule-content"></div></section>
+</details>
+</section>
+
+</div>
+</section>
+</section>
+<section id="view-validation" aria-labelledby="validation-heading" hidden><h2 id="validation-heading" tabindex="-1">Validation</h2><section class="settings shared-settings" aria-label="Validation setup"><h2>Validation setup</h2><div class="setting-field"><label for="types">Type &amp; unit profile</label><select id="types"></select></div><div class="setting-field"><label for="mode">Validation mode</label><select id="mode"><option value="draft">Draft</option><option value="complete">Complete</option></select></div><div class="setting-field"><label for="completion">Completion profile</label><select id="completion"><option value="">No profile</option></select></div><p class="hint">Types and units use the selected profile. Complete mode checks required hardware. Compatibility rules must be declared or applied; adding catalog hardware does not add them automatically.</p><hr><h2>Computer</h2><select id="computer" aria-label="Computer"></select><div id="options"></div><hr><p class="hint">Selected options become instances during validation.</p></section>
+<div class="actions"><button id="validate" class="primary" disabled>Validate computer</button><button id="publish-computer" disabled>Validate &amp; publish</button></div>
+<p id="publication-status" role="status" aria-live="polite"></p>
+<dialog id="publish-dialog" aria-labelledby="publish-title"><div class="dialog-heading"><h2 id="publish-title">Confirm computer publication</h2><button type="button" data-close-dialog="publish-dialog">Cancel</button></div>
+<p class="hint">Creates an immutable local version. Only the selections below were checked. This does not deploy or switch your website.</p>
+<pre id="publication-summary" class="publication-summary"></pre>
+<label for="publication-id">Published model ID</label><input id="publication-id" placeholder="idaxan-computer" maxlength="64">
+<label for="publication-version">Version (new positive integer)</label><input id="publication-version" type="number" min="1" max="1000000" step="1" value="1">
+<p id="publication-error" role="alert" class="field-error"></p>
+<div class="actions"><button id="confirm-publish" class="primary" type="button">Confirm &amp; publish version</button></div></dialog>
+<div class="preview-label"><h2>Applied model &amp; validation</h2><p class="hint">Apply draft to refresh this preview. Imported DSL is shown here read-only.</p></div>
+<div class="layout">
+
+<section class="canvas"><div class="canvas-heading"><div><p class="eyebrow">SYSTEM OVERVIEW</p><h2 id="system-title">Open a DSL document</h2></div><span class="pill" id="count">0 components</span></div><div id="cards" class="cards"><p class="empty">Your computer model will appear here.</p></div><div id="rulesets"></div><details id="source-panel"><summary>DSL source <span>Read only</span></summary><textarea id="source" readonly spellcheck="false" aria-label="DSL source"></textarea></details><section class="results"><div class="result-heading"><h2>Validation results</h2><span id="result-status" class="pill">Not run</span></div><p id="summary">Load a document to check its declared requirements.</p><div id="outcomes" aria-live="polite"></div><details id="instances-panel" hidden><summary>Materialized instances</summary><div id="instances"></div></details></section></section>
+<aside class="inspector"><p class="eyebrow">INSPECTOR</p><h2 id="inspect-title">Select a component</h2><p id="inspect-subtitle">Click a card to see its properties and locate it in source.</p><div id="properties"></div><button id="lookup" hidden>Read catalog product</button><pre id="product" hidden></pre></aside>
+</div>
+</section>
+<section id="view-catalog" aria-labelledby="catalog-heading" hidden><h2 id="catalog-heading" tabindex="-1">Catalog Manager</h2>
+<details id="catalog-editor" open><summary>Manage catalog products</summary>
+<p class="hint">Edit a copy, review, then publish a new revision. Save catalog edits separately; verify product specifications.</p>
+<button id="catalog-edit-load" type="button">Load catalog copy</button><label class="file-button">Open catalog JSON<input id="catalog-import-file" type="file" accept=".json,application/json"></label>
+<details><summary>Categories</summary><div id="catalog-categories"></div><button id="catalog-add-category" type="button" disabled>Add category</button></details>
+<label for="catalog-product-select">Product to edit</label><select id="catalog-product-select"></select><button id="catalog-add-product" type="button" disabled>Add product</button><button id="catalog-remove-product" type="button" disabled>Remove product from copy</button><div id="catalog-product-fields"></div>
+<label for="catalog-editor-profile">Catalog review profile</label><select id="catalog-editor-profile"><option value="">Schema only (no type/unit check)</option></select>
+<button id="catalog-review" type="button" disabled>Review catalog changes</button><pre id="catalog-review-output" role="status" aria-live="polite"></pre>
+<button id="catalog-download" type="button" disabled>Download reviewed catalog JSON</button>
+<label for="catalog-revision">New revision name</label><input id="catalog-revision" placeholder="my-hardware-v1" maxlength="64">
+<button id="catalog-publish" type="button" disabled>Publish new JSON revision</button><button id="catalog-mirror" type="button" disabled>Copy published revision to MongoDB</button>
+</details>
+</section>
+<dialog id="confirm-dialog" aria-labelledby="confirm-title"><h2 id="confirm-title">Remove component?</h2><p id="confirm-message"></p><div class="actions"><button type="button" data-close-dialog="confirm-dialog">Keep component</button><button id="confirm-remove" type="button" class="danger">Remove</button></div></dialog><footer>Local DSL engine · Starter products are synthetic; real catalogs contain partial sourced specifications · Passing checks is not manufacturer certification.</footer>
+</div></section></main>
+</body></html>

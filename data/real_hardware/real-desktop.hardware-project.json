@@ -1,0 +1,118 @@
+{
+  "format": "hardware-dsl-project",
+  "version": 1,
+  "draft": {
+    "modelType": "Desktop",
+    "name": "RealDesktop",
+    "components": [
+      {
+        "category": "CPU",
+        "name": "MainCPU",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "amd-ryzen-7600",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "Motherboard",
+        "name": "Board",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "msi-pro-b650-p-wifi",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "RAM",
+        "name": "Memory",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "kingston-kvr48u40bs6-8",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "SSD",
+        "name": "SystemDisk",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "samsung-990-pro-1tb",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "HDD",
+        "name": "ArchiveDisk",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "seagate-st1000dm010",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "GPU",
+        "name": "Graphics",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "Fan",
+        "name": "CaseFan",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "noctua-nf-a12x25-pwm",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "PSU",
+        "name": "Supply",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "corsair-cp-9020233",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "Chassis",
+        "name": "Case",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "fractal-pop-air-rgb-black-tg",
+            "unit": ""
+          }
+        ]
+      }
+    ]
+  }
+}

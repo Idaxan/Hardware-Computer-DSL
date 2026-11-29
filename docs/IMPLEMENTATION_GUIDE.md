@@ -111,8 +111,10 @@ service needs an approved interface/design extension. Do not access private repo
 dictionaries or assume Mongo stores each product as a document.
 
 For new syntax, first seek approval to amend the frozen grammar and AST. For UI/service
-work, add an adapter without moving semantic rules into frontend code. No REST server,
-language server, formatter, visual serializer or persistence for editor projects exists.
+work, add an adapter without moving semantic rules into frontend code. A separate
+[IDE Step 1](IDE_STEP_1_IMPLEMENTATION.md) now provides a local parsing HTTP adapter
+for review. No language server, formatter, visual serializer or editor-project
+persistence exists yet.
 
 ## Development verification
 

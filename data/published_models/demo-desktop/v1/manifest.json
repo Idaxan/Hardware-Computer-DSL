@@ -1,0 +1,264 @@
+{
+  "id": "demo-desktop",
+  "version": 1,
+  "computer": "Starter",
+  "catalogId": "starter-json",
+  "catalogRevision": "starter-samples-v1",
+  "catalogSnapshot": "dd46a609a9b7ba38ad4a7f96d102b9913865ef90f78fed4d368d49ab37d0b203",
+  "typeProfileId": "starter-types",
+  "completionProfileId": "illustrative-desktop",
+  "mode": "complete",
+  "exampleSelections": {
+    "Processor": [
+      "Standard"
+    ]
+  },
+  "publicationCheck": {
+    "status": "passed",
+    "mode": "complete",
+    "computer": "Starter",
+    "catalogId": "publication-catalog",
+    "catalogRevision": "starter-samples-v1",
+    "typeProfileId": "publication-types",
+    "completionProfileId": "publication-completion",
+    "completion": {
+      "status": "satisfied",
+      "profile_name": "illustrative-desktop",
+      "missing": []
+    },
+    "constraintsEvaluated": true,
+    "diagnostics": [],
+    "stage": "constraints",
+    "instances": [
+      {
+        "name": "MainCPU",
+        "category": "CPU",
+        "catalogModelId": "sample-cpu-a6"
+      },
+      {
+        "name": "Board",
+        "category": "Motherboard",
+        "catalogModelId": "sample-motherboard-a-ddr5"
+      },
+      {
+        "name": "Memory",
+        "category": "RAM",
+        "catalogModelId": "sample-ram-ddr5-32"
+      },
+      {
+        "name": "SystemDisk",
+        "category": "SSD",
+        "catalogModelId": "sample-ssd-nvme-1000"
+      },
+      {
+        "name": "ArchiveDisk",
+        "category": "HDD",
+        "catalogModelId": "sample-hdd-sata-2000"
+      },
+      {
+        "name": "Graphics",
+        "category": "GPU",
+        "catalogModelId": "sample-gpu-standard-12"
+      },
+      {
+        "name": "CaseFan",
+        "category": "Fan",
+        "catalogModelId": "sample-fan-120"
+      },
+      {
+        "name": "Supply",
+        "category": "PSU",
+        "catalogModelId": "sample-psu-650"
+      },
+      {
+        "name": "Case",
+        "category": "Chassis",
+        "catalogModelId": "sample-chassis-tower"
+      }
+    ],
+    "selected": [
+      {
+        "group": "Processor",
+        "option": "Standard"
+      }
+    ],
+    "requirements": [
+      {
+        "occurrence": 1,
+        "status": "passed",
+        "message": null,
+        "ruleset": null,
+        "span": {
+          "source_id": "demo-desktop/v1/model.dsl",
+          "start": {
+            "offset": 773,
+            "line": 18,
+            "column": 9
+          },
+          "end": {
+            "offset": 838,
+            "line": 18,
+            "column": 74
+          }
+        },
+        "applicationSpan": null,
+        "rounded": false
+      },
+      {
+        "occurrence": 2,
+        "status": "passed",
+        "message": null,
+        "ruleset": null,
+        "span": {
+          "source_id": "demo-desktop/v1/model.dsl",
+          "start": {
+            "offset": 847,
+            "line": 19,
+            "column": 9
+          },
+          "end": {
+            "offset": 923,
+            "line": 19,
+            "column": 85
+          }
+        },
+        "applicationSpan": null,
+        "rounded": false
+      },
+      {
+        "occurrence": 3,
+        "status": "passed",
+        "message": null,
+        "ruleset": null,
+        "span": {
+          "source_id": "demo-desktop/v1/model.dsl",
+          "start": {
+            "offset": 932,
+            "line": 20,
+            "column": 9
+          },
+          "end": {
+            "offset": 1016,
+            "line": 20,
+            "column": 93
+          }
+        },
+        "applicationSpan": null,
+        "rounded": false
+      },
+      {
+        "occurrence": 4,
+        "status": "passed",
+        "message": null,
+        "ruleset": null,
+        "span": {
+          "source_id": "demo-desktop/v1/model.dsl",
+          "start": {
+            "offset": 1025,
+            "line": 21,
+            "column": 9
+          },
+          "end": {
+            "offset": 1116,
+            "line": 21,
+            "column": 100
+          }
+        },
+        "applicationSpan": null,
+        "rounded": false
+      },
+      {
+        "occurrence": 5,
+        "status": "passed",
+        "message": null,
+        "ruleset": null,
+        "span": {
+          "source_id": "demo-desktop/v1/model.dsl",
+          "start": {
+            "offset": 1125,
+            "line": 22,
+            "column": 9
+          },
+          "end": {
+            "offset": 1217,
+            "line": 22,
+            "column": 101
+          }
+        },
+        "applicationSpan": null,
+        "rounded": false
+      },
+      {
+        "occurrence": 6,
+        "status": "passed",
+        "message": null,
+        "ruleset": null,
+        "span": {
+          "source_id": "demo-desktop/v1/model.dsl",
+          "start": {
+            "offset": 1226,
+            "line": 23,
+            "column": 9
+          },
+          "end": {
+            "offset": 1317,
+            "line": 23,
+            "column": 100
+          }
+        },
+        "applicationSpan": null,
+        "rounded": false
+      },
+      {
+        "occurrence": 7,
+        "status": "passed",
+        "message": null,
+        "ruleset": null,
+        "span": {
+          "source_id": "demo-desktop/v1/model.dsl",
+          "start": {
+            "offset": 1326,
+            "line": 24,
+            "column": 9
+          },
+          "end": {
+            "offset": 1394,
+            "line": 24,
+            "column": 77
+          }
+        },
+        "applicationSpan": null,
+        "rounded": false
+      },
+      {
+        "occurrence": 8,
+        "status": "passed",
+        "message": null,
+        "ruleset": null,
+        "span": {
+          "source_id": "demo-desktop/v1/model.dsl",
+          "start": {
+            "offset": 1403,
+            "line": 25,
+            "column": 9
+          },
+          "end": {
+            "offset": 1509,
+            "line": 25,
+            "column": 115
+          }
+        },
+        "applicationSpan": null,
+        "rounded": false
+      }
+    ]
+  },
+  "sha256": {
+    "model.dsl": "ecd7daff36f95b02ba031e76acae3557c2f80566487d3a2226e482774207923a",
+    "catalog.json": "dd46a609a9b7ba38ad4a7f96d102b9913865ef90f78fed4d368d49ab37d0b203",
+    "types.json": "ae51bf8f374545029b8a90dd9b8171ba4f93bc35f8fc15a2b9a0b6140fb70f36",
+    "completion.json": "a5e9eb83d71e2838ca6b479153568df85e42b85be5dec055928e9df4a02ebd99",
+    "backend.json": "79ea46f06ce4f91feeffa86740d47fd372a4e2e8da1547373dd8b8dbea82e571",
+    "definition.json": "e9490b1a0fb69d126d0c3e04318e99d2f81fcbf1dfafbbb2797c41d479072263"
+  }
+}

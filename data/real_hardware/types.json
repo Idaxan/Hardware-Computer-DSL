@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "units": [
+    {
+      "symbol": "W",
+      "dimension": "power",
+      "factor": "1"
+    },
+    {
+      "symbol": "mm",
+      "dimension": "length",
+      "factor": "1"
+    },
+    {
+      "symbol": "B",
+      "dimension": "capacity",
+      "factor": "1"
+    },
+    {
+      "symbol": "GB",
+      "dimension": "capacity",
+      "factor": "1000000000"
+    },
+    {
+      "symbol": "Hz",
+      "dimension": "frequency",
+      "factor": "1"
+    },
+    {
+      "symbol": "MHz",
+      "dimension": "frequency",
+      "factor": "1000000"
+    },
+    {
+      "symbol": "rpm",
+      "dimension": "rotation_rate",
+      "factor": "1"
+    },
+    {
+      "symbol": "GiB",
+      "dimension": "capacity",
+      "factor": "1073741824"
+    }
+  ],
+  "canonical": {
+    "power": "W",
+    "length": "mm",
+    "capacity": "B",
+    "frequency": "Hz",
+    "rotation_rate": "rpm"
+  },
+  "categories": {
+    "CPU": {
+      "Socket": {
+        "type": {
+          "kind": "string"
+        }
+      },
+      "Architecture": {
+        "type": {
+          "kind": "string"
+        }
+      },
+      "CoreCount": {
+        "type": {
+          "kind": "integer"
+        }
+      },
+      "TDP": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "power"
+        }
+      },
+      "IntegratedGraphics": {
+        "type": {
+          "kind": "boolean"
+        }
+      }
+    },
+    "RAM": {
+      "Standards": {
+        "type": {
+          "kind": "array",
+          "element": {
+            "kind": "string"
+          }
+        }
+      },
+      "Capacity": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "capacity"
+        }
+      },
+      "FormFactor": {
+        "type": {
+          "kind": "string"
+        }
+      },
+      "Frequency": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "frequency"
+        }
+      }
+    },
+    "SSD": {
+      "Interface": {
+        "type": {
+          "kind": "string"
+        }
+      },
+      "Capacity": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "capacity"
+        }
+      },
+      "FormFactor": {
+        "type": {
+          "kind": "string"
+        }
+      }
+    },
+    "HDD": {
+      "Interface": {
+        "type": {
+          "kind": "string"
+        }
+      },
+      "Capacity": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "capacity"
+        }
+      },
+      "FormFactor": {
+        "type": {
+          "kind": "string"
+        }
+      }
+    },
+    "GPU": {
+      "GPUType": {
+        "type": {
+          "kind": "string"
+        }
+      },
+      "VRAM": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "capacity"
+        }
+      },
+      "TDP": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "power"
+        }
+      },
+      "Length_mm": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "length"
+        }
+      }
+    },
+    "Fan": {
+      "Size": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "length"
+        }
+      },
+      "PowerDraw": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "power"
+        }
+      },
+      "Speed": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "rotation_rate"
+        }
+      }
+    },
+    "Motherboard": {
+      "Socket": {
+        "type": {
+          "kind": "string"
+        }
+      },
+      "FormFactor": {
+        "type": {
+          "kind": "string"
+        }
+      },
+      "RAM_Type": {
+        "type": {
+          "kind": "string"
+        }
+      },
+      "RAM_FormFactor": {
+        "type": {
+          "kind": "string"
+        }
+      },
+      "RAMSlots": {
+        "type": {
+          "kind": "integer"
+        }
+      },
+      "StorageInterfaces": {
+        "type": {
+          "kind": "array",
+          "element": {
+            "kind": "string"
+          }
+        }
+      }
+    },
+    "PSU": {
+      "Wattage": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "power"
+        }
+      },
+      "FormFactor": {
+        "type": {
+          "kind": "string"
+        }
+      }
+    },
+    "Chassis": {
+      "SupportedFormFactors": {
+        "type": {
+          "kind": "array",
+          "element": {
+            "kind": "string"
+          }
+        }
+      },
+      "MaxGPU_mm": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "length"
+        }
+      }
+    }
+  }
+}

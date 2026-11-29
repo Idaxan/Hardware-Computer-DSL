@@ -1,0 +1,17 @@
+{
+  "documentId": "published-desktop.dsl",
+  "documentVersion": 1,
+  "source": "// Synthetic demonstration, not a vendor-approved or fully validated build.\nDesktop \"Starter\" {\n    Config Processor {\n        minSelections: 1\n        maxSelections: 1\n        Standard { ModelRef: \"sample-cpu-a6\" Instance: \"MainCPU\" }\n        IncompatibleDemo { ModelRef: \"sample-cpu-b8\" Instance: \"MainCPU\" }\n    }\n    Motherboard Board { ModelRef: \"sample-motherboard-a-ddr5\" }\n    RAM Memory { ModelRef: \"sample-ram-ddr5-32\" }\n    SSD SystemDisk { ModelRef: \"sample-ssd-nvme-1000\" }\n    HDD ArchiveDisk { ModelRef: \"sample-hdd-sata-2000\" }\n    GPU Graphics { ModelRef: \"sample-gpu-standard-12\" }\n    Fan CaseFan { ModelRef: \"sample-fan-120\" }\n    PSU Supply { ModelRef: \"sample-psu-650\" }\n    Chassis Case { ModelRef: \"sample-chassis-tower\" }\n    Constraints {\n        require MainCPU.Socket == Board.Socket else \"CPU socket mismatch\"\n        require Memory.Standards contains Board.RAM_Type else \"Memory type mismatch\"\n        require Memory.FormFactor == Board.RAM_FormFactor else \"Memory form factor mismatch\"\n        require Board.StorageInterfaces contains SystemDisk.Interface else \"SSD interface mismatch\"\n        require Board.StorageInterfaces contains ArchiveDisk.Interface else \"HDD interface mismatch\"\n        require Case.SupportedFormFactors contains Board.FormFactor else \"Motherboard does not fit\"\n        require Graphics.Length_mm <= Case.MaxGPU_mm else \"GPU does not fit\"\n        require Supply.Wattage >= MainCPU.TDP + Graphics.TDP + 100 W else \"Insufficient illustrative power budget\"\n    }\n}\n",
+  "computer": "Starter",
+  "catalogId": "starter-json",
+  "typeProfileId": "starter-types",
+  "completionProfileId": "illustrative-desktop",
+  "mode": "complete",
+  "selections": {
+    "Processor": [
+      "Standard"
+    ]
+  },
+  "modelId": "demo-desktop",
+  "modelVersion": 1
+}

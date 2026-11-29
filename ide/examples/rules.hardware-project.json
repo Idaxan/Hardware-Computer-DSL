@@ -1,0 +1,132 @@
+{
+  "format": "hardware-dsl-project",
+  "version": 3,
+  "draft": {
+    "modelType": "Desktop",
+    "name": "RulesDesktop",
+    "components": [
+      {
+        "category": "CPU",
+        "name": "MainCPU",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "amd-ryzen-7600",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "Motherboard",
+        "name": "Board",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "msi-pro-b650-p-wifi",
+            "unit": ""
+          }
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "name": "MemoryChoice",
+        "minSelections": "1",
+        "maxSelections": "1",
+        "options": [
+          {
+            "name": "Basic",
+            "components": [
+              {
+                "modelRef": "kingston-kvr48u40bs6-8",
+                "quantity": "1",
+                "instancePrefix": "RAM"
+              }
+            ]
+          },
+          {
+            "name": "Upgrade",
+            "components": [
+              {
+                "modelRef": "kingston-kvr48u40bs8-16",
+                "quantity": "2",
+                "instancePrefix": "RAM"
+              },
+              {
+                "modelRef": "samsung-990-pro-1tb",
+                "quantity": "1",
+                "instancePrefix": "Disk"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "rules": {
+      "rulesets": [
+        {
+          "name": "SocketMatch",
+          "requirements": [
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "MainCPU.Socket",
+                "unit": ""
+              },
+              "operator": "==",
+              "right": {
+                "type": "reference",
+                "value": "Board.Socket",
+                "unit": ""
+              },
+              "message": "CPU socket mismatch"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        [
+          {
+            "kind": "apply",
+            "ruleset": "SocketMatch"
+          }
+        ],
+        [
+          {
+            "kind": "require",
+            "left": {
+              "type": "reference",
+              "value": "RAM_1.Capacity",
+              "unit": ""
+            },
+            "operator": ">=",
+            "right": {
+              "type": "number",
+              "value": "8",
+              "unit": "GiB"
+            },
+            "message": "At least 8 GiB required per first RAM module"
+          },
+          {
+            "kind": "require",
+            "left": {
+              "type": "reference",
+              "value": "MainCPU.TDP",
+              "unit": ""
+            },
+            "operator": "<=",
+            "right": {
+              "type": "number",
+              "value": "65",
+              "unit": "W"
+            },
+            "message": "CPU default TDP exceeds the declared limit"
+          }
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": "Starter",
+  "modelType": "Desktop",
+  "fixedComponents": [
+    {
+      "productId": "sample-motherboard-a-ddr5",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "sample-motherboard-a-ddr5"
+      },
+      "instanceName": "Board",
+      "category": "Motherboard"
+    },
+    {
+      "productId": "sample-ram-ddr5-32",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "sample-ram-ddr5-32"
+      },
+      "instanceName": "Memory",
+      "category": "RAM"
+    },
+    {
+      "productId": "sample-ssd-nvme-1000",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "sample-ssd-nvme-1000"
+      },
+      "instanceName": "SystemDisk",
+      "category": "SSD"
+    },
+    {
+      "productId": "sample-hdd-sata-2000",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "sample-hdd-sata-2000"
+      },
+      "instanceName": "ArchiveDisk",
+      "category": "HDD"
+    },
+    {
+      "productId": "sample-gpu-standard-12",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "sample-gpu-standard-12"
+      },
+      "instanceName": "Graphics",
+      "category": "GPU"
+    },
+    {
+      "productId": "sample-fan-120",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "sample-fan-120"
+      },
+      "instanceName": "CaseFan",
+      "category": "Fan"
+    },
+    {
+      "productId": "sample-psu-650",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "sample-psu-650"
+      },
+      "instanceName": "Supply",
+      "category": "PSU"
+    },
+    {
+      "productId": "sample-chassis-tower",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "sample-chassis-tower"
+      },
+      "instanceName": "Case",
+      "category": "Chassis"
+    }
+  ],
+  "configurationGroups": [
+    {
+      "id": "Processor",
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "Standard",
+          "components": [
+            {
+              "productId": "sample-cpu-a6",
+              "quantity": 1,
+              "instancePrefix": null,
+              "properties": {
+                "ModelRef": "sample-cpu-a6",
+                "Instance": "MainCPU"
+              }
+            }
+          ],
+          "properties": {
+            "ModelRef": "sample-cpu-a6",
+            "Instance": "MainCPU"
+          }
+        },
+        {
+          "id": "IncompatibleDemo",
+          "components": [
+            {
+              "productId": "sample-cpu-b8",
+              "quantity": 1,
+              "instancePrefix": null,
+              "properties": {
+                "ModelRef": "sample-cpu-b8",
+                "Instance": "MainCPU"
+              }
+            }
+          ],
+          "properties": {
+            "ModelRef": "sample-cpu-b8",
+            "Instance": "MainCPU"
+          }
+        }
+      ]
+    }
+  ]
+}

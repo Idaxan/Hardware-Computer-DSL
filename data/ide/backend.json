@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "catalogs": {
+    "starter-json": {
+      "backend": "json",
+      "path": "../starter/catalog.json",
+      "revision": "starter-samples-v1"
+    },
+    "starter-mongo": {
+      "backend": "mongo",
+      "uri_env": "HARDWARE_DSL_MONGO_URI",
+      "database": "hardware_dsl",
+      "collection": "catalog_snapshots",
+      "revision": "starter-samples-v1"
+    },
+    "real-json": {
+      "backend": "json",
+      "path": "../real_hardware/catalog.json",
+      "revision": "real-hardware-v1"
+    },
+    "real-mongo": {
+      "backend": "mongo",
+      "uri_env": "HARDWARE_DSL_MONGO_URI",
+      "database": "hardware_dsl",
+      "collection": "catalog_snapshots",
+      "revision": "real-hardware-v1"
+    }
+  },
+  "type_profiles": {
+    "starter-types": "../starter/types.json",
+    "real-types": "../real_hardware/types.json"
+  },
+  "completion_profiles": {
+    "illustrative-desktop": {
+      "path": "../../tests/fixtures/configuration/illustrative_completion_profiles.json",
+      "name": "illustrative-desktop"
+    },
+    "illustrative-laptop": {
+      "path": "../../tests/fixtures/configuration/illustrative_completion_profiles.json",
+      "name": "illustrative-laptop"
+    }
+  }
+}

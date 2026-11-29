@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "catalogs": {
+    "publication-catalog": {
+      "backend": "json",
+      "path": "catalog.json",
+      "revision": "starter-samples-v1"
+    }
+  },
+  "type_profiles": {
+    "publication-types": "types.json"
+  },
+  "completion_profiles": {
+    "publication-completion": {
+      "path": "completion.json",
+      "name": "illustrative-desktop"
+    }
+  }
+}

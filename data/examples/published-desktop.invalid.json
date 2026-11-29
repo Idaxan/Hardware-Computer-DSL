@@ -1,0 +1,249 @@
+{
+  "apiVersion": 1,
+  "id": "demo-desktop",
+  "version": 1,
+  "catalogSnapshot": "dd46a609a9b7ba38ad4a7f96d102b9913865ef90f78fed4d368d49ab37d0b203",
+  "status": "failed",
+  "mode": "complete",
+  "computer": "Starter",
+  "catalogId": "starter-json",
+  "catalogRevision": "starter-samples-v1",
+  "typeProfileId": "starter-types",
+  "completionProfileId": "illustrative-desktop",
+  "completion": {
+    "status": "satisfied",
+    "profile_name": "illustrative-desktop",
+    "missing": []
+  },
+  "constraintsEvaluated": true,
+  "diagnostics": [],
+  "stage": "constraints",
+  "instances": [
+    {
+      "name": "MainCPU",
+      "category": "CPU",
+      "catalogModelId": "sample-cpu-b8"
+    },
+    {
+      "name": "Board",
+      "category": "Motherboard",
+      "catalogModelId": "sample-motherboard-a-ddr5"
+    },
+    {
+      "name": "Memory",
+      "category": "RAM",
+      "catalogModelId": "sample-ram-ddr5-32"
+    },
+    {
+      "name": "SystemDisk",
+      "category": "SSD",
+      "catalogModelId": "sample-ssd-nvme-1000"
+    },
+    {
+      "name": "ArchiveDisk",
+      "category": "HDD",
+      "catalogModelId": "sample-hdd-sata-2000"
+    },
+    {
+      "name": "Graphics",
+      "category": "GPU",
+      "catalogModelId": "sample-gpu-standard-12"
+    },
+    {
+      "name": "CaseFan",
+      "category": "Fan",
+      "catalogModelId": "sample-fan-120"
+    },
+    {
+      "name": "Supply",
+      "category": "PSU",
+      "catalogModelId": "sample-psu-650"
+    },
+    {
+      "name": "Case",
+      "category": "Chassis",
+      "catalogModelId": "sample-chassis-tower"
+    }
+  ],
+  "selected": [
+    {
+      "group": "Processor",
+      "option": "IncompatibleDemo"
+    }
+  ],
+  "requirements": [
+    {
+      "occurrence": 1,
+      "status": "failed",
+      "message": "CPU socket mismatch",
+      "ruleset": null,
+      "span": {
+        "source_id": "demo-desktop/v1/model.dsl",
+        "start": {
+          "offset": 773,
+          "line": 18,
+          "column": 9
+        },
+        "end": {
+          "offset": 838,
+          "line": 18,
+          "column": 74
+        }
+      },
+      "applicationSpan": null,
+      "rounded": false
+    },
+    {
+      "occurrence": 2,
+      "status": "passed",
+      "message": null,
+      "ruleset": null,
+      "span": {
+        "source_id": "demo-desktop/v1/model.dsl",
+        "start": {
+          "offset": 847,
+          "line": 19,
+          "column": 9
+        },
+        "end": {
+          "offset": 923,
+          "line": 19,
+          "column": 85
+        }
+      },
+      "applicationSpan": null,
+      "rounded": false
+    },
+    {
+      "occurrence": 3,
+      "status": "passed",
+      "message": null,
+      "ruleset": null,
+      "span": {
+        "source_id": "demo-desktop/v1/model.dsl",
+        "start": {
+          "offset": 932,
+          "line": 20,
+          "column": 9
+        },
+        "end": {
+          "offset": 1016,
+          "line": 20,
+          "column": 93
+        }
+      },
+      "applicationSpan": null,
+      "rounded": false
+    },
+    {
+      "occurrence": 4,
+      "status": "passed",
+      "message": null,
+      "ruleset": null,
+      "span": {
+        "source_id": "demo-desktop/v1/model.dsl",
+        "start": {
+          "offset": 1025,
+          "line": 21,
+          "column": 9
+        },
+        "end": {
+          "offset": 1116,
+          "line": 21,
+          "column": 100
+        }
+      },
+      "applicationSpan": null,
+      "rounded": false
+    },
+    {
+      "occurrence": 5,
+      "status": "passed",
+      "message": null,
+      "ruleset": null,
+      "span": {
+        "source_id": "demo-desktop/v1/model.dsl",
+        "start": {
+          "offset": 1125,
+          "line": 22,
+          "column": 9
+        },
+        "end": {
+          "offset": 1217,
+          "line": 22,
+          "column": 101
+        }
+      },
+      "applicationSpan": null,
+      "rounded": false
+    },
+    {
+      "occurrence": 6,
+      "status": "passed",
+      "message": null,
+      "ruleset": null,
+      "span": {
+        "source_id": "demo-desktop/v1/model.dsl",
+        "start": {
+          "offset": 1226,
+          "line": 23,
+          "column": 9
+        },
+        "end": {
+          "offset": 1317,
+          "line": 23,
+          "column": 100
+        }
+      },
+      "applicationSpan": null,
+      "rounded": false
+    },
+    {
+      "occurrence": 7,
+      "status": "passed",
+      "message": null,
+      "ruleset": null,
+      "span": {
+        "source_id": "demo-desktop/v1/model.dsl",
+        "start": {
+          "offset": 1326,
+          "line": 24,
+          "column": 9
+        },
+        "end": {
+          "offset": 1394,
+          "line": 24,
+          "column": 77
+        }
+      },
+      "applicationSpan": null,
+      "rounded": false
+    },
+    {
+      "occurrence": 8,
+      "status": "passed",
+      "message": null,
+      "ruleset": null,
+      "span": {
+        "source_id": "demo-desktop/v1/model.dsl",
+        "start": {
+          "offset": 1403,
+          "line": 25,
+          "column": 9
+        },
+        "end": {
+          "offset": 1509,
+          "line": 25,
+          "column": 115
+        }
+      },
+      "applicationSpan": null,
+      "rounded": false
+    }
+  ],
+  "commerce": {
+    "readyForCheckout": false,
+    "pricingStatus": "not_checked",
+    "inventoryStatus": "not_checked"
+  }
+}

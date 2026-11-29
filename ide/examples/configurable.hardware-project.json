@@ -1,0 +1,68 @@
+{
+  "format": "hardware-dsl-project",
+  "version": 2,
+  "draft": {
+    "modelType": "Desktop",
+    "name": "ConfigurableDesktop",
+    "components": [
+      {
+        "category": "CPU",
+        "name": "MainCPU",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "amd-ryzen-7600",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "Motherboard",
+        "name": "Board",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "msi-pro-b650-p-wifi",
+            "unit": ""
+          }
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "name": "MemoryChoice",
+        "minSelections": "1",
+        "maxSelections": "1",
+        "options": [
+          {
+            "name": "Basic",
+            "components": [
+              {
+                "modelRef": "kingston-kvr48u40bs6-8",
+                "quantity": "1",
+                "instancePrefix": "RAM"
+              }
+            ]
+          },
+          {
+            "name": "Upgrade",
+            "components": [
+              {
+                "modelRef": "kingston-kvr48u40bs8-16",
+                "quantity": "2",
+                "instancePrefix": "RAM"
+              },
+              {
+                "modelRef": "samsung-990-pro-1tb",
+                "quantity": "1",
+                "instancePrefix": "Disk"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+# Published artifacts are integrity-hashed; preserve their exact bytes in Git.
+* -text whitespace=cr-at-eol
