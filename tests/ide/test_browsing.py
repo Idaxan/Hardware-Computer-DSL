@@ -87,3 +87,7 @@ def test_dynamic_category_exact_numbers_and_changed_snapshot(tmp_path):
         assert response.status_code==409
         catalog.write_text('{}')
         assert client.get('/api/v1/catalogs/custom/categories').status_code==503
+
+
+# Keep historical examples independent of the current IDE defaults.
+pytestmark = pytest.mark.usefixtures("legacy_resources")

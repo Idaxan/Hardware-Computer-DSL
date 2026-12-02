@@ -188,6 +188,39 @@ $('save-project').onclick = () => {
   } catch (error) { notice(error.message, true); }
 };
 
+function openEditableProject(draft, name) {
+  if ((unsavedDraft || componentPending) && !window.confirm('Replace the current unsaved draft? Save project first to keep it.')) return false;
+  authorDraft = draft;
+  authorMode = true; authorDirty = true; unsavedDraft = false; generatedSource = null;
+  clearComponent();
+  $('author-type').value = draft.modelType; $('author-name').value = draft.name;
+  $('author-panel').hidden = false; renderDraftList();
+  window.showView?.('builder');
+  version++; ast = null; source = ''; documentId = '';
+  $('source').value = ''; $('document-name').textContent = name;
+  options('computer', []); invalidate(); draw();
+  return true;
+}
+
+window.loadStarterProject = async data => {
+  const draft = DSLProject.decode(JSON.stringify(data.project));
+  const candidate = DSLAuthor.generate(draft);
+  if (!openEditableProject(draft, data.documentId)) return;
+  for (const [id, key] of [['catalog','catalogId'], ['types','typeProfileId'], ['completion','completionProfileId'], ['mode','mode']]) {
+    $(id).value = data.settings[key];
+    $(id).dispatchEvent(new Event('change'));
+  }
+  await load(candidate, data.documentId);
+  if (!ast) return;
+  generatedSource = candidate; authorDirty = false;
+  document.querySelectorAll('#options input').forEach(box => {
+    box.checked = (data.settings.selections[box.dataset.group] || []).includes(box.value);
+  });
+  invalidate();
+  window.showView?.('builder');
+  notice('CompleteDesktop is ready to edit. Standard16 and Complete-mode profiles are selected. Open Validation and click Validate computer.');
+};
+
 $('project-file').onchange = event => {
   const file = event.target.files[0];
   event.target.value = '';
@@ -196,16 +229,7 @@ $('project-file').onchange = event => {
     if (file.size > DSLProject.MAX_BYTES) throw new Error('Project exceeds the 1 MiB limit.');
     const draft = DSLProject.decode(await file.text());
     // Do not touch the existing document until the whole incoming project is accepted.
-    if (unsavedDraft && !window.confirm('Replace the current unsaved draft? Save project first to keep it.')) return;
-    authorDraft = draft;
-    authorMode = true; authorDirty = true; unsavedDraft = false; generatedSource = null;
-    clearComponent();
-    $('author-type').value = draft.modelType; $('author-name').value = draft.name;
-    $('author-panel').hidden = false; renderDraftList();
-    window.showView?.('builder');
-    version++; ast = null; source = ''; documentId = '';
-    $('source').value = ''; $('document-name').textContent = file.name;
-    options('computer', []); invalidate(); draw();
+    if (!openEditableProject(draft, file.name)) return;
     notice('Editable project opened. Apply draft to parse it, then validate using your chosen catalog and profiles.');
   });
 };

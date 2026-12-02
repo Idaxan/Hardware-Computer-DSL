@@ -37,7 +37,7 @@ def test_browser_origin(client,origin,status):
     result=client.get('/api/v1/examples/starter',headers={'Origin':origin,'X-DSL-Token':TOKEN})
     assert result.status_code==status
     if status==200:
-        assert result.json()['source']==(Path(__file__).resolve().parents[2]/'data/starter/desktop.dsl').read_text(encoding='utf-8')
+        assert result.json()['source']==(Path(__file__).resolve().parents[2]/'ide/examples/complete-desktop.dsl').read_text(encoding='utf-8')
 
 
 def test_local_origin_still_requires_token(client):

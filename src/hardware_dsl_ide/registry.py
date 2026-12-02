@@ -64,7 +64,7 @@ class ResourceRegistry:
             raise ValueError('Managed catalog aliases are reserved for published revisions')
 
     def mongo_target(self):
-        row = self._data['catalogs'].get('real-mongo')
+        row = self._data['catalogs'].get('complete-desktop-mongo') or self._data['catalogs'].get('real-mongo')
         if not row or row['backend'] != 'mongo':
             raise RegistryError('IDE_MONGO_TARGET_NOT_CONFIGURED',503)
         return dict(row)
@@ -76,7 +76,7 @@ class ResourceRegistry:
             if path.is_symlink() or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]{0,63}',revision):
                 continue
             rows['managed-json-'+revision] = dict(backend='json',revision='managed-'+revision,path=str(path))
-            target=self._data['catalogs'].get('real-mongo')
+            target=self._data['catalogs'].get('complete-desktop-mongo') or self._data['catalogs'].get('real-mongo')
             if target and target['backend']=='mongo':
                 rows['managed-mongo-'+revision] = {**target,'revision':'managed-'+revision}
         return rows

@@ -78,3 +78,7 @@ def test_reopened_project_reaches_validation(monkeypatch):
     assert result['status'] == 'passed'
     assert result['completion']['status'] == 'profile_missing'
     assert result['instances'][0]['name'] == 'RestoredCPU'
+
+
+# Keep historical examples independent of the current IDE defaults.
+pytestmark = [pytestmark, pytest.mark.usefixtures("legacy_resources")]

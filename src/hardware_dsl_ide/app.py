@@ -1,5 +1,6 @@
 """Authenticated local parse/validation adapter; resources are server configured."""
 from dataclasses import asdict
+import json
 import os
 import secrets
 from pathlib import Path
@@ -149,7 +150,14 @@ def create_app(*, token=None, registry=None, published_dir=None):
 
     @app.get('/api/v1/examples/starter')
     def starter():
-        return {'documentId': 'starter.dsl', 'source': (root / 'data/starter/desktop.dsl').read_text(encoding='utf-8')}
+        return {
+            'documentId': 'complete-desktop.dsl',
+            'source': (root / 'ide/examples/complete-desktop.dsl').read_text(encoding='utf-8'),
+            'project': json.loads((root / 'ide/examples/complete-desktop.hardware-project.json').read_text(encoding='utf-8')),
+            'settings': dict(catalogId='complete-desktop-json', typeProfileId='complete-desktop-types',
+                             completionProfileId='real-desktop-v1', mode='complete',
+                             selections={'MemoryChoice': ['Standard16']}),
+        }
 
     @app.exception_handler(RequestValidationError)
     async def request_error(request: Request, exc):

@@ -11,6 +11,10 @@ Current IDE status (2026-11-21): Steps 1–12 approved; Step 13 local usability/
 candidate implemented for review. Earlier status text above describes historical milestones.
 
 - [Current IDE user guide](IDE_USER_GUIDE.md): startup and all implemented workflows.
+- [40-product catalog guide](DESKTOP_CATALOG_V2_GUIDE.md): five products per category, only JSON/Mongo active, replacing components, validating and publishing; [verification](DESKTOP_CATALOG_V2_VERIFICATION.md).
+- [Complete desktop walkthrough](COMPLETE_DESKTOP_WALKTHROUGH.md): beginner steps for three RAM choices, 15 rules, Complete-mode validation and confirmed website publication.
+- [Real desktop completeness](REAL_DESKTOP_COMPLETENESS.md): curated complete-mode example, CPU cooler, strict facts and 15 compatibility rules; awaiting review.
+- [Catalog expansion v2 and finishing priorities](CATALOG_EXPANSION_V2.md): 24-product revision, grammar locations, and proposed release milestones.
 - [Confirmed IDE publication](IDE_PUBLISH_BUTTON.md): validate, confirm and publish a computer version without PowerShell requests.
 - [Beginner desktop walkthrough](DESKTOP_THREE_OPTIONS_WALKTHROUGH.md): three hardware options, explicit rules, validation, and local website publication.
 - [Inline validation and compact catalog editing](IDE_VALIDATION_FEEDBACK.md): implementation, evidence, and visual acceptance limitations.

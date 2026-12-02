@@ -82,3 +82,7 @@ def test_configuration_ui_handlers_and_pending_edit_guards():
     subprocess.run([NODE,str(Path(__file__).with_name('config_ui_smoke.cjs')),
                     str(ROOT/'ide/frontend/config-ui.js'),str(ROOT/'ide/frontend/author.js')],
                    check=True,capture_output=True,text=True,timeout=10)
+
+
+# Keep historical examples independent of the current IDE defaults.
+pytestmark = [pytestmark, pytest.mark.usefixtures("legacy_resources")]

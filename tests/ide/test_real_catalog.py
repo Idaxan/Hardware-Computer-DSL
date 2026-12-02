@@ -114,3 +114,7 @@ def test_seed_command_preserves_exact_file_bytes(tmp_path, monkeypatch):
     monkeypatch.setattr(pymongo, 'MongoClient', mongo)
     assert seed.main() == 0
     assert publish_spy.call_args.args[1] == text
+
+
+# Keep historical examples independent of the current IDE defaults.
+pytestmark = pytest.mark.usefixtures("legacy_resources")

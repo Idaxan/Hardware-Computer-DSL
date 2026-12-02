@@ -1,0 +1,544 @@
+{
+  "revision": "complete-desktop-v2",
+  "policy": "Manufacturer facts verified 2026-11-29. Required profile fields covered; normalization and conservative fit assumptions recorded per model. Not an exhaustive compatibility certification.",
+  "models": {
+    "amd-ryzen-7600": {
+      "urls": [
+        "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7600.html"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Architecture",
+        "CoreCount",
+        "IntegratedGraphics",
+        "Socket",
+        "TDP"
+      ],
+      "notes": "Default manufacturer TDP, not peak electrical draw. IntegratedGraphics=true from Radeon graphics specification. Socket match does not verify installed BIOS, cooling performance or memory speed."
+    },
+    "amd-ryzen-7700": {
+      "urls": [
+        "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7700.html"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Architecture",
+        "CoreCount",
+        "IntegratedGraphics",
+        "Socket",
+        "TDP"
+      ],
+      "notes": "Default manufacturer TDP, not peak electrical draw. IntegratedGraphics=true from Radeon graphics specification. Socket match does not verify installed BIOS, cooling performance or memory speed."
+    },
+    "amd-ryzen-7900": {
+      "urls": [
+        "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-9-7900.html"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Architecture",
+        "CoreCount",
+        "IntegratedGraphics",
+        "Socket",
+        "TDP"
+      ],
+      "notes": "Default manufacturer TDP, not peak electrical draw. IntegratedGraphics=true from Radeon graphics specification. Socket match does not verify installed BIOS, cooling performance or memory speed."
+    },
+    "amd-ryzen-9600x": {
+      "urls": [
+        "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9600x.html"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Architecture",
+        "CoreCount",
+        "IntegratedGraphics",
+        "Socket",
+        "TDP"
+      ],
+      "notes": "Default manufacturer TDP, not peak electrical draw. IntegratedGraphics=true from Radeon graphics specification. Socket match does not verify installed BIOS, cooling performance or memory speed."
+    },
+    "amd-ryzen-9700x": {
+      "urls": [
+        "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Architecture",
+        "CoreCount",
+        "IntegratedGraphics",
+        "Socket",
+        "TDP"
+      ],
+      "notes": "Default manufacturer TDP, not peak electrical draw. IntegratedGraphics=true from Radeon graphics specification. Socket match does not verify installed BIOS, cooling performance or memory speed."
+    },
+    "msi-mag-b650-tomahawk-wifi": {
+      "urls": [
+        "https://www.msi.com/Motherboard/MAG-B650-TOMAHAWK-WIFI/Specification"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "FormFactor",
+        "PrimaryM2FormFactors",
+        "PrimaryM2Interface",
+        "PrimaryM2Slots",
+        "RAMSlots",
+        "RAM_FormFactor",
+        "RAM_Type",
+        "Socket"
+      ],
+      "notes": "mATX normalized to MicroATX; desktop DDR5 slots normalized to DIMM. Only M2_1 is modeled, not all physical slots. PCIe NVMe normalized to NVMe. BIOS, QVL, memory speed and secondary lane sharing are not verified."
+    },
+    "msi-pro-b650-p-wifi": {
+      "urls": [
+        "https://www.msi.com/Motherboard/PRO-B650-P-WIFI/Specification"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "FormFactor",
+        "PrimaryM2FormFactors",
+        "PrimaryM2Interface",
+        "PrimaryM2Slots",
+        "RAMSlots",
+        "RAM_FormFactor",
+        "RAM_Type",
+        "Socket"
+      ],
+      "notes": "mATX normalized to MicroATX; desktop DDR5 slots normalized to DIMM. Only M2_1 is modeled, not all physical slots. PCIe NVMe normalized to NVMe. BIOS, QVL, memory speed and secondary lane sharing are not verified."
+    },
+    "msi-b650-gaming-plus-wifi": {
+      "urls": [
+        "https://www.msi.com/Motherboard/B650-GAMING-PLUS-WIFI/Specification"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "FormFactor",
+        "PrimaryM2FormFactors",
+        "PrimaryM2Interface",
+        "PrimaryM2Slots",
+        "RAMSlots",
+        "RAM_FormFactor",
+        "RAM_Type",
+        "Socket"
+      ],
+      "notes": "mATX normalized to MicroATX; desktop DDR5 slots normalized to DIMM. Only M2_1 is modeled, not all physical slots. PCIe NVMe normalized to NVMe. BIOS, QVL, memory speed and secondary lane sharing are not verified."
+    },
+    "msi-pro-b650m-a-wifi": {
+      "urls": [
+        "https://www.msi.com/Motherboard/PRO-B650M-A-WIFI/Specification"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "FormFactor",
+        "PrimaryM2FormFactors",
+        "PrimaryM2Interface",
+        "PrimaryM2Slots",
+        "RAMSlots",
+        "RAM_FormFactor",
+        "RAM_Type",
+        "Socket"
+      ],
+      "notes": "mATX normalized to MicroATX; desktop DDR5 slots normalized to DIMM. Only M2_1 is modeled, not all physical slots. PCIe NVMe normalized to NVMe. BIOS, QVL, memory speed and secondary lane sharing are not verified."
+    },
+    "msi-mag-b650m-mortar-wifi": {
+      "urls": [
+        "https://www.msi.com/Motherboard/MAG-B650M-MORTAR-WIFI/Specification"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "FormFactor",
+        "PrimaryM2FormFactors",
+        "PrimaryM2Interface",
+        "PrimaryM2Slots",
+        "RAMSlots",
+        "RAM_FormFactor",
+        "RAM_Type",
+        "Socket"
+      ],
+      "notes": "mATX normalized to MicroATX; desktop DDR5 slots normalized to DIMM. Only M2_1 is modeled, not all physical slots. PCIe NVMe normalized to NVMe. BIOS, QVL, memory speed and secondary lane sharing are not verified."
+    },
+    "kingston-kvr48u40bs6-8": {
+      "urls": [
+        "https://www.kingston.com/datasheets/KVR48U40BS6-8.pdf"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Capacity",
+        "FormFactor",
+        "Standards"
+      ],
+      "notes": "One physical 288-pin DIMM, not a kit. Binary memory capacity normalized to GiB. DDR5-4800/5600 transfer rate is not stored as MHz; operating speed, ranks and QVL are outside current rules."
+    },
+    "kingston-kvr48u40bs8-16": {
+      "urls": [
+        "https://www.kingston.com/datasheets/KVR48U40BS8-16.pdf"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Capacity",
+        "FormFactor",
+        "Standards"
+      ],
+      "notes": "One physical 288-pin DIMM, not a kit. Binary memory capacity normalized to GiB. DDR5-4800/5600 transfer rate is not stored as MHz; operating speed, ranks and QVL are outside current rules."
+    },
+    "kingston-kvr48u40bd8-32": {
+      "urls": [
+        "https://www.kingston.com/datasheets/KVR48U40BD8-32.pdf"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Capacity",
+        "FormFactor",
+        "Standards"
+      ],
+      "notes": "One physical 288-pin DIMM, not a kit. Binary memory capacity normalized to GiB. DDR5-4800/5600 transfer rate is not stored as MHz; operating speed, ranks and QVL are outside current rules."
+    },
+    "kingston-kvr56u46bs8-16": {
+      "urls": [
+        "https://www.kingston.com/datasheets/KVR56U46BS8-16.pdf"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Capacity",
+        "FormFactor",
+        "Standards"
+      ],
+      "notes": "One physical 288-pin DIMM, not a kit. Binary memory capacity normalized to GiB. DDR5-4800/5600 transfer rate is not stored as MHz; operating speed, ranks and QVL are outside current rules."
+    },
+    "kingston-kvr56u46bd8-32": {
+      "urls": [
+        "https://www.kingston.com/datasheets/KVR56U46BD8-32.pdf"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Capacity",
+        "FormFactor",
+        "Standards"
+      ],
+      "notes": "One physical 288-pin DIMM, not a kit. Binary memory capacity normalized to GiB. DDR5-4800/5600 transfer rate is not stored as MHz; operating speed, ranks and QVL are outside current rules."
+    },
+    "samsung-990-pro-1tb": {
+      "urls": [
+        "https://download.semiconductor.samsung.com/resources/data-sheet/samsung_nvme_ssd_990_pro_datasheet_rev.2.0.pdf"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Capacity",
+        "FormFactor",
+        "Interface"
+      ],
+      "notes": "Bare drive variant. Advertised decimal TB normalized to GB. PCIe/NVMe normalized to NVMe. Performance, endurance and firmware health are not validated."
+    },
+    "samsung-990-pro-2tb": {
+      "urls": [
+        "https://download.semiconductor.samsung.com/resources/data-sheet/samsung_nvme_ssd_990_pro_datasheet_rev.2.0.pdf"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Capacity",
+        "FormFactor",
+        "Interface"
+      ],
+      "notes": "Bare drive variant. Advertised decimal TB normalized to GB. PCIe/NVMe normalized to NVMe. Performance, endurance and firmware health are not validated."
+    },
+    "samsung-990-pro-4tb": {
+      "urls": [
+        "https://download.semiconductor.samsung.com/resources/data-sheet/samsung_nvme_ssd_990_pro_datasheet_rev.2.0.pdf"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Capacity",
+        "FormFactor",
+        "Interface"
+      ],
+      "notes": "Bare drive variant. Advertised decimal TB normalized to GB. PCIe/NVMe normalized to NVMe. Performance, endurance and firmware health are not validated."
+    },
+    "samsung-980-pro-1tb": {
+      "urls": [
+        "https://download.semiconductor.samsung.com/resources/data-sheet/Samsung-NVMe-SSD-980-PRO-Data-Sheet_Rev.2.1_10129504060695.pdf"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Capacity",
+        "FormFactor",
+        "Interface"
+      ],
+      "notes": "Bare drive variant. Advertised decimal TB normalized to GB. PCIe/NVMe normalized to NVMe. Performance, endurance and firmware health are not validated."
+    },
+    "samsung-980-pro-2tb": {
+      "urls": [
+        "https://download.semiconductor.samsung.com/resources/data-sheet/Samsung-NVMe-SSD-980-PRO-Data-Sheet_Rev.2.1_10129504060695.pdf"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Capacity",
+        "FormFactor",
+        "Interface"
+      ],
+      "notes": "Bare drive variant. Advertised decimal TB normalized to GB. PCIe/NVMe normalized to NVMe. Performance, endurance and firmware health are not validated."
+    },
+    "msi-geforce-rtx-4060-ventus-2x-black-8g-oc": {
+      "urls": [
+        "https://www.msi.com/Graphics-Card/GeForce-RTX-4060-VENTUS-2X-BLACK-8G-OC/Specification"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "GPUType",
+        "Length_mm",
+        "PCIe8PinRequired",
+        "RecommendedPSU",
+        "VRAM"
+      ],
+      "notes": "Discrete inferred from add-in card; VRAM normalized to GiB. First physical dimension is length. PSU recommendation is manufacturer system recommendation, not summed power. Width/slot clearance and full-system power are not modeled. Only conventional PCIe 8-pin connectors are represented."
+    },
+    "msi-geforce-rtx-4060-ti-ventus-2x-black-8g-oc": {
+      "urls": [
+        "https://www.msi.com/Graphics-Card/GeForce-RTX-4060-Ti-VENTUS-2X-BLACK-8G-OC/Specification"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "GPUType",
+        "Length_mm",
+        "PCIe8PinRequired",
+        "RecommendedPSU",
+        "VRAM"
+      ],
+      "notes": "Discrete inferred from add-in card; VRAM normalized to GiB. First physical dimension is length. PSU recommendation is manufacturer system recommendation, not summed power. Width/slot clearance and full-system power are not modeled. Only conventional PCIe 8-pin connectors are represented."
+    },
+    "msi-geforce-rtx-3060-ventus-2x-12g-oc": {
+      "urls": [
+        "https://www.msi.com/Graphics-Card/GeForce-RTX-3060-VENTUS-2X-12G-OC/Specification"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "GPUType",
+        "Length_mm",
+        "PCIe8PinRequired",
+        "RecommendedPSU",
+        "VRAM"
+      ],
+      "notes": "Discrete inferred from add-in card; VRAM normalized to GiB. First physical dimension is length. PSU recommendation is manufacturer system recommendation, not summed power. Width/slot clearance and full-system power are not modeled. Only conventional PCIe 8-pin connectors are represented."
+    },
+    "msi-radeon-rx-6600-mech-2x-8g": {
+      "urls": [
+        "https://www.msi.com/Graphics-Card/Radeon-RX-6600-MECH-2X-8G/Specification"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "GPUType",
+        "Length_mm",
+        "PCIe8PinRequired",
+        "RecommendedPSU",
+        "VRAM"
+      ],
+      "notes": "Discrete inferred from add-in card; VRAM normalized to GiB. First physical dimension is length. PSU recommendation is manufacturer system recommendation, not summed power. Width/slot clearance and full-system power are not modeled. Only conventional PCIe 8-pin connectors are represented."
+    },
+    "msi-radeon-rx-6650-xt-mech-2x-8g-oc": {
+      "urls": [
+        "https://www.msi.com/Graphics-Card/Radeon-RX-6650-XT-MECH-2X-8G-OC/Specification"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "GPUType",
+        "Length_mm",
+        "PCIe8PinRequired",
+        "RecommendedPSU",
+        "VRAM"
+      ],
+      "notes": "Discrete inferred from add-in card; VRAM normalized to GiB. First physical dimension is length. PSU recommendation is manufacturer system recommendation, not summed power. Width/slot clearance and full-system power are not modeled. Only conventional PCIe 8-pin connectors are represented."
+    },
+    "corsair-cp-9020233": {
+      "urls": [
+        "https://assets.corsair.com/image/upload/corsairmedia/sys_master/productcontent/WW_RM_Series_2021_QSG_Web_AA.pdf"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "FormFactor",
+        "Length_mm",
+        "PCIe8PinCableCount",
+        "Wattage"
+      ],
+      "notes": "Counts separate PCIe 6+2 cable runs, not daisy-chain plugs; two runs in these exact variants. EPS/CPU cables are not PCIe cables. RM750e 16-pin cable is deliberately outside this profile; no 16-pin GPU compatibility claim. Exact SKU required; no inference from similarly named revisions."
+    },
+    "corsair-cp-9020234": {
+      "urls": [
+        "https://assets.corsair.com/image/upload/corsairmedia/sys_master/productcontent/WW_RM_Series_2021_QSG_Web_AA.pdf"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "FormFactor",
+        "Length_mm",
+        "PCIe8PinCableCount",
+        "Wattage"
+      ],
+      "notes": "Counts separate PCIe 6+2 cable runs, not daisy-chain plugs; two runs in these exact variants. EPS/CPU cables are not PCIe cables. RM750e 16-pin cable is deliberately outside this profile; no 16-pin GPU compatibility claim. Exact SKU required; no inference from similarly named revisions."
+    },
+    "corsair-cp-9020235": {
+      "urls": [
+        "https://assets.corsair.com/image/upload/corsairmedia/sys_master/productcontent/WW_RM_Series_2021_QSG_Web_AA.pdf"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "FormFactor",
+        "Length_mm",
+        "PCIe8PinCableCount",
+        "Wattage"
+      ],
+      "notes": "Counts separate PCIe 6+2 cable runs, not daisy-chain plugs; two runs in these exact variants. EPS/CPU cables are not PCIe cables. RM750e 16-pin cable is deliberately outside this profile; no 16-pin GPU compatibility claim. Exact SKU required; no inference from similarly named revisions."
+    },
+    "corsair-cp-9020198": {
+      "urls": [
+        "https://assets.corsair.com/image/upload/corsairmedia/sys_master/productcontent/WW_RMx_Series_2021_QSG_Web_AD.pdf"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "FormFactor",
+        "Length_mm",
+        "PCIe8PinCableCount",
+        "Wattage"
+      ],
+      "notes": "Counts separate PCIe 6+2 cable runs, not daisy-chain plugs; two runs in these exact variants. EPS/CPU cables are not PCIe cables. RM750e 16-pin cable is deliberately outside this profile; no 16-pin GPU compatibility claim. Exact SKU required; no inference from similarly named revisions."
+    },
+    "corsair-cp-9020262": {
+      "urls": [
+        "https://www.corsair.com/us/en/p/psu/cp-9020262-na/rme-series-rm750e-fully-modular-low-noise-atx-power-supply-cp-9020262-na",
+        "https://assets.corsair.com/image/upload/v1697839967/documents/psu/49_002690_AA_WW_RMe_Series_Web_QSG_F.pdf"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "FormFactor",
+        "Length_mm",
+        "PCIe8PinCableCount",
+        "Wattage"
+      ],
+      "notes": "Counts separate PCIe 6+2 cable runs, not daisy-chain plugs; two runs in these exact variants. EPS/CPU cables are not PCIe cables. RM750e 16-pin cable is deliberately outside this profile; no 16-pin GPU compatibility claim. Exact SKU required; no inference from similarly named revisions."
+    },
+    "fractal-pop-air-rgb-black-tg": {
+      "urls": [
+        "https://www.fractal-design.com/products/cases/pop-series/pop-air/pop-air-rgb-black-tg-clear-tint/"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "MaxCoolerHeight",
+        "MaxGPU_mm",
+        "MaxPSULength",
+        "SupportedFormFactors",
+        "SupportedPSUFormFactors"
+      ],
+      "notes": "Baseline published clearances; no front radiator or other added obstructions. Micro ATX/Mini ITX normalized to MicroATX/MiniITX."
+    },
+    "fractal-pop-mini-air-rgb-black-tg": {
+      "urls": [
+        "https://www.fractal-design.com/products/cases/pop-series/pop-mini-air/pop-mini-air-rgb-black-tg-clear-tint/"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "MaxCoolerHeight",
+        "MaxGPU_mm",
+        "MaxPSULength",
+        "SupportedFormFactors",
+        "SupportedPSUFormFactors"
+      ],
+      "notes": "Cannot accept ATX motherboard; PSU length limit 150 mm. Baseline published clearances; no added radiator. Micro ATX/Mini ITX normalized to MicroATX/MiniITX."
+    },
+    "fractal-pop-xl-air-rgb-black-tg": {
+      "urls": [
+        "https://www.fractal-design.com/products/cases/pop-series/pop-xl-air/pop-xl-air-rgb-black-tg-clear-tint/"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "MaxCoolerHeight",
+        "MaxGPU_mm",
+        "MaxPSULength",
+        "SupportedFormFactors",
+        "SupportedPSUFormFactors"
+      ],
+      "notes": "Conservative supported-format subset; E-ATX omitted because width conditions are not modeled. No added radiator. Micro ATX/Mini ITX normalized to MicroATX/MiniITX."
+    },
+    "fractal-meshify-2-compact-black-dark-tg": {
+      "urls": [
+        "https://www.fractal-design.com/products/cases/meshify-series/meshify-2-compact/meshify-2-compact-black-dark-tg/",
+        "https://assets.fractal-design.com/files/uxzbxy2o/production/957ad6ea3e40c76bf4dbae6baf505bad55f3984d.pdf"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "MaxCoolerHeight",
+        "MaxGPU_mm",
+        "MaxPSULength",
+        "SupportedFormFactors",
+        "SupportedPSUFormFactors"
+      ],
+      "notes": "PSU limit 165 mm with HDD cage and front fan, not unrestricted 200 mm. GPU limit with front fan; no radiator. Micro ATX/Mini ITX normalized to MicroATX/MiniITX."
+    },
+    "fractal-meshify-2-black-light-tg": {
+      "urls": [
+        "https://www.fractal-design.com/products/cases/meshify-series/meshify-2/meshify-2-black-light-tg/",
+        "https://assets.fractal-design.com/files/uxzbxy2o/production/1b5e72d86317371ecfa754c2f99957b7ae3ce173.pdf"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "MaxCoolerHeight",
+        "MaxGPU_mm",
+        "MaxPSULength",
+        "SupportedFormFactors",
+        "SupportedPSUFormFactors"
+      ],
+      "notes": "Conservative STORAGE-layout GPU limit 315 mm, not open-layout marketing maximum. PSU with HDD cage. E-ATX omitted because width conditions are not modeled; no radiator. Micro ATX/Mini ITX normalized to MicroATX/MiniITX."
+    },
+    "noctua-nh-u12s-redux": {
+      "urls": [
+        "https://www.noctua.at/en/products/nh-u12s-redux/specifications"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Height",
+        "SupportedSockets"
+      ],
+      "notes": "AM5/AM4 supported subset; other socket kits not modeled. Uses current published total height with fans, including NH-D15 168 mm. Raising a fan for RAM may change height. NSPR is not converted to TDP; thermal capacity, board/RAM interference and mounting-kit revision require separate checks."
+    },
+    "noctua-nh-u12s": {
+      "urls": [
+        "https://www.noctua.at/en/products/nh-u12s/specifications"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Height",
+        "SupportedSockets"
+      ],
+      "notes": "AM5/AM4 supported subset; other socket kits not modeled. Uses current published total height with fans, including NH-D15 168 mm. Raising a fan for RAM may change height. NSPR is not converted to TDP; thermal capacity, board/RAM interference and mounting-kit revision require separate checks."
+    },
+    "noctua-nh-u12a": {
+      "urls": [
+        "https://www.noctua.at/en/products/nh-u12a/specifications"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Height",
+        "SupportedSockets"
+      ],
+      "notes": "AM5/AM4 supported subset; other socket kits not modeled. Uses current published total height with fans, including NH-D15 168 mm. Raising a fan for RAM may change height. NSPR is not converted to TDP; thermal capacity, board/RAM interference and mounting-kit revision require separate checks."
+    },
+    "noctua-nh-d15": {
+      "urls": [
+        "https://www.noctua.at/en/products/nh-d15/specifications"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Height",
+        "SupportedSockets"
+      ],
+      "notes": "AM5/AM4 supported subset; other socket kits not modeled. Uses current published total height with fans, including NH-D15 168 mm. Raising a fan for RAM may change height. NSPR is not converted to TDP; thermal capacity, board/RAM interference and mounting-kit revision require separate checks."
+    },
+    "noctua-nh-d15s": {
+      "urls": [
+        "https://www.noctua.at/en/products/nh-d15s/specifications"
+      ],
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Height",
+        "SupportedSockets"
+      ],
+      "notes": "AM5/AM4 supported subset; other socket kits not modeled. Uses current published total height with fans, including NH-D15 168 mm. Raising a fan for RAM may change height. NSPR is not converted to TDP; thermal capacity, board/RAM interference and mounting-kit revision require separate checks."
+    }
+  }
+}

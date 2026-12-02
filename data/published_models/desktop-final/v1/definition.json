@@ -1,0 +1,1023 @@
+{
+  "name": "Desktop Final",
+  "modelType": "Desktop",
+  "fixedComponents": [],
+  "configurationGroups": [
+    {
+      "id": "ProcessorChoice",
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "Ryzen5_7600",
+          "components": [
+            {
+              "productId": "amd-ryzen-7600",
+              "quantity": 1,
+              "instancePrefix": "MainCPU",
+              "properties": {
+                "ModelRef": "amd-ryzen-7600",
+                "Quantity": 1,
+                "InstancePrefix": "MainCPU"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "amd-ryzen-7600",
+                "Quantity": 1,
+                "InstancePrefix": "MainCPU"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Ryzen7_7700",
+          "components": [
+            {
+              "productId": "amd-ryzen-7700",
+              "quantity": 1,
+              "instancePrefix": "MainCPU",
+              "properties": {
+                "ModelRef": "amd-ryzen-7700",
+                "Quantity": 1,
+                "InstancePrefix": "MainCPU"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "amd-ryzen-7700",
+                "Quantity": 1,
+                "InstancePrefix": "MainCPU"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Ryzen9_7900",
+          "components": [
+            {
+              "productId": "amd-ryzen-7900",
+              "quantity": 1,
+              "instancePrefix": "MainCPU",
+              "properties": {
+                "ModelRef": "amd-ryzen-7900",
+                "Quantity": 1,
+                "InstancePrefix": "MainCPU"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "amd-ryzen-7900",
+                "Quantity": 1,
+                "InstancePrefix": "MainCPU"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Ryzen5_9600X",
+          "components": [
+            {
+              "productId": "amd-ryzen-9600x",
+              "quantity": 1,
+              "instancePrefix": "MainCPU",
+              "properties": {
+                "ModelRef": "amd-ryzen-9600x",
+                "Quantity": 1,
+                "InstancePrefix": "MainCPU"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "amd-ryzen-9600x",
+                "Quantity": 1,
+                "InstancePrefix": "MainCPU"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Ryzen7_9700X",
+          "components": [
+            {
+              "productId": "amd-ryzen-9700x",
+              "quantity": 1,
+              "instancePrefix": "MainCPU",
+              "properties": {
+                "ModelRef": "amd-ryzen-9700x",
+                "Quantity": 1,
+                "InstancePrefix": "MainCPU"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "amd-ryzen-9700x",
+                "Quantity": 1,
+                "InstancePrefix": "MainCPU"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "MotherboardChoice",
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "B650_Tomahawk",
+          "components": [
+            {
+              "productId": "msi-mag-b650-tomahawk-wifi",
+              "quantity": 1,
+              "instancePrefix": "Board",
+              "properties": {
+                "ModelRef": "msi-mag-b650-tomahawk-wifi",
+                "Quantity": 1,
+                "InstancePrefix": "Board"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "msi-mag-b650-tomahawk-wifi",
+                "Quantity": 1,
+                "InstancePrefix": "Board"
+              }
+            ]
+          }
+        },
+        {
+          "id": "B650_Pro",
+          "components": [
+            {
+              "productId": "msi-pro-b650-p-wifi",
+              "quantity": 1,
+              "instancePrefix": "Board",
+              "properties": {
+                "ModelRef": "msi-pro-b650-p-wifi",
+                "Quantity": 1,
+                "InstancePrefix": "Board"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "msi-pro-b650-p-wifi",
+                "Quantity": 1,
+                "InstancePrefix": "Board"
+              }
+            ]
+          }
+        },
+        {
+          "id": "B650_GamingPlus",
+          "components": [
+            {
+              "productId": "msi-b650-gaming-plus-wifi",
+              "quantity": 1,
+              "instancePrefix": "Board",
+              "properties": {
+                "ModelRef": "msi-b650-gaming-plus-wifi",
+                "Quantity": 1,
+                "InstancePrefix": "Board"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "msi-b650-gaming-plus-wifi",
+                "Quantity": 1,
+                "InstancePrefix": "Board"
+              }
+            ]
+          }
+        },
+        {
+          "id": "B650M_Pro",
+          "components": [
+            {
+              "productId": "msi-pro-b650m-a-wifi",
+              "quantity": 1,
+              "instancePrefix": "Board",
+              "properties": {
+                "ModelRef": "msi-pro-b650m-a-wifi",
+                "Quantity": 1,
+                "InstancePrefix": "Board"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "msi-pro-b650m-a-wifi",
+                "Quantity": 1,
+                "InstancePrefix": "Board"
+              }
+            ]
+          }
+        },
+        {
+          "id": "B650M_Mortar",
+          "components": [
+            {
+              "productId": "msi-mag-b650m-mortar-wifi",
+              "quantity": 1,
+              "instancePrefix": "Board",
+              "properties": {
+                "ModelRef": "msi-mag-b650m-mortar-wifi",
+                "Quantity": 1,
+                "InstancePrefix": "Board"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "msi-mag-b650m-mortar-wifi",
+                "Quantity": 1,
+                "InstancePrefix": "Board"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "MemoryChoice",
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "DDR5_4800_8GiB",
+          "components": [
+            {
+              "productId": "kingston-kvr48u40bs6-8",
+              "quantity": 1,
+              "instancePrefix": "Memory",
+              "properties": {
+                "ModelRef": "kingston-kvr48u40bs6-8",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "kingston-kvr48u40bs6-8",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            ]
+          }
+        },
+        {
+          "id": "DDR5_4800_16GiB",
+          "components": [
+            {
+              "productId": "kingston-kvr48u40bs8-16",
+              "quantity": 1,
+              "instancePrefix": "Memory",
+              "properties": {
+                "ModelRef": "kingston-kvr48u40bs8-16",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "kingston-kvr48u40bs8-16",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            ]
+          }
+        },
+        {
+          "id": "DDR5_4800_32GiB",
+          "components": [
+            {
+              "productId": "kingston-kvr48u40bd8-32",
+              "quantity": 1,
+              "instancePrefix": "Memory",
+              "properties": {
+                "ModelRef": "kingston-kvr48u40bd8-32",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "kingston-kvr48u40bd8-32",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            ]
+          }
+        },
+        {
+          "id": "DDR5_5600_16GiB",
+          "components": [
+            {
+              "productId": "kingston-kvr56u46bs8-16",
+              "quantity": 1,
+              "instancePrefix": "Memory",
+              "properties": {
+                "ModelRef": "kingston-kvr56u46bs8-16",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "kingston-kvr56u46bs8-16",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            ]
+          }
+        },
+        {
+          "id": "DDR5_5600_32GiB",
+          "components": [
+            {
+              "productId": "kingston-kvr56u46bd8-32",
+              "quantity": 1,
+              "instancePrefix": "Memory",
+              "properties": {
+                "ModelRef": "kingston-kvr56u46bd8-32",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "kingston-kvr56u46bd8-32",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "StorageChoice",
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "Samsung990_1TB",
+          "components": [
+            {
+              "productId": "samsung-990-pro-1tb",
+              "quantity": 1,
+              "instancePrefix": "SystemDisk",
+              "properties": {
+                "ModelRef": "samsung-990-pro-1tb",
+                "Quantity": 1,
+                "InstancePrefix": "SystemDisk"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "samsung-990-pro-1tb",
+                "Quantity": 1,
+                "InstancePrefix": "SystemDisk"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Samsung990_2TB",
+          "components": [
+            {
+              "productId": "samsung-990-pro-2tb",
+              "quantity": 1,
+              "instancePrefix": "SystemDisk",
+              "properties": {
+                "ModelRef": "samsung-990-pro-2tb",
+                "Quantity": 1,
+                "InstancePrefix": "SystemDisk"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "samsung-990-pro-2tb",
+                "Quantity": 1,
+                "InstancePrefix": "SystemDisk"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Samsung990_4TB",
+          "components": [
+            {
+              "productId": "samsung-990-pro-4tb",
+              "quantity": 1,
+              "instancePrefix": "SystemDisk",
+              "properties": {
+                "ModelRef": "samsung-990-pro-4tb",
+                "Quantity": 1,
+                "InstancePrefix": "SystemDisk"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "samsung-990-pro-4tb",
+                "Quantity": 1,
+                "InstancePrefix": "SystemDisk"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Samsung980_1TB",
+          "components": [
+            {
+              "productId": "samsung-980-pro-1tb",
+              "quantity": 1,
+              "instancePrefix": "SystemDisk",
+              "properties": {
+                "ModelRef": "samsung-980-pro-1tb",
+                "Quantity": 1,
+                "InstancePrefix": "SystemDisk"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "samsung-980-pro-1tb",
+                "Quantity": 1,
+                "InstancePrefix": "SystemDisk"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Samsung980_2TB",
+          "components": [
+            {
+              "productId": "samsung-980-pro-2tb",
+              "quantity": 1,
+              "instancePrefix": "SystemDisk",
+              "properties": {
+                "ModelRef": "samsung-980-pro-2tb",
+                "Quantity": 1,
+                "InstancePrefix": "SystemDisk"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "samsung-980-pro-2tb",
+                "Quantity": 1,
+                "InstancePrefix": "SystemDisk"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "GraphicsChoice",
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "RTX4060_8GiB",
+          "components": [
+            {
+              "productId": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc",
+              "quantity": 1,
+              "instancePrefix": "Graphics",
+              "properties": {
+                "ModelRef": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc",
+                "Quantity": 1,
+                "InstancePrefix": "Graphics"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc",
+                "Quantity": 1,
+                "InstancePrefix": "Graphics"
+              }
+            ]
+          }
+        },
+        {
+          "id": "RTX4060Ti_8GiB",
+          "components": [
+            {
+              "productId": "msi-geforce-rtx-4060-ti-ventus-2x-black-8g-oc",
+              "quantity": 1,
+              "instancePrefix": "Graphics",
+              "properties": {
+                "ModelRef": "msi-geforce-rtx-4060-ti-ventus-2x-black-8g-oc",
+                "Quantity": 1,
+                "InstancePrefix": "Graphics"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "msi-geforce-rtx-4060-ti-ventus-2x-black-8g-oc",
+                "Quantity": 1,
+                "InstancePrefix": "Graphics"
+              }
+            ]
+          }
+        },
+        {
+          "id": "RTX3060_12GiB",
+          "components": [
+            {
+              "productId": "msi-geforce-rtx-3060-ventus-2x-12g-oc",
+              "quantity": 1,
+              "instancePrefix": "Graphics",
+              "properties": {
+                "ModelRef": "msi-geforce-rtx-3060-ventus-2x-12g-oc",
+                "Quantity": 1,
+                "InstancePrefix": "Graphics"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "msi-geforce-rtx-3060-ventus-2x-12g-oc",
+                "Quantity": 1,
+                "InstancePrefix": "Graphics"
+              }
+            ]
+          }
+        },
+        {
+          "id": "RX6600_8GiB",
+          "components": [
+            {
+              "productId": "msi-radeon-rx-6600-mech-2x-8g",
+              "quantity": 1,
+              "instancePrefix": "Graphics",
+              "properties": {
+                "ModelRef": "msi-radeon-rx-6600-mech-2x-8g",
+                "Quantity": 1,
+                "InstancePrefix": "Graphics"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "msi-radeon-rx-6600-mech-2x-8g",
+                "Quantity": 1,
+                "InstancePrefix": "Graphics"
+              }
+            ]
+          }
+        },
+        {
+          "id": "RX6650XT_8GiB",
+          "components": [
+            {
+              "productId": "msi-radeon-rx-6650-xt-mech-2x-8g-oc",
+              "quantity": 1,
+              "instancePrefix": "Graphics",
+              "properties": {
+                "ModelRef": "msi-radeon-rx-6650-xt-mech-2x-8g-oc",
+                "Quantity": 1,
+                "InstancePrefix": "Graphics"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "msi-radeon-rx-6650-xt-mech-2x-8g-oc",
+                "Quantity": 1,
+                "InstancePrefix": "Graphics"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PowerSupplyChoice",
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "RM650",
+          "components": [
+            {
+              "productId": "corsair-cp-9020233",
+              "quantity": 1,
+              "instancePrefix": "Supply",
+              "properties": {
+                "ModelRef": "corsair-cp-9020233",
+                "Quantity": 1,
+                "InstancePrefix": "Supply"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "corsair-cp-9020233",
+                "Quantity": 1,
+                "InstancePrefix": "Supply"
+              }
+            ]
+          }
+        },
+        {
+          "id": "RM750",
+          "components": [
+            {
+              "productId": "corsair-cp-9020234",
+              "quantity": 1,
+              "instancePrefix": "Supply",
+              "properties": {
+                "ModelRef": "corsair-cp-9020234",
+                "Quantity": 1,
+                "InstancePrefix": "Supply"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "corsair-cp-9020234",
+                "Quantity": 1,
+                "InstancePrefix": "Supply"
+              }
+            ]
+          }
+        },
+        {
+          "id": "RM850",
+          "components": [
+            {
+              "productId": "corsair-cp-9020235",
+              "quantity": 1,
+              "instancePrefix": "Supply",
+              "properties": {
+                "ModelRef": "corsair-cp-9020235",
+                "Quantity": 1,
+                "InstancePrefix": "Supply"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "corsair-cp-9020235",
+                "Quantity": 1,
+                "InstancePrefix": "Supply"
+              }
+            ]
+          }
+        },
+        {
+          "id": "RM650x",
+          "components": [
+            {
+              "productId": "corsair-cp-9020198",
+              "quantity": 1,
+              "instancePrefix": "Supply",
+              "properties": {
+                "ModelRef": "corsair-cp-9020198",
+                "Quantity": 1,
+                "InstancePrefix": "Supply"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "corsair-cp-9020198",
+                "Quantity": 1,
+                "InstancePrefix": "Supply"
+              }
+            ]
+          }
+        },
+        {
+          "id": "RM750e",
+          "components": [
+            {
+              "productId": "corsair-cp-9020262",
+              "quantity": 1,
+              "instancePrefix": "Supply",
+              "properties": {
+                "ModelRef": "corsair-cp-9020262",
+                "Quantity": 1,
+                "InstancePrefix": "Supply"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "corsair-cp-9020262",
+                "Quantity": 1,
+                "InstancePrefix": "Supply"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "CaseChoice",
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "PopAir",
+          "components": [
+            {
+              "productId": "fractal-pop-air-rgb-black-tg",
+              "quantity": 1,
+              "instancePrefix": "Case",
+              "properties": {
+                "ModelRef": "fractal-pop-air-rgb-black-tg",
+                "Quantity": 1,
+                "InstancePrefix": "Case"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "fractal-pop-air-rgb-black-tg",
+                "Quantity": 1,
+                "InstancePrefix": "Case"
+              }
+            ]
+          }
+        },
+        {
+          "id": "PopMiniAir",
+          "components": [
+            {
+              "productId": "fractal-pop-mini-air-rgb-black-tg",
+              "quantity": 1,
+              "instancePrefix": "Case",
+              "properties": {
+                "ModelRef": "fractal-pop-mini-air-rgb-black-tg",
+                "Quantity": 1,
+                "InstancePrefix": "Case"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "fractal-pop-mini-air-rgb-black-tg",
+                "Quantity": 1,
+                "InstancePrefix": "Case"
+              }
+            ]
+          }
+        },
+        {
+          "id": "PopXLAir",
+          "components": [
+            {
+              "productId": "fractal-pop-xl-air-rgb-black-tg",
+              "quantity": 1,
+              "instancePrefix": "Case",
+              "properties": {
+                "ModelRef": "fractal-pop-xl-air-rgb-black-tg",
+                "Quantity": 1,
+                "InstancePrefix": "Case"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "fractal-pop-xl-air-rgb-black-tg",
+                "Quantity": 1,
+                "InstancePrefix": "Case"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Meshify2Compact",
+          "components": [
+            {
+              "productId": "fractal-meshify-2-compact-black-dark-tg",
+              "quantity": 1,
+              "instancePrefix": "Case",
+              "properties": {
+                "ModelRef": "fractal-meshify-2-compact-black-dark-tg",
+                "Quantity": 1,
+                "InstancePrefix": "Case"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "fractal-meshify-2-compact-black-dark-tg",
+                "Quantity": 1,
+                "InstancePrefix": "Case"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Meshify2",
+          "components": [
+            {
+              "productId": "fractal-meshify-2-black-light-tg",
+              "quantity": 1,
+              "instancePrefix": "Case",
+              "properties": {
+                "ModelRef": "fractal-meshify-2-black-light-tg",
+                "Quantity": 1,
+                "InstancePrefix": "Case"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "fractal-meshify-2-black-light-tg",
+                "Quantity": 1,
+                "InstancePrefix": "Case"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "CoolerChoice",
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "NH_U12S_Redux",
+          "components": [
+            {
+              "productId": "noctua-nh-u12s-redux",
+              "quantity": 1,
+              "instancePrefix": "Cooler",
+              "properties": {
+                "ModelRef": "noctua-nh-u12s-redux",
+                "Quantity": 1,
+                "InstancePrefix": "Cooler"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "noctua-nh-u12s-redux",
+                "Quantity": 1,
+                "InstancePrefix": "Cooler"
+              }
+            ]
+          }
+        },
+        {
+          "id": "NH_U12S",
+          "components": [
+            {
+              "productId": "noctua-nh-u12s",
+              "quantity": 1,
+              "instancePrefix": "Cooler",
+              "properties": {
+                "ModelRef": "noctua-nh-u12s",
+                "Quantity": 1,
+                "InstancePrefix": "Cooler"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "noctua-nh-u12s",
+                "Quantity": 1,
+                "InstancePrefix": "Cooler"
+              }
+            ]
+          }
+        },
+        {
+          "id": "NH_U12A",
+          "components": [
+            {
+              "productId": "noctua-nh-u12a",
+              "quantity": 1,
+              "instancePrefix": "Cooler",
+              "properties": {
+                "ModelRef": "noctua-nh-u12a",
+                "Quantity": 1,
+                "InstancePrefix": "Cooler"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "noctua-nh-u12a",
+                "Quantity": 1,
+                "InstancePrefix": "Cooler"
+              }
+            ]
+          }
+        },
+        {
+          "id": "NH_D15",
+          "components": [
+            {
+              "productId": "noctua-nh-d15",
+              "quantity": 1,
+              "instancePrefix": "Cooler",
+              "properties": {
+                "ModelRef": "noctua-nh-d15",
+                "Quantity": 1,
+                "InstancePrefix": "Cooler"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "noctua-nh-d15",
+                "Quantity": 1,
+                "InstancePrefix": "Cooler"
+              }
+            ]
+          }
+        },
+        {
+          "id": "NH_D15S",
+          "components": [
+            {
+              "productId": "noctua-nh-d15s",
+              "quantity": 1,
+              "instancePrefix": "Cooler",
+              "properties": {
+                "ModelRef": "noctua-nh-d15s",
+                "Quantity": 1,
+                "InstancePrefix": "Cooler"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "noctua-nh-d15s",
+                "Quantity": 1,
+                "InstancePrefix": "Cooler"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

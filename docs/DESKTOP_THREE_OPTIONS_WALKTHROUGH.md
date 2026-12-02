@@ -217,9 +217,11 @@ Always uncheck the old choice. The website renders the group as a single choice.
 
 **Completion will say profile_missing.** That is expected in this tutorial's Draft
 mode. It means completeness was not established. The current real profile lacks
-some fields required by the illustrative completion profiles, so choosing Complete
-mode is not a shortcut to certifying this build. A future reviewed real-hardware
-completion profile and richer data are needed for that claim.
+the richer facts and CPU cooler used by the new curated completeness example.
+Choosing Complete mode is not a shortcut to certifying this build. For the new
+complete-mode workflow, open the separate project in
+[Real desktop completeness](REAL_DESKTOP_COMPLETENESS.md), using its matching
+catalog/type/completion profiles. This original tutorial remains a Draft example.
 
 To see errors safely:
 

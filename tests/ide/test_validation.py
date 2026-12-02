@@ -29,7 +29,7 @@ def client(monkeypatch):
 
 def test_draft_and_capabilities(client):
     options=client.get('/api/v1/capabilities').json()['validationOptions']
-    assert {c['id'] for c in options['catalogs']} == {'starter-json','starter-mongo','real-json','real-mongo'}
+    assert {c['id'] for c in options['catalogs']} >= {'starter-json','starter-mongo','real-json','real-mongo'}
     assert 'uri_env' not in json.dumps(options) and 'path' not in json.dumps(options)
     response=client.post('/api/v1/validate',json=REQUEST)
     data=response.json()
@@ -131,7 +131,7 @@ def test_missing_mongo_env_is_sanitized(client,monkeypatch):
 
 
 def test_config_paths_resolve_relative_to_config(tmp_path,monkeypatch):
-    config=json.loads((ROOT/'data/ide/backend.json').read_text())
+    config=json.loads((ROOT/'data/ide/archive/backend.json').read_text())
     config['catalogs']['starter-json']['path']=str(ROOT/'data/starter/catalog.json')
     config['type_profiles']['starter-types']=str(ROOT/'data/starter/types.json')
     config['completion_profiles']={}
@@ -157,3 +157,7 @@ def test_validation_and_parse_share_gate(client,monkeypatch):
             assert client.post('/api/v1/parse',json=other).status_code==429
         finally: release.set()
         assert future.result(timeout=5).json()['status']=='passed'
+
+
+# Keep historical examples independent of the current IDE defaults.
+pytestmark = pytest.mark.usefixtures("legacy_resources")

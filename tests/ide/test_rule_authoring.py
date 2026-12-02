@@ -102,3 +102,7 @@ def test_rule_ui_callbacks_and_edit_guards():
     subprocess.run([NODE,str(Path(__file__).with_name('rules_ui_smoke.cjs')),
         str(ROOT/'ide/frontend/rules-ui.js'),str(ROOT/'ide/frontend/rules.js')],
         check=True,capture_output=True,text=True,timeout=10)
+
+
+# Keep historical examples independent of the current IDE defaults.
+pytestmark = [pytestmark, pytest.mark.usefixtures("legacy_resources")]

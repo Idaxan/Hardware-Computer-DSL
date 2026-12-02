@@ -1,0 +1,245 @@
+{
+  "revision": "managed-real-expanded-v2",
+  "policy": "Partial manufacturer-sourced snapshot, not a purchasing recommendation or complete compatibility database. Omitted fields are unknown, not zero/false. No prices or availability claims.",
+  "models": {
+    "amd-ryzen-7600": {
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7600.html",
+      "checked_on": "2026-11-20",
+      "fields": [
+        "Socket",
+        "CoreCount",
+        "TDP"
+      ],
+      "notes": "TDP is manufacturer default thermal design power, not peak electrical draw. Other CPU properties omitted."
+    },
+    "amd-ryzen-7700": {
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7700.html",
+      "checked_on": "2026-11-20",
+      "fields": [
+        "Socket",
+        "CoreCount",
+        "TDP"
+      ],
+      "notes": "TDP is manufacturer default thermal design power, not peak electrical draw. Other CPU properties omitted."
+    },
+    "kingston-kvr48u40bs6-8": {
+      "url": "https://www.kingston.com/datasheets/KVR48U40BS6-8.pdf",
+      "checked_on": "2026-11-20",
+      "fields": [
+        "Standards",
+        "Capacity",
+        "FormFactor"
+      ],
+      "notes": "One module, not a kit. Binary capacity from the documented memory organization; marketed GB normalized to GiB. DDR5-4800 transfer rate is not stored as MHz; Frequency omitted."
+    },
+    "kingston-kvr48u40bs8-16": {
+      "url": "https://www.kingston.com/datasheets/KVR48U40BS8-16.pdf",
+      "checked_on": "2026-11-20",
+      "fields": [
+        "Standards",
+        "Capacity",
+        "FormFactor"
+      ],
+      "notes": "One module, not a kit. Binary capacity from the documented memory organization; marketed GB normalized to GiB. DDR5-4800 transfer rate is not stored as MHz; Frequency omitted."
+    },
+    "samsung-990-pro-1tb": {
+      "url": "https://download.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_990_PRO_Datasheet_Rev.1.0_10129514049640.pdf",
+      "checked_on": "2026-11-20",
+      "fields": [
+        "Interface",
+        "Capacity",
+        "FormFactor"
+      ],
+      "notes": "Decimal advertised storage capacity. Interface normalizes PCIe NVMe to NVMe. Bare drive variant; no heatsink dimensions modeled."
+    },
+    "samsung-990-pro-2tb": {
+      "url": "https://download.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_990_PRO_Datasheet_Rev.1.0_10129514049640.pdf",
+      "checked_on": "2026-11-20",
+      "fields": [
+        "Interface",
+        "Capacity",
+        "FormFactor"
+      ],
+      "notes": "Decimal advertised storage capacity. Interface normalizes PCIe NVMe to NVMe. Bare drive variant; no heatsink dimensions modeled."
+    },
+    "seagate-st1000dm010": {
+      "url": "https://www.seagate.com/www-content/datasheets/pdfs/3-5-barracudaDS1900-14-2007US-en_US.pdf",
+      "checked_on": "2026-11-20",
+      "fields": [
+        "Interface",
+        "Capacity",
+        "FormFactor"
+      ],
+      "notes": "Decimal capacity; SATA 6Gb/s normalized to SATA. Recording technology and speed omitted."
+    },
+    "seagate-st2000dm008": {
+      "url": "https://www.seagate.com/www-content/datasheets/pdfs/3-5-barracudaDS1900-14-2007US-en_US.pdf",
+      "checked_on": "2026-11-20",
+      "fields": [
+        "Interface",
+        "Capacity",
+        "FormFactor"
+      ],
+      "notes": "Decimal capacity; SATA 6Gb/s normalized to SATA. Recording technology and speed omitted."
+    },
+    "msi-geforce-rtx-4060-ventus-2x-black-8g-oc": {
+      "url": "https://www.msi.com/Graphics-Card/GeForce-RTX-4060-VENTUS-2X-BLACK-8G-OC/Specification",
+      "checked_on": "2026-11-20",
+      "fields": [
+        "GPUType",
+        "VRAM",
+        "Length_mm"
+      ],
+      "notes": "Discrete is a category interpretation of this add-in card. Advertised memory normalized to binary GiB. First card dimension is length. TDP omitted: source specifies power consumption, not TDP; 4060 source also lists 115 W or 120 W. Width, slots, power connectors and clearance conditions are not modeled."
+    },
+    "msi-geforce-rtx-3060-ventus-2x-12g-oc": {
+      "url": "https://www.msi.com/Graphics-Card/GeForce-RTX-3060-VENTUS-2X-12G-OC/Specification",
+      "checked_on": "2026-11-20",
+      "fields": [
+        "GPUType",
+        "VRAM",
+        "Length_mm"
+      ],
+      "notes": "Discrete is a category interpretation of this add-in card. Advertised memory normalized to binary GiB. First card dimension is length. TDP omitted: source specifies power consumption, not TDP; 4060 source also lists 115 W or 120 W. Width, slots, power connectors and clearance conditions are not modeled."
+    },
+    "noctua-nf-a12x25-pwm": {
+      "url": "https://www.noctua.at/en/products/nf-a12x25-pwm/specifications",
+      "checked_on": "2026-11-20",
+      "fields": [
+        "Size",
+        "Speed",
+        "PowerDraw"
+      ],
+      "notes": "12 V PWM variant. Size is nominal square frame width; Speed is maximum without low-noise adapter; PowerDraw is maximum input power. This is a case fan, not a CPU cooler."
+    },
+    "noctua-nf-a14-pwm": {
+      "url": "https://www.noctua.at/en/products/nf-a14-pwm/specifications",
+      "checked_on": "2026-11-20",
+      "fields": [
+        "Size",
+        "Speed",
+        "PowerDraw"
+      ],
+      "notes": "12 V PWM variant. Size is nominal square frame width; Speed is maximum without low-noise adapter; PowerDraw is maximum input power. This is a case fan, not a CPU cooler."
+    },
+    "msi-pro-b650-p-wifi": {
+      "url": "https://www.msi.com/Motherboard/PRO-B650-P-WIFI/Specification",
+      "checked_on": "2026-11-20",
+      "fields": [
+        "Socket",
+        "RAM_Type",
+        "RAMSlots"
+      ],
+      "notes": "Only socket, DDR generation and slot count transcribed. BIOS/CPU support lists, QVL, board dimensions and storage lane sharing are not modeled; matching socket alone is insufficient."
+    },
+    "msi-pro-b650m-a-wifi": {
+      "url": "https://www.msi.com/Motherboard/PRO-B650M-A-WIFI/Specification",
+      "checked_on": "2026-11-20",
+      "fields": [
+        "Socket",
+        "RAM_Type",
+        "RAMSlots"
+      ],
+      "notes": "Only socket, DDR generation and slot count transcribed. BIOS/CPU support lists, QVL, board dimensions and storage lane sharing are not modeled; matching socket alone is insufficient."
+    },
+    "corsair-cp-9020233": {
+      "url": "https://assets.corsair.com/image/upload/corsairmedia/sys_master/productcontent/WW_RM_Series_2021_QSG_Web_AA.pdf",
+      "checked_on": "2026-11-20",
+      "fields": [
+        "Wattage",
+        "FormFactor"
+      ],
+      "notes": "2021 RM series, not RMx/RMe. Wattage is total rated output; regional cable suffix not modeled. Connector count and PSU length omitted."
+    },
+    "corsair-cp-9020234": {
+      "url": "https://assets.corsair.com/image/upload/corsairmedia/sys_master/productcontent/WW_RM_Series_2021_QSG_Web_AA.pdf",
+      "checked_on": "2026-11-20",
+      "fields": [
+        "Wattage",
+        "FormFactor"
+      ],
+      "notes": "2021 RM series, not RMx/RMe. Wattage is total rated output; regional cable suffix not modeled. Connector count and PSU length omitted."
+    },
+    "fractal-pop-air-rgb-black-tg": {
+      "url": "https://www.fractal-design.com/products/cases/pop-series/pop-air/pop-air-rgb-black-tg-clear-tint/",
+      "checked_on": "2026-11-20",
+      "fields": [
+        "SupportedFormFactors",
+        "MaxGPU_mm"
+      ],
+      "notes": "Form-factor spelling normalized. GPU maximum is listed baseline clearance, not a guarantee with radiators/other obstructions. PSU/cooler/fan clearance and included fans are not materialized."
+    },
+    "fractal-pop-mini-air-rgb-black-tg": {
+      "url": "https://www.fractal-design.com/products/cases/pop-series/pop-mini-air/pop-mini-air-rgb-black-tg-clear-tint/",
+      "checked_on": "2026-11-20",
+      "fields": [
+        "SupportedFormFactors",
+        "MaxGPU_mm"
+      ],
+      "notes": "Form-factor spelling normalized. GPU maximum is listed baseline clearance, not a guarantee with radiators/other obstructions. PSU/cooler/fan clearance and included fans are not materialized."
+    },
+    "amd-ryzen-9600x": {
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9600x.html",
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Socket",
+        "CoreCount",
+        "TDP"
+      ],
+      "notes": "Default TDP, not peak electrical draw. CPU cooler not included per manufacturer; cooler and BIOS compatibility are not checked by these fields."
+    },
+    "amd-ryzen-9700x": {
+      "url": "https://shop-us-en.amd.com/amd-ryzen-7-9700x-processor/",
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Socket",
+        "CoreCount",
+        "TDP"
+      ],
+      "notes": "Default TDP, not peak electrical draw. CPU cooler not included per manufacturer; cooler and BIOS compatibility are not checked by these fields."
+    },
+    "kingston-kvr56u46bs8-16": {
+      "url": "https://www.kingston.com/datasheets/KVR56U46BS8-16.pdf",
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Standards",
+        "Capacity",
+        "FormFactor"
+      ],
+      "notes": "Individual module, not a kit. Binary capacity normalized from documented memory organization. 5600 MT/s is not MHz; transfer rate and QVL checks omitted."
+    },
+    "kingston-kvr56u46bd8-32": {
+      "url": "https://www.kingston.com/datasheets/KVR56U46BD8-32.pdf",
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Standards",
+        "Capacity",
+        "FormFactor"
+      ],
+      "notes": "Individual module, not a kit. Binary capacity normalized from documented memory organization. 5600 MT/s is not MHz; transfer rate and QVL checks omitted."
+    },
+    "msi-mag-b650-tomahawk-wifi": {
+      "url": "https://www.msi.com/Motherboard/MAG-B650-TOMAHAWK-WIFI/Specification",
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Socket",
+        "RAM_Type",
+        "RAMSlots",
+        "FormFactor"
+      ],
+      "notes": "Socket, memory generation, physical slot count and board form factor only. BIOS/CPU support, memory QVL, lane sharing and connector compatibility require separate verification."
+    },
+    "msi-b650-gaming-plus-wifi": {
+      "url": "https://www.msi.com/Motherboard/B650-GAMING-PLUS-WIFI/Specification",
+      "checked_on": "2026-11-29",
+      "fields": [
+        "Socket",
+        "RAM_Type",
+        "RAMSlots",
+        "FormFactor"
+      ],
+      "notes": "Socket, memory generation, physical slot count and board form factor only. BIOS/CPU support, memory QVL, lane sharing and connector compatibility require separate verification."
+    }
+  },
+  "notes": "Original 18 records retain their 2026-11-20 provenance; six new records checked 2026-11-29. No blanket re-verification claim."
+}

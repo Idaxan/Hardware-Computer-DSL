@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "catalogs": {
+    "publication-catalog": {
+      "backend": "json",
+      "path": "catalog.json",
+      "revision": "complete-desktop-v2"
+    }
+  },
+  "type_profiles": {
+    "publication-types": "types.json"
+  },
+  "completion_profiles": {
+    "publication-completion": {
+      "path": "completion.json",
+      "name": "real-desktop-v1"
+    }
+  }
+}

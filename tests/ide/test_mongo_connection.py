@@ -65,8 +65,8 @@ def test_browse_and_validation_share_safe_mongo_errors(monkeypatch, failure, exp
     }
     monkeypatch.setattr(mongo, 'export_catalog', MagicMock(side_effect=errors[failure]))
     registry = default_registry()
-    for operation in [lambda: registry.catalog_index('starter-mongo'),
-                      lambda: registry.load('starter-mongo', 'starter-types', None)]:
+    for operation in [lambda: registry.catalog_index('complete-desktop-mongo'),
+                      lambda: registry.load('complete-desktop-mongo', 'complete-desktop-types', None)]:
         with pytest.raises(RegistryError) as caught:
             operation()
         assert caught.value.code == expected

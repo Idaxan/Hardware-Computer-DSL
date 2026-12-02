@@ -1,0 +1,1120 @@
+{
+  "id": "completedesktop",
+  "version": 2,
+  "computer": "CompleteDesktop",
+  "catalogId": "complete-desktop-json",
+  "catalogRevision": "complete-desktop-v1",
+  "catalogSnapshot": "04270d0741a16a7742572f169a0ba69a5f80d853413db827dc0e0a8de10fba7c",
+  "typeProfileId": "complete-desktop-types",
+  "completionProfileId": "real-desktop-v1",
+  "mode": "complete",
+  "exampleSelections": {
+    "MemoryChoice": [
+      "Standard16"
+    ]
+  },
+  "publicationCheck": {
+    "status": "passed",
+    "mode": "complete",
+    "computer": "CompleteDesktop",
+    "catalogId": "publication-catalog",
+    "catalogRevision": "complete-desktop-v1",
+    "typeProfileId": "publication-types",
+    "completionProfileId": "publication-completion",
+    "completion": {
+      "status": "satisfied",
+      "profile_name": "real-desktop-v1",
+      "missing": []
+    },
+    "constraintsEvaluated": true,
+    "diagnostics": [],
+    "stage": "constraints",
+    "instances": [
+      {
+        "name": "MainCPU",
+        "category": "CPU",
+        "catalogModelId": "amd-ryzen-7600"
+      },
+      {
+        "name": "Board",
+        "category": "Motherboard",
+        "catalogModelId": "msi-mag-b650-tomahawk-wifi"
+      },
+      {
+        "name": "SystemDisk",
+        "category": "SSD",
+        "catalogModelId": "samsung-990-pro-1tb"
+      },
+      {
+        "name": "Graphics",
+        "category": "GPU",
+        "catalogModelId": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc"
+      },
+      {
+        "name": "Supply",
+        "category": "PSU",
+        "catalogModelId": "corsair-cp-9020233"
+      },
+      {
+        "name": "Case",
+        "category": "Chassis",
+        "catalogModelId": "fractal-pop-air-rgb-black-tg"
+      },
+      {
+        "name": "Cooler",
+        "category": "CPUCooler",
+        "catalogModelId": "noctua-nh-u12s-redux"
+      },
+      {
+        "name": "Memory_1",
+        "category": "RAM",
+        "catalogModelId": "kingston-kvr56u46bs8-16"
+      }
+    ],
+    "selected": [
+      {
+        "group": "MemoryChoice",
+        "option": "Standard16"
+      }
+    ],
+    "requirements": [
+      {
+        "occurrence": 1,
+        "status": "passed",
+        "message": null,
+        "ruleset": "RealDesktopChecks",
+        "span": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 32,
+            "line": 2,
+            "column": 5
+          },
+          "end": {
+            "offset": 97,
+            "line": 2,
+            "column": 70
+          }
+        },
+        "applicationSpan": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 2539,
+            "line": 60,
+            "column": 9
+          },
+          "end": {
+            "offset": 2562,
+            "line": 60,
+            "column": 32
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Board",
+            "category": "Motherboard",
+            "catalogModelId": "msi-mag-b650-tomahawk-wifi",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1504,
+                "line": 22,
+                "column": 5
+              },
+              "end": {
+                "offset": 1576,
+                "line": 24,
+                "column": 6
+              }
+            }
+          },
+          {
+            "name": "MainCPU",
+            "category": "CPU",
+            "catalogModelId": "amd-ryzen-7600",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1445,
+                "line": 19,
+                "column": 5
+              },
+              "end": {
+                "offset": 1499,
+                "line": 21,
+                "column": 6
+              }
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 2,
+        "status": "passed",
+        "message": null,
+        "ruleset": "RealDesktopChecks",
+        "span": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 102,
+            "line": 3,
+            "column": 5
+          },
+          "end": {
+            "offset": 186,
+            "line": 3,
+            "column": 89
+          }
+        },
+        "applicationSpan": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 2539,
+            "line": 60,
+            "column": 9
+          },
+          "end": {
+            "offset": 2562,
+            "line": 60,
+            "column": 32
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Board",
+            "category": "Motherboard",
+            "catalogModelId": "msi-mag-b650-tomahawk-wifi",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1504,
+                "line": 22,
+                "column": 5
+              },
+              "end": {
+                "offset": 1576,
+                "line": 24,
+                "column": 6
+              }
+            }
+          },
+          {
+            "name": "Memory_1",
+            "category": "RAM",
+            "catalogModelId": "kingston-kvr56u46bs8-16",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 2238,
+                "line": 50,
+                "column": 17
+              },
+              "end": {
+                "offset": 2316,
+                "line": 50,
+                "column": 95
+              }
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 3,
+        "status": "passed",
+        "message": null,
+        "ruleset": "RealDesktopChecks",
+        "span": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 191,
+            "line": 4,
+            "column": 5
+          },
+          "end": {
+            "offset": 277,
+            "line": 4,
+            "column": 91
+          }
+        },
+        "applicationSpan": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 2539,
+            "line": 60,
+            "column": 9
+          },
+          "end": {
+            "offset": 2562,
+            "line": 60,
+            "column": 32
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Board",
+            "category": "Motherboard",
+            "catalogModelId": "msi-mag-b650-tomahawk-wifi",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1504,
+                "line": 22,
+                "column": 5
+              },
+              "end": {
+                "offset": 1576,
+                "line": 24,
+                "column": 6
+              }
+            }
+          },
+          {
+            "name": "Memory_1",
+            "category": "RAM",
+            "catalogModelId": "kingston-kvr56u46bs8-16",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 2238,
+                "line": 50,
+                "column": 17
+              },
+              "end": {
+                "offset": 2316,
+                "line": 50,
+                "column": 95
+              }
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 4,
+        "status": "passed",
+        "message": null,
+        "ruleset": "RealDesktopChecks",
+        "span": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 282,
+            "line": 5,
+            "column": 5
+          },
+          "end": {
+            "offset": 373,
+            "line": 5,
+            "column": 96
+          }
+        },
+        "applicationSpan": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 2539,
+            "line": 60,
+            "column": 9
+          },
+          "end": {
+            "offset": 2562,
+            "line": 60,
+            "column": 32
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Board",
+            "category": "Motherboard",
+            "catalogModelId": "msi-mag-b650-tomahawk-wifi",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1504,
+                "line": 22,
+                "column": 5
+              },
+              "end": {
+                "offset": 1576,
+                "line": 24,
+                "column": 6
+              }
+            }
+          },
+          {
+            "name": "Case",
+            "category": "Chassis",
+            "catalogModelId": "fractal-pop-air-rgb-black-tg",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1798,
+                "line": 34,
+                "column": 5
+              },
+              "end": {
+                "offset": 1867,
+                "line": 36,
+                "column": 6
+              }
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 5,
+        "status": "passed",
+        "message": null,
+        "ruleset": "RealDesktopChecks",
+        "span": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 378,
+            "line": 6,
+            "column": 5
+          },
+          "end": {
+            "offset": 472,
+            "line": 6,
+            "column": 99
+          }
+        },
+        "applicationSpan": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 2539,
+            "line": 60,
+            "column": 9
+          },
+          "end": {
+            "offset": 2562,
+            "line": 60,
+            "column": 32
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Cooler",
+            "category": "CPUCooler",
+            "catalogModelId": "noctua-nh-u12s-redux",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1872,
+                "line": 37,
+                "column": 5
+              },
+              "end": {
+                "offset": 1937,
+                "line": 39,
+                "column": 6
+              }
+            }
+          },
+          {
+            "name": "MainCPU",
+            "category": "CPU",
+            "catalogModelId": "amd-ryzen-7600",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1445,
+                "line": 19,
+                "column": 5
+              },
+              "end": {
+                "offset": 1499,
+                "line": 21,
+                "column": 6
+              }
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 6,
+        "status": "passed",
+        "message": null,
+        "ruleset": "RealDesktopChecks",
+        "span": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 477,
+            "line": 7,
+            "column": 5
+          },
+          "end": {
+            "offset": 560,
+            "line": 7,
+            "column": 88
+          }
+        },
+        "applicationSpan": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 2539,
+            "line": 60,
+            "column": 9
+          },
+          "end": {
+            "offset": 2562,
+            "line": 60,
+            "column": 32
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Case",
+            "category": "Chassis",
+            "catalogModelId": "fractal-pop-air-rgb-black-tg",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1798,
+                "line": 34,
+                "column": 5
+              },
+              "end": {
+                "offset": 1867,
+                "line": 36,
+                "column": 6
+              }
+            }
+          },
+          {
+            "name": "Cooler",
+            "category": "CPUCooler",
+            "catalogModelId": "noctua-nh-u12s-redux",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1872,
+                "line": 37,
+                "column": 5
+              },
+              "end": {
+                "offset": 1937,
+                "line": 39,
+                "column": 6
+              }
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 7,
+        "status": "passed",
+        "message": null,
+        "ruleset": "RealDesktopChecks",
+        "span": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 565,
+            "line": 8,
+            "column": 5
+          },
+          "end": {
+            "offset": 640,
+            "line": 8,
+            "column": 80
+          }
+        },
+        "applicationSpan": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 2539,
+            "line": 60,
+            "column": 9
+          },
+          "end": {
+            "offset": 2562,
+            "line": 60,
+            "column": 32
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Case",
+            "category": "Chassis",
+            "catalogModelId": "fractal-pop-air-rgb-black-tg",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1798,
+                "line": 34,
+                "column": 5
+              },
+              "end": {
+                "offset": 1867,
+                "line": 36,
+                "column": 6
+              }
+            }
+          },
+          {
+            "name": "Graphics",
+            "category": "GPU",
+            "catalogModelId": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1648,
+                "line": 28,
+                "column": 5
+              },
+              "end": {
+                "offset": 1731,
+                "line": 30,
+                "column": 6
+              }
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 8,
+        "status": "passed",
+        "message": null,
+        "ruleset": "RealDesktopChecks",
+        "span": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 645,
+            "line": 9,
+            "column": 5
+          },
+          "end": {
+            "offset": 743,
+            "line": 9,
+            "column": 103
+          }
+        },
+        "applicationSpan": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 2539,
+            "line": 60,
+            "column": 9
+          },
+          "end": {
+            "offset": 2562,
+            "line": 60,
+            "column": 32
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Graphics",
+            "category": "GPU",
+            "catalogModelId": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1648,
+                "line": 28,
+                "column": 5
+              },
+              "end": {
+                "offset": 1731,
+                "line": 30,
+                "column": 6
+              }
+            }
+          },
+          {
+            "name": "Supply",
+            "category": "PSU",
+            "catalogModelId": "corsair-cp-9020233",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1736,
+                "line": 31,
+                "column": 5
+              },
+              "end": {
+                "offset": 1793,
+                "line": 33,
+                "column": 6
+              }
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 9,
+        "status": "passed",
+        "message": null,
+        "ruleset": "RealDesktopChecks",
+        "span": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 748,
+            "line": 10,
+            "column": 5
+          },
+          "end": {
+            "offset": 854,
+            "line": 10,
+            "column": 111
+          }
+        },
+        "applicationSpan": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 2539,
+            "line": 60,
+            "column": 9
+          },
+          "end": {
+            "offset": 2562,
+            "line": 60,
+            "column": 32
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Graphics",
+            "category": "GPU",
+            "catalogModelId": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1648,
+                "line": 28,
+                "column": 5
+              },
+              "end": {
+                "offset": 1731,
+                "line": 30,
+                "column": 6
+              }
+            }
+          },
+          {
+            "name": "Supply",
+            "category": "PSU",
+            "catalogModelId": "corsair-cp-9020233",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1736,
+                "line": 31,
+                "column": 5
+              },
+              "end": {
+                "offset": 1793,
+                "line": 33,
+                "column": 6
+              }
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 10,
+        "status": "passed",
+        "message": null,
+        "ruleset": "RealDesktopChecks",
+        "span": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 859,
+            "line": 11,
+            "column": 5
+          },
+          "end": {
+            "offset": 954,
+            "line": 11,
+            "column": 100
+          }
+        },
+        "applicationSpan": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 2539,
+            "line": 60,
+            "column": 9
+          },
+          "end": {
+            "offset": 2562,
+            "line": 60,
+            "column": 32
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Case",
+            "category": "Chassis",
+            "catalogModelId": "fractal-pop-air-rgb-black-tg",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1798,
+                "line": 34,
+                "column": 5
+              },
+              "end": {
+                "offset": 1867,
+                "line": 36,
+                "column": 6
+              }
+            }
+          },
+          {
+            "name": "Supply",
+            "category": "PSU",
+            "catalogModelId": "corsair-cp-9020233",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1736,
+                "line": 31,
+                "column": 5
+              },
+              "end": {
+                "offset": 1793,
+                "line": 33,
+                "column": 6
+              }
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 11,
+        "status": "passed",
+        "message": null,
+        "ruleset": "RealDesktopChecks",
+        "span": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 959,
+            "line": 12,
+            "column": 5
+          },
+          "end": {
+            "offset": 1035,
+            "line": 12,
+            "column": 81
+          }
+        },
+        "applicationSpan": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 2539,
+            "line": 60,
+            "column": 9
+          },
+          "end": {
+            "offset": 2562,
+            "line": 60,
+            "column": 32
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Case",
+            "category": "Chassis",
+            "catalogModelId": "fractal-pop-air-rgb-black-tg",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1798,
+                "line": 34,
+                "column": 5
+              },
+              "end": {
+                "offset": 1867,
+                "line": 36,
+                "column": 6
+              }
+            }
+          },
+          {
+            "name": "Supply",
+            "category": "PSU",
+            "catalogModelId": "corsair-cp-9020233",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1736,
+                "line": 31,
+                "column": 5
+              },
+              "end": {
+                "offset": 1793,
+                "line": 33,
+                "column": 6
+              }
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 12,
+        "status": "passed",
+        "message": null,
+        "ruleset": "RealDesktopChecks",
+        "span": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 1040,
+            "line": 13,
+            "column": 5
+          },
+          "end": {
+            "offset": 1123,
+            "line": 13,
+            "column": 88
+          }
+        },
+        "applicationSpan": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 2539,
+            "line": 60,
+            "column": 9
+          },
+          "end": {
+            "offset": 2562,
+            "line": 60,
+            "column": 32
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Board",
+            "category": "Motherboard",
+            "catalogModelId": "msi-mag-b650-tomahawk-wifi",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1504,
+                "line": 22,
+                "column": 5
+              },
+              "end": {
+                "offset": 1576,
+                "line": 24,
+                "column": 6
+              }
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 13,
+        "status": "passed",
+        "message": null,
+        "ruleset": "RealDesktopChecks",
+        "span": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 1128,
+            "line": 14,
+            "column": 5
+          },
+          "end": {
+            "offset": 1208,
+            "line": 14,
+            "column": 85
+          }
+        },
+        "applicationSpan": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 2539,
+            "line": 60,
+            "column": 9
+          },
+          "end": {
+            "offset": 2562,
+            "line": 60,
+            "column": 32
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Board",
+            "category": "Motherboard",
+            "catalogModelId": "msi-mag-b650-tomahawk-wifi",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1504,
+                "line": 22,
+                "column": 5
+              },
+              "end": {
+                "offset": 1576,
+                "line": 24,
+                "column": 6
+              }
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 14,
+        "status": "passed",
+        "message": null,
+        "ruleset": "RealDesktopChecks",
+        "span": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 1213,
+            "line": 15,
+            "column": 5
+          },
+          "end": {
+            "offset": 1319,
+            "line": 15,
+            "column": 111
+          }
+        },
+        "applicationSpan": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 2539,
+            "line": 60,
+            "column": 9
+          },
+          "end": {
+            "offset": 2562,
+            "line": 60,
+            "column": 32
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Board",
+            "category": "Motherboard",
+            "catalogModelId": "msi-mag-b650-tomahawk-wifi",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1504,
+                "line": 22,
+                "column": 5
+              },
+              "end": {
+                "offset": 1576,
+                "line": 24,
+                "column": 6
+              }
+            }
+          },
+          {
+            "name": "SystemDisk",
+            "category": "SSD",
+            "catalogModelId": "samsung-990-pro-1tb",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1581,
+                "line": 25,
+                "column": 5
+              },
+              "end": {
+                "offset": 1643,
+                "line": 27,
+                "column": 6
+              }
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 15,
+        "status": "passed",
+        "message": null,
+        "ruleset": "RealDesktopChecks",
+        "span": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 1324,
+            "line": 16,
+            "column": 5
+          },
+          "end": {
+            "offset": 1410,
+            "line": 16,
+            "column": 91
+          }
+        },
+        "applicationSpan": {
+          "source_id": "completedesktop/v2/model.dsl",
+          "start": {
+            "offset": 2539,
+            "line": 60,
+            "column": 9
+          },
+          "end": {
+            "offset": 2562,
+            "line": 60,
+            "column": 32
+          }
+        },
+        "rounded": false,
+        "hardware": [
+          {
+            "name": "Board",
+            "category": "Motherboard",
+            "catalogModelId": "msi-mag-b650-tomahawk-wifi",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1504,
+                "line": 22,
+                "column": 5
+              },
+              "end": {
+                "offset": 1576,
+                "line": 24,
+                "column": 6
+              }
+            }
+          },
+          {
+            "name": "SystemDisk",
+            "category": "SSD",
+            "catalogModelId": "samsung-990-pro-1tb",
+            "span": {
+              "source_id": "completedesktop/v2/model.dsl",
+              "start": {
+                "offset": 1581,
+                "line": 25,
+                "column": 5
+              },
+              "end": {
+                "offset": 1643,
+                "line": 27,
+                "column": 6
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "sha256": {
+    "model.dsl": "c0a354c11047d8fe3ccaa17eafade39dcbf4c05731e3d23edf6452024719bbbf",
+    "catalog.json": "04270d0741a16a7742572f169a0ba69a5f80d853413db827dc0e0a8de10fba7c",
+    "types.json": "38f521de8a520c5eb67d37a92c82726ca77f787a0ead7ae782300ec426578340",
+    "completion.json": "385e12c77b53ea36b8a3dcb0d10bfc379dd703ca6288374ee490ef660106609a",
+    "backend.json": "481eda8b8a2250d30694986df5bd19ab00048837eda9f4851a706e601b0f54a9",
+    "definition.json": "57cc3fc8245f633e4092e784b1511c1557e3c2c6e68f1dff686392d7668a7c72"
+  }
+}

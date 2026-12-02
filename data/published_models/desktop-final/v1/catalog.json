@@ -1,0 +1,783 @@
+{
+  "schema_version": 1,
+  "categories": [
+    {
+      "name": "CPU",
+      "description": "Complete desktop v2; five sourced products. See data/complete_desktop_v2/sources.json for fit conditions."
+    },
+    {
+      "name": "Motherboard",
+      "description": "Complete desktop v2; five sourced products. See data/complete_desktop_v2/sources.json for fit conditions."
+    },
+    {
+      "name": "SSD",
+      "description": "Complete desktop v2; five sourced products. See data/complete_desktop_v2/sources.json for fit conditions."
+    },
+    {
+      "name": "GPU",
+      "description": "Complete desktop v2; five sourced products. See data/complete_desktop_v2/sources.json for fit conditions."
+    },
+    {
+      "name": "PSU",
+      "description": "Complete desktop v2; five sourced products. See data/complete_desktop_v2/sources.json for fit conditions."
+    },
+    {
+      "name": "Chassis",
+      "description": "Complete desktop v2; five sourced products. See data/complete_desktop_v2/sources.json for fit conditions."
+    },
+    {
+      "name": "RAM",
+      "description": "Complete desktop v2; five sourced products. See data/complete_desktop_v2/sources.json for fit conditions."
+    },
+    {
+      "name": "CPUCooler",
+      "description": "Complete desktop v2; five sourced products. See data/complete_desktop_v2/sources.json for fit conditions."
+    }
+  ],
+  "models": [
+    {
+      "id": "amd-ryzen-7600",
+      "name": "AMD Ryzen 5 7600",
+      "category": "CPU",
+      "manufacturer": "AMD",
+      "specifications": {
+        "Socket": "AM5",
+        "CoreCount": 6,
+        "Architecture": "Zen 4",
+        "TDP": {
+          "value": 65,
+          "unit": "W"
+        },
+        "IntegratedGraphics": true
+      }
+    },
+    {
+      "id": "amd-ryzen-7700",
+      "name": "AMD Ryzen 7 7700",
+      "category": "CPU",
+      "manufacturer": "AMD",
+      "specifications": {
+        "Socket": "AM5",
+        "CoreCount": 8,
+        "Architecture": "Zen 4",
+        "TDP": {
+          "value": 65,
+          "unit": "W"
+        },
+        "IntegratedGraphics": true
+      }
+    },
+    {
+      "id": "amd-ryzen-7900",
+      "name": "AMD Ryzen 9 7900",
+      "category": "CPU",
+      "manufacturer": "AMD",
+      "specifications": {
+        "Socket": "AM5",
+        "CoreCount": 12,
+        "Architecture": "Zen 4",
+        "TDP": {
+          "value": 65,
+          "unit": "W"
+        },
+        "IntegratedGraphics": true
+      }
+    },
+    {
+      "id": "amd-ryzen-9600x",
+      "name": "AMD Ryzen 5 9600X",
+      "category": "CPU",
+      "manufacturer": "AMD",
+      "specifications": {
+        "Socket": "AM5",
+        "CoreCount": 6,
+        "Architecture": "Zen 5",
+        "TDP": {
+          "value": 65,
+          "unit": "W"
+        },
+        "IntegratedGraphics": true
+      }
+    },
+    {
+      "id": "amd-ryzen-9700x",
+      "name": "AMD Ryzen 7 9700X",
+      "category": "CPU",
+      "manufacturer": "AMD",
+      "specifications": {
+        "Socket": "AM5",
+        "CoreCount": 8,
+        "Architecture": "Zen 5",
+        "TDP": {
+          "value": 65,
+          "unit": "W"
+        },
+        "IntegratedGraphics": true
+      }
+    },
+    {
+      "id": "msi-mag-b650-tomahawk-wifi",
+      "name": "MSI MAG B650 TOMAHAWK WIFI",
+      "category": "Motherboard",
+      "manufacturer": "MSI",
+      "specifications": {
+        "Socket": "AM5",
+        "RAM_Type": "DDR5",
+        "RAMSlots": 4,
+        "FormFactor": "ATX",
+        "RAM_FormFactor": "DIMM",
+        "PrimaryM2FormFactors": [
+          "M.2-22110",
+          "M.2-2280"
+        ],
+        "PrimaryM2Interface": "NVMe",
+        "PrimaryM2Slots": 1
+      }
+    },
+    {
+      "id": "msi-pro-b650-p-wifi",
+      "name": "MSI PRO B650 P WIFI",
+      "category": "Motherboard",
+      "manufacturer": "MSI",
+      "specifications": {
+        "Socket": "AM5",
+        "RAM_Type": "DDR5",
+        "RAMSlots": 4,
+        "FormFactor": "ATX",
+        "RAM_FormFactor": "DIMM",
+        "PrimaryM2FormFactors": [
+          "M.2-22110",
+          "M.2-2280"
+        ],
+        "PrimaryM2Interface": "NVMe",
+        "PrimaryM2Slots": 1
+      }
+    },
+    {
+      "id": "msi-b650-gaming-plus-wifi",
+      "name": "MSI B650 GAMING PLUS WIFI",
+      "category": "Motherboard",
+      "manufacturer": "MSI",
+      "specifications": {
+        "Socket": "AM5",
+        "RAM_Type": "DDR5",
+        "RAMSlots": 4,
+        "FormFactor": "ATX",
+        "RAM_FormFactor": "DIMM",
+        "PrimaryM2FormFactors": [
+          "M.2-22110",
+          "M.2-2280"
+        ],
+        "PrimaryM2Interface": "NVMe",
+        "PrimaryM2Slots": 1
+      }
+    },
+    {
+      "id": "msi-pro-b650m-a-wifi",
+      "name": "MSI PRO B650M A WIFI",
+      "category": "Motherboard",
+      "manufacturer": "MSI",
+      "specifications": {
+        "Socket": "AM5",
+        "RAM_Type": "DDR5",
+        "RAMSlots": 4,
+        "FormFactor": "MicroATX",
+        "RAM_FormFactor": "DIMM",
+        "PrimaryM2FormFactors": [
+          "M.2-2280",
+          "M.2-2260"
+        ],
+        "PrimaryM2Interface": "NVMe",
+        "PrimaryM2Slots": 1
+      }
+    },
+    {
+      "id": "msi-mag-b650m-mortar-wifi",
+      "name": "MSI MAG B650M MORTAR WIFI",
+      "category": "Motherboard",
+      "manufacturer": "MSI",
+      "specifications": {
+        "Socket": "AM5",
+        "RAM_Type": "DDR5",
+        "RAMSlots": 4,
+        "FormFactor": "MicroATX",
+        "RAM_FormFactor": "DIMM",
+        "PrimaryM2FormFactors": [
+          "M.2-2280",
+          "M.2-2260"
+        ],
+        "PrimaryM2Interface": "NVMe",
+        "PrimaryM2Slots": 1
+      }
+    },
+    {
+      "id": "kingston-kvr48u40bs6-8",
+      "name": "Kingston ValueRAM KVR48U40BS6-8",
+      "category": "RAM",
+      "manufacturer": "Kingston",
+      "specifications": {
+        "Standards": [
+          "DDR5"
+        ],
+        "Capacity": {
+          "value": 8,
+          "unit": "GiB"
+        },
+        "FormFactor": "DIMM"
+      }
+    },
+    {
+      "id": "kingston-kvr48u40bs8-16",
+      "name": "Kingston ValueRAM KVR48U40BS8-16",
+      "category": "RAM",
+      "manufacturer": "Kingston",
+      "specifications": {
+        "Standards": [
+          "DDR5"
+        ],
+        "Capacity": {
+          "value": 16,
+          "unit": "GiB"
+        },
+        "FormFactor": "DIMM"
+      }
+    },
+    {
+      "id": "kingston-kvr48u40bd8-32",
+      "name": "Kingston ValueRAM KVR48U40BD8-32",
+      "category": "RAM",
+      "manufacturer": "Kingston",
+      "specifications": {
+        "Standards": [
+          "DDR5"
+        ],
+        "Capacity": {
+          "value": 32,
+          "unit": "GiB"
+        },
+        "FormFactor": "DIMM"
+      }
+    },
+    {
+      "id": "kingston-kvr56u46bs8-16",
+      "name": "Kingston ValueRAM KVR56U46BS8-16",
+      "category": "RAM",
+      "manufacturer": "Kingston",
+      "specifications": {
+        "Standards": [
+          "DDR5"
+        ],
+        "Capacity": {
+          "value": 16,
+          "unit": "GiB"
+        },
+        "FormFactor": "DIMM"
+      }
+    },
+    {
+      "id": "kingston-kvr56u46bd8-32",
+      "name": "Kingston ValueRAM KVR56U46BD8-32",
+      "category": "RAM",
+      "manufacturer": "Kingston",
+      "specifications": {
+        "Standards": [
+          "DDR5"
+        ],
+        "Capacity": {
+          "value": 32,
+          "unit": "GiB"
+        },
+        "FormFactor": "DIMM"
+      }
+    },
+    {
+      "id": "samsung-990-pro-1tb",
+      "name": "Samsung 990 PRO 1TB (without heatsink)",
+      "category": "SSD",
+      "manufacturer": "Samsung",
+      "specifications": {
+        "Interface": "NVMe",
+        "Capacity": {
+          "value": 1000,
+          "unit": "GB"
+        },
+        "FormFactor": "M.2-2280"
+      }
+    },
+    {
+      "id": "samsung-990-pro-2tb",
+      "name": "Samsung 990 PRO 2TB (without heatsink)",
+      "category": "SSD",
+      "manufacturer": "Samsung",
+      "specifications": {
+        "Interface": "NVMe",
+        "Capacity": {
+          "value": 2000,
+          "unit": "GB"
+        },
+        "FormFactor": "M.2-2280"
+      }
+    },
+    {
+      "id": "samsung-990-pro-4tb",
+      "name": "Samsung 990 PRO 4TB (without heatsink)",
+      "category": "SSD",
+      "manufacturer": "Samsung",
+      "specifications": {
+        "Interface": "NVMe",
+        "Capacity": {
+          "value": 4000,
+          "unit": "GB"
+        },
+        "FormFactor": "M.2-2280"
+      }
+    },
+    {
+      "id": "samsung-980-pro-1tb",
+      "name": "Samsung 980 PRO 1TB (without heatsink)",
+      "category": "SSD",
+      "manufacturer": "Samsung",
+      "specifications": {
+        "Interface": "NVMe",
+        "Capacity": {
+          "value": 1000,
+          "unit": "GB"
+        },
+        "FormFactor": "M.2-2280"
+      }
+    },
+    {
+      "id": "samsung-980-pro-2tb",
+      "name": "Samsung 980 PRO 2TB (without heatsink)",
+      "category": "SSD",
+      "manufacturer": "Samsung",
+      "specifications": {
+        "Interface": "NVMe",
+        "Capacity": {
+          "value": 2000,
+          "unit": "GB"
+        },
+        "FormFactor": "M.2-2280"
+      }
+    },
+    {
+      "id": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc",
+      "name": "MSI GeForce RTX 4060 VENTUS 2X BLACK 8G OC",
+      "category": "GPU",
+      "manufacturer": "MSI",
+      "specifications": {
+        "GPUType": "discrete",
+        "VRAM": {
+          "value": 8,
+          "unit": "GiB"
+        },
+        "Length_mm": {
+          "value": 199,
+          "unit": "mm"
+        },
+        "RecommendedPSU": {
+          "value": 550,
+          "unit": "W"
+        },
+        "PCIe8PinRequired": 1
+      }
+    },
+    {
+      "id": "msi-geforce-rtx-4060-ti-ventus-2x-black-8g-oc",
+      "name": "MSI GeForce RTX 4060 Ti VENTUS 2X BLACK 8G OC",
+      "category": "GPU",
+      "manufacturer": "MSI",
+      "specifications": {
+        "GPUType": "discrete",
+        "VRAM": {
+          "value": 8,
+          "unit": "GiB"
+        },
+        "Length_mm": {
+          "value": 199,
+          "unit": "mm"
+        },
+        "RecommendedPSU": {
+          "value": 550,
+          "unit": "W"
+        },
+        "PCIe8PinRequired": 1
+      }
+    },
+    {
+      "id": "msi-geforce-rtx-3060-ventus-2x-12g-oc",
+      "name": "MSI GeForce RTX 3060 VENTUS 2X 12G OC",
+      "category": "GPU",
+      "manufacturer": "MSI",
+      "specifications": {
+        "GPUType": "discrete",
+        "VRAM": {
+          "value": 12,
+          "unit": "GiB"
+        },
+        "Length_mm": {
+          "value": 235,
+          "unit": "mm"
+        },
+        "RecommendedPSU": {
+          "value": 550,
+          "unit": "W"
+        },
+        "PCIe8PinRequired": 1
+      }
+    },
+    {
+      "id": "msi-radeon-rx-6600-mech-2x-8g",
+      "name": "MSI Radeon RX 6600 MECH 2X 8G",
+      "category": "GPU",
+      "manufacturer": "MSI",
+      "specifications": {
+        "GPUType": "discrete",
+        "VRAM": {
+          "value": 8,
+          "unit": "GiB"
+        },
+        "Length_mm": {
+          "value": 235,
+          "unit": "mm"
+        },
+        "RecommendedPSU": {
+          "value": 500,
+          "unit": "W"
+        },
+        "PCIe8PinRequired": 1
+      }
+    },
+    {
+      "id": "msi-radeon-rx-6650-xt-mech-2x-8g-oc",
+      "name": "MSI Radeon RX 6650 XT MECH 2X 8G OC",
+      "category": "GPU",
+      "manufacturer": "MSI",
+      "specifications": {
+        "GPUType": "discrete",
+        "VRAM": {
+          "value": 8,
+          "unit": "GiB"
+        },
+        "Length_mm": {
+          "value": 235,
+          "unit": "mm"
+        },
+        "RecommendedPSU": {
+          "value": 500,
+          "unit": "W"
+        },
+        "PCIe8PinRequired": 1
+      }
+    },
+    {
+      "id": "corsair-cp-9020233",
+      "name": "Corsair RM650 (2021) - CP-9020233",
+      "category": "PSU",
+      "manufacturer": "Corsair",
+      "specifications": {
+        "Wattage": {
+          "value": 650,
+          "unit": "W"
+        },
+        "FormFactor": "ATX",
+        "Length_mm": {
+          "value": 160,
+          "unit": "mm"
+        },
+        "PCIe8PinCableCount": 2
+      }
+    },
+    {
+      "id": "corsair-cp-9020234",
+      "name": "Corsair RM750 (2021) - CP-9020234",
+      "category": "PSU",
+      "manufacturer": "Corsair",
+      "specifications": {
+        "Wattage": {
+          "value": 750,
+          "unit": "W"
+        },
+        "FormFactor": "ATX",
+        "Length_mm": {
+          "value": 160,
+          "unit": "mm"
+        },
+        "PCIe8PinCableCount": 2
+      }
+    },
+    {
+      "id": "corsair-cp-9020235",
+      "name": "Corsair RM850 (2021) - CP-9020235",
+      "category": "PSU",
+      "manufacturer": "Corsair",
+      "specifications": {
+        "Wattage": {
+          "value": 850,
+          "unit": "W"
+        },
+        "FormFactor": "ATX",
+        "Length_mm": {
+          "value": 160,
+          "unit": "mm"
+        },
+        "PCIe8PinCableCount": 2
+      }
+    },
+    {
+      "id": "corsair-cp-9020198",
+      "name": "Corsair RM650x (2021) - CP-9020198",
+      "category": "PSU",
+      "manufacturer": "Corsair",
+      "specifications": {
+        "Wattage": {
+          "value": 650,
+          "unit": "W"
+        },
+        "FormFactor": "ATX",
+        "Length_mm": {
+          "value": 160,
+          "unit": "mm"
+        },
+        "PCIe8PinCableCount": 2
+      }
+    },
+    {
+      "id": "corsair-cp-9020262",
+      "name": "Corsair RM750e (CP-9020262) - CP-9020262",
+      "category": "PSU",
+      "manufacturer": "Corsair",
+      "specifications": {
+        "Wattage": {
+          "value": 750,
+          "unit": "W"
+        },
+        "FormFactor": "ATX",
+        "Length_mm": {
+          "value": 140,
+          "unit": "mm"
+        },
+        "PCIe8PinCableCount": 2
+      }
+    },
+    {
+      "id": "fractal-pop-air-rgb-black-tg",
+      "name": "Fractal Design Pop Air RGB Black TG Clear Tint",
+      "category": "Chassis",
+      "manufacturer": "Fractal Design",
+      "specifications": {
+        "SupportedFormFactors": [
+          "ATX",
+          "MicroATX",
+          "MiniITX"
+        ],
+        "MaxGPU_mm": {
+          "value": 405,
+          "unit": "mm"
+        },
+        "MaxCoolerHeight": {
+          "value": 170,
+          "unit": "mm"
+        },
+        "MaxPSULength": {
+          "value": 170,
+          "unit": "mm"
+        },
+        "SupportedPSUFormFactors": [
+          "ATX"
+        ]
+      }
+    },
+    {
+      "id": "fractal-pop-mini-air-rgb-black-tg",
+      "name": "Fractal Design Pop Mini Air RGB Black TG Clear Tint",
+      "category": "Chassis",
+      "manufacturer": "Fractal Design",
+      "specifications": {
+        "SupportedFormFactors": [
+          "MicroATX",
+          "MiniITX"
+        ],
+        "MaxGPU_mm": {
+          "value": 365,
+          "unit": "mm"
+        },
+        "MaxCoolerHeight": {
+          "value": 170,
+          "unit": "mm"
+        },
+        "MaxPSULength": {
+          "value": 150,
+          "unit": "mm"
+        },
+        "SupportedPSUFormFactors": [
+          "ATX"
+        ]
+      }
+    },
+    {
+      "id": "fractal-pop-xl-air-rgb-black-tg",
+      "name": "Fractal Design Pop XL Air RGB Black TG Clear Tint",
+      "category": "Chassis",
+      "manufacturer": "Fractal Design",
+      "specifications": {
+        "SupportedFormFactors": [
+          "ATX",
+          "MicroATX",
+          "MiniITX"
+        ],
+        "MaxGPU_mm": {
+          "value": 455,
+          "unit": "mm"
+        },
+        "MaxCoolerHeight": {
+          "value": 185,
+          "unit": "mm"
+        },
+        "MaxPSULength": {
+          "value": 205,
+          "unit": "mm"
+        },
+        "SupportedPSUFormFactors": [
+          "ATX"
+        ]
+      }
+    },
+    {
+      "id": "fractal-meshify-2-compact-black-dark-tg",
+      "name": "Fractal Design Meshify 2 Compact Black Dark TG",
+      "category": "Chassis",
+      "manufacturer": "Fractal Design",
+      "specifications": {
+        "SupportedFormFactors": [
+          "ATX",
+          "MicroATX",
+          "MiniITX"
+        ],
+        "MaxGPU_mm": {
+          "value": 341,
+          "unit": "mm"
+        },
+        "MaxCoolerHeight": {
+          "value": 169,
+          "unit": "mm"
+        },
+        "MaxPSULength": {
+          "value": 165,
+          "unit": "mm"
+        },
+        "SupportedPSUFormFactors": [
+          "ATX"
+        ]
+      }
+    },
+    {
+      "id": "fractal-meshify-2-black-light-tg",
+      "name": "Fractal Design Meshify 2 Black Light TG",
+      "category": "Chassis",
+      "manufacturer": "Fractal Design",
+      "specifications": {
+        "SupportedFormFactors": [
+          "ATX",
+          "MicroATX",
+          "MiniITX"
+        ],
+        "MaxGPU_mm": {
+          "value": 315,
+          "unit": "mm"
+        },
+        "MaxCoolerHeight": {
+          "value": 185,
+          "unit": "mm"
+        },
+        "MaxPSULength": {
+          "value": 250,
+          "unit": "mm"
+        },
+        "SupportedPSUFormFactors": [
+          "ATX"
+        ]
+      }
+    },
+    {
+      "id": "noctua-nh-u12s-redux",
+      "name": "Noctua NH-U12S redux",
+      "category": "CPUCooler",
+      "manufacturer": "Noctua",
+      "specifications": {
+        "SupportedSockets": [
+          "AM5",
+          "AM4"
+        ],
+        "Height": {
+          "value": 158,
+          "unit": "mm"
+        }
+      }
+    },
+    {
+      "id": "noctua-nh-u12s",
+      "name": "Noctua NH-U12S",
+      "category": "CPUCooler",
+      "manufacturer": "Noctua",
+      "specifications": {
+        "SupportedSockets": [
+          "AM5",
+          "AM4"
+        ],
+        "Height": {
+          "value": 158,
+          "unit": "mm"
+        }
+      }
+    },
+    {
+      "id": "noctua-nh-u12a",
+      "name": "Noctua NH-U12A",
+      "category": "CPUCooler",
+      "manufacturer": "Noctua",
+      "specifications": {
+        "SupportedSockets": [
+          "AM5",
+          "AM4"
+        ],
+        "Height": {
+          "value": 158,
+          "unit": "mm"
+        }
+      }
+    },
+    {
+      "id": "noctua-nh-d15",
+      "name": "Noctua NH-D15",
+      "category": "CPUCooler",
+      "manufacturer": "Noctua",
+      "specifications": {
+        "SupportedSockets": [
+          "AM5",
+          "AM4"
+        ],
+        "Height": {
+          "value": 168,
+          "unit": "mm"
+        }
+      }
+    },
+    {
+      "id": "noctua-nh-d15s",
+      "name": "Noctua NH-D15S",
+      "category": "CPUCooler",
+      "manufacturer": "Noctua",
+      "specifications": {
+        "SupportedSockets": [
+          "AM5",
+          "AM4"
+        ],
+        "Height": {
+          "value": 160,
+          "unit": "mm"
+        }
+      }
+    }
+  ]
+}

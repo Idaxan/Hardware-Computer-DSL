@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "categories": [
+    {
+      "name": "CPU",
+      "description": "Curated desktop profile; see data/complete_desktop_v1/sources.json and README.md"
+    },
+    {
+      "name": "Motherboard",
+      "description": "Curated desktop profile; see data/complete_desktop_v1/sources.json and README.md"
+    },
+    {
+      "name": "SSD",
+      "description": "Curated desktop profile; see data/complete_desktop_v1/sources.json and README.md"
+    },
+    {
+      "name": "GPU",
+      "description": "Curated desktop profile; see data/complete_desktop_v1/sources.json and README.md"
+    },
+    {
+      "name": "PSU",
+      "description": "Curated desktop profile; see data/complete_desktop_v1/sources.json and README.md"
+    },
+    {
+      "name": "Chassis",
+      "description": "Curated desktop profile; see data/complete_desktop_v1/sources.json and README.md"
+    },
+    {
+      "name": "RAM",
+      "description": "Curated desktop profile; see data/complete_desktop_v1/sources.json and README.md"
+    },
+    {
+      "name": "CPUCooler",
+      "description": "Curated desktop profile; see data/complete_desktop_v1/sources.json and README.md"
+    }
+  ],
+  "models": [
+    {
+      "id": "amd-ryzen-7600",
+      "name": "AMD Ryzen 5 7600",
+      "category": "CPU",
+      "manufacturer": "AMD",
+      "specifications": {
+        "Socket": "AM5",
+        "CoreCount": 6,
+        "TDP": {
+          "value": 65,
+          "unit": "W"
+        }
+      }
+    },
+    {
+      "id": "msi-mag-b650-tomahawk-wifi",
+      "name": "MSI MAG B650 TOMAHAWK WIFI",
+      "category": "Motherboard",
+      "manufacturer": "MSI",
+      "specifications": {
+        "Socket": "AM5",
+        "RAM_Type": "DDR5",
+        "RAMSlots": 4,
+        "FormFactor": "ATX",
+        "RAM_FormFactor": "DIMM",
+        "PrimaryM2FormFactors": [
+          "M.2-22110",
+          "M.2-2280"
+        ],
+        "PrimaryM2Interface": "NVMe",
+        "PrimaryM2Slots": 1
+      }
+    },
+    {
+      "id": "samsung-990-pro-1tb",
+      "name": "Samsung 990 PRO 1TB (without heatsink)",
+      "category": "SSD",
+      "manufacturer": "Samsung",
+      "specifications": {
+        "Interface": "NVMe",
+        "Capacity": {
+          "value": 1000,
+          "unit": "GB"
+        },
+        "FormFactor": "M.2-2280"
+      }
+    },
+    {
+      "id": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc",
+      "name": "MSI GeForce RTX 4060 VENTUS 2X BLACK 8G OC",
+      "category": "GPU",
+      "manufacturer": "MSI",
+      "specifications": {
+        "GPUType": "discrete",
+        "VRAM": {
+          "value": 8,
+          "unit": "GiB"
+        },
+        "Length_mm": {
+          "value": 199,
+          "unit": "mm"
+        },
+        "RecommendedPSU": {
+          "value": 550,
+          "unit": "W"
+        },
+        "PCIe8PinRequired": 1
+      }
+    },
+    {
+      "id": "corsair-cp-9020233",
+      "name": "Corsair RM650 (2021, CP-9020233)",
+      "category": "PSU",
+      "manufacturer": "Corsair",
+      "specifications": {
+        "Wattage": {
+          "value": 650,
+          "unit": "W"
+        },
+        "FormFactor": "ATX",
+        "Length_mm": {
+          "value": 160,
+          "unit": "mm"
+        },
+        "PCIe8PinCableCount": 2
+      }
+    },
+    {
+      "id": "fractal-pop-air-rgb-black-tg",
+      "name": "Fractal Design Pop Air RGB Black TG Clear Tint",
+      "category": "Chassis",
+      "manufacturer": "Fractal Design",
+      "specifications": {
+        "SupportedFormFactors": [
+          "ATX",
+          "MicroATX",
+          "MiniITX"
+        ],
+        "MaxGPU_mm": {
+          "value": 405,
+          "unit": "mm"
+        },
+        "MaxCoolerHeight": {
+          "value": 170,
+          "unit": "mm"
+        },
+        "MaxPSULength": {
+          "value": 170,
+          "unit": "mm"
+        },
+        "SupportedPSUFormFactors": [
+          "ATX"
+        ]
+      }
+    },
+    {
+      "id": "kingston-kvr48u40bs6-8",
+      "name": "Kingston ValueRAM KVR48U40BS6-8",
+      "category": "RAM",
+      "manufacturer": "Kingston",
+      "specifications": {
+        "Standards": [
+          "DDR5"
+        ],
+        "Capacity": {
+          "value": 8,
+          "unit": "GiB"
+        },
+        "FormFactor": "DIMM"
+      }
+    },
+    {
+      "id": "kingston-kvr56u46bs8-16",
+      "name": "Kingston ValueRAM KVR56U46BS8-16",
+      "category": "RAM",
+      "manufacturer": "Kingston",
+      "specifications": {
+        "Standards": [
+          "DDR5"
+        ],
+        "Capacity": {
+          "value": 16,
+          "unit": "GiB"
+        },
+        "FormFactor": "DIMM"
+      }
+    },
+    {
+      "id": "kingston-kvr56u46bd8-32",
+      "name": "Kingston ValueRAM KVR56U46BD8-32",
+      "category": "RAM",
+      "manufacturer": "Kingston",
+      "specifications": {
+        "Standards": [
+          "DDR5"
+        ],
+        "Capacity": {
+          "value": 32,
+          "unit": "GiB"
+        },
+        "FormFactor": "DIMM"
+      }
+    },
+    {
+      "id": "noctua-nh-u12s-redux",
+      "name": "Noctua NH-U12S redux",
+      "category": "CPUCooler",
+      "manufacturer": "Noctua",
+      "specifications": {
+        "SupportedSockets": [
+          "AM5",
+          "AM4"
+        ],
+        "Height": {
+          "value": 158,
+          "unit": "mm"
+        }
+      }
+    }
+  ]
+}

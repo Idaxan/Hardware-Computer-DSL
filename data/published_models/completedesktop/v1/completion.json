@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "name": "real-desktop-v1",
+      "model_type": "Desktop",
+      "minimum_counts": {
+        "CPU": 1,
+        "Motherboard": 1,
+        "SSD": 1,
+        "GPU": 1,
+        "PSU": 1,
+        "Chassis": 1,
+        "RAM": 1,
+        "CPUCooler": 1
+      }
+    }
+  ]
+}

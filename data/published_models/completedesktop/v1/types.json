@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "units": [
+    {
+      "symbol": "W",
+      "dimension": "power",
+      "factor": "1"
+    },
+    {
+      "symbol": "mm",
+      "dimension": "length",
+      "factor": "1"
+    },
+    {
+      "symbol": "B",
+      "dimension": "capacity",
+      "factor": "1"
+    },
+    {
+      "symbol": "GB",
+      "dimension": "capacity",
+      "factor": "1000000000"
+    },
+    {
+      "symbol": "Hz",
+      "dimension": "frequency",
+      "factor": "1"
+    },
+    {
+      "symbol": "MHz",
+      "dimension": "frequency",
+      "factor": "1000000"
+    },
+    {
+      "symbol": "rpm",
+      "dimension": "rotation_rate",
+      "factor": "1"
+    },
+    {
+      "symbol": "GiB",
+      "dimension": "capacity",
+      "factor": "1073741824"
+    }
+  ],
+  "canonical": {
+    "power": "W",
+    "length": "mm",
+    "capacity": "B",
+    "frequency": "Hz",
+    "rotation_rate": "rpm"
+  },
+  "categories": {
+    "CPU": {
+      "Socket": {
+        "type": {
+          "kind": "string"
+        },
+        "required": true
+      },
+      "Architecture": {
+        "type": {
+          "kind": "string"
+        }
+      },
+      "CoreCount": {
+        "type": {
+          "kind": "integer"
+        }
+      },
+      "TDP": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "power"
+        }
+      },
+      "IntegratedGraphics": {
+        "type": {
+          "kind": "boolean"
+        }
+      }
+    },
+    "Motherboard": {
+      "Socket": {
+        "type": {
+          "kind": "string"
+        },
+        "required": true
+      },
+      "FormFactor": {
+        "type": {
+          "kind": "string"
+        },
+        "required": true
+      },
+      "RAM_Type": {
+        "type": {
+          "kind": "string"
+        },
+        "required": true
+      },
+      "RAM_FormFactor": {
+        "type": {
+          "kind": "string"
+        },
+        "required": true
+      },
+      "RAMSlots": {
+        "type": {
+          "kind": "integer"
+        },
+        "required": true
+      },
+      "StorageInterfaces": {
+        "type": {
+          "kind": "array",
+          "element": {
+            "kind": "string"
+          }
+        }
+      },
+      "PrimaryM2FormFactors": {
+        "type": {
+          "kind": "array",
+          "element": {
+            "kind": "string"
+          }
+        },
+        "required": true
+      },
+      "PrimaryM2Interface": {
+        "type": {
+          "kind": "string"
+        },
+        "required": true
+      },
+      "PrimaryM2Slots": {
+        "type": {
+          "kind": "integer"
+        },
+        "required": true
+      }
+    },
+    "SSD": {
+      "Interface": {
+        "type": {
+          "kind": "string"
+        },
+        "required": true
+      },
+      "Capacity": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "capacity"
+        }
+      },
+      "FormFactor": {
+        "type": {
+          "kind": "string"
+        },
+        "required": true
+      }
+    },
+    "GPU": {
+      "GPUType": {
+        "type": {
+          "kind": "string"
+        }
+      },
+      "VRAM": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "capacity"
+        }
+      },
+      "TDP": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "power"
+        }
+      },
+      "Length_mm": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "length"
+        },
+        "required": true
+      },
+      "RecommendedPSU": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "power"
+        },
+        "required": true
+      },
+      "PCIe8PinRequired": {
+        "type": {
+          "kind": "integer"
+        },
+        "required": true
+      }
+    },
+    "PSU": {
+      "Wattage": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "power"
+        },
+        "required": true
+      },
+      "FormFactor": {
+        "type": {
+          "kind": "string"
+        },
+        "required": true
+      },
+      "Length_mm": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "length"
+        },
+        "required": true
+      },
+      "PCIe8PinCableCount": {
+        "type": {
+          "kind": "integer"
+        },
+        "required": true
+      }
+    },
+    "Chassis": {
+      "SupportedFormFactors": {
+        "type": {
+          "kind": "array",
+          "element": {
+            "kind": "string"
+          }
+        },
+        "required": true
+      },
+      "MaxGPU_mm": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "length"
+        },
+        "required": true
+      },
+      "MaxCoolerHeight": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "length"
+        },
+        "required": true
+      },
+      "MaxPSULength": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "length"
+        },
+        "required": true
+      },
+      "SupportedPSUFormFactors": {
+        "type": {
+          "kind": "array",
+          "element": {
+            "kind": "string"
+          }
+        },
+        "required": true
+      }
+    },
+    "RAM": {
+      "Standards": {
+        "type": {
+          "kind": "array",
+          "element": {
+            "kind": "string"
+          }
+        },
+        "required": true
+      },
+      "Capacity": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "capacity"
+        },
+        "required": true
+      },
+      "FormFactor": {
+        "type": {
+          "kind": "string"
+        },
+        "required": true
+      },
+      "Frequency": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "frequency"
+        }
+      }
+    },
+    "CPUCooler": {
+      "SupportedSockets": {
+        "type": {
+          "kind": "array",
+          "element": {
+            "kind": "string"
+          }
+        },
+        "required": true
+      },
+      "Height": {
+        "type": {
+          "kind": "quantity",
+          "dimension": "length"
+        },
+        "required": true
+      }
+    }
+  }
+}

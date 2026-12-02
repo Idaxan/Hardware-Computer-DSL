@@ -30,3 +30,8 @@ def test_tutorial_three_choices_and_publication(tmp_path):
         bad = client.post('/api/v1/validate', json={**payload,'source':bad_source}).json()
         assert bad['status'] == 'failed'
         assert {h['name'] for h in bad['requirements'][0]['hardware']} == {'MainCPU','Board'}
+
+
+# Keep historical examples independent of the current IDE defaults.
+import pytest
+pytestmark = pytest.mark.usefixtures("legacy_resources")

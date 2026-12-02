@@ -1,0 +1,709 @@
+{
+  "format": "hardware-dsl-project",
+  "version": 3,
+  "draft": {
+    "modelType": "Desktop",
+    "name": "Desktop Final",
+    "components": [],
+    "groups": [
+      {
+        "name": "ProcessorChoice",
+        "minSelections": "1",
+        "maxSelections": "1",
+        "options": [
+          {
+            "name": "Ryzen5_7600",
+            "components": [
+              {
+                "modelRef": "amd-ryzen-7600",
+                "quantity": "1",
+                "instancePrefix": "MainCPU"
+              }
+            ]
+          },
+          {
+            "name": "Ryzen7_7700",
+            "components": [
+              {
+                "modelRef": "amd-ryzen-7700",
+                "quantity": "1",
+                "instancePrefix": "MainCPU"
+              }
+            ]
+          },
+          {
+            "name": "Ryzen9_7900",
+            "components": [
+              {
+                "modelRef": "amd-ryzen-7900",
+                "quantity": "1",
+                "instancePrefix": "MainCPU"
+              }
+            ]
+          },
+          {
+            "name": "Ryzen5_9600X",
+            "components": [
+              {
+                "modelRef": "amd-ryzen-9600x",
+                "quantity": "1",
+                "instancePrefix": "MainCPU"
+              }
+            ]
+          },
+          {
+            "name": "Ryzen7_9700X",
+            "components": [
+              {
+                "modelRef": "amd-ryzen-9700x",
+                "quantity": "1",
+                "instancePrefix": "MainCPU"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "MotherboardChoice",
+        "minSelections": "1",
+        "maxSelections": "1",
+        "options": [
+          {
+            "name": "B650_Tomahawk",
+            "components": [
+              {
+                "modelRef": "msi-mag-b650-tomahawk-wifi",
+                "quantity": "1",
+                "instancePrefix": "Board"
+              }
+            ]
+          },
+          {
+            "name": "B650_Pro",
+            "components": [
+              {
+                "modelRef": "msi-pro-b650-p-wifi",
+                "quantity": "1",
+                "instancePrefix": "Board"
+              }
+            ]
+          },
+          {
+            "name": "B650_GamingPlus",
+            "components": [
+              {
+                "modelRef": "msi-b650-gaming-plus-wifi",
+                "quantity": "1",
+                "instancePrefix": "Board"
+              }
+            ]
+          },
+          {
+            "name": "B650M_Pro",
+            "components": [
+              {
+                "modelRef": "msi-pro-b650m-a-wifi",
+                "quantity": "1",
+                "instancePrefix": "Board"
+              }
+            ]
+          },
+          {
+            "name": "B650M_Mortar",
+            "components": [
+              {
+                "modelRef": "msi-mag-b650m-mortar-wifi",
+                "quantity": "1",
+                "instancePrefix": "Board"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "MemoryChoice",
+        "minSelections": "1",
+        "maxSelections": "1",
+        "options": [
+          {
+            "name": "DDR5_4800_8GiB",
+            "components": [
+              {
+                "modelRef": "kingston-kvr48u40bs6-8",
+                "quantity": "1",
+                "instancePrefix": "Memory"
+              }
+            ]
+          },
+          {
+            "name": "DDR5_4800_16GiB",
+            "components": [
+              {
+                "modelRef": "kingston-kvr48u40bs8-16",
+                "quantity": "1",
+                "instancePrefix": "Memory"
+              }
+            ]
+          },
+          {
+            "name": "DDR5_4800_32GiB",
+            "components": [
+              {
+                "modelRef": "kingston-kvr48u40bd8-32",
+                "quantity": "1",
+                "instancePrefix": "Memory"
+              }
+            ]
+          },
+          {
+            "name": "DDR5_5600_16GiB",
+            "components": [
+              {
+                "modelRef": "kingston-kvr56u46bs8-16",
+                "quantity": "1",
+                "instancePrefix": "Memory"
+              }
+            ]
+          },
+          {
+            "name": "DDR5_5600_32GiB",
+            "components": [
+              {
+                "modelRef": "kingston-kvr56u46bd8-32",
+                "quantity": "1",
+                "instancePrefix": "Memory"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "StorageChoice",
+        "minSelections": "1",
+        "maxSelections": "1",
+        "options": [
+          {
+            "name": "Samsung990_1TB",
+            "components": [
+              {
+                "modelRef": "samsung-990-pro-1tb",
+                "quantity": "1",
+                "instancePrefix": "SystemDisk"
+              }
+            ]
+          },
+          {
+            "name": "Samsung990_2TB",
+            "components": [
+              {
+                "modelRef": "samsung-990-pro-2tb",
+                "quantity": "1",
+                "instancePrefix": "SystemDisk"
+              }
+            ]
+          },
+          {
+            "name": "Samsung990_4TB",
+            "components": [
+              {
+                "modelRef": "samsung-990-pro-4tb",
+                "quantity": "1",
+                "instancePrefix": "SystemDisk"
+              }
+            ]
+          },
+          {
+            "name": "Samsung980_1TB",
+            "components": [
+              {
+                "modelRef": "samsung-980-pro-1tb",
+                "quantity": "1",
+                "instancePrefix": "SystemDisk"
+              }
+            ]
+          },
+          {
+            "name": "Samsung980_2TB",
+            "components": [
+              {
+                "modelRef": "samsung-980-pro-2tb",
+                "quantity": "1",
+                "instancePrefix": "SystemDisk"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "GraphicsChoice",
+        "minSelections": "1",
+        "maxSelections": "1",
+        "options": [
+          {
+            "name": "RTX4060_8GiB",
+            "components": [
+              {
+                "modelRef": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc",
+                "quantity": "1",
+                "instancePrefix": "Graphics"
+              }
+            ]
+          },
+          {
+            "name": "RTX4060Ti_8GiB",
+            "components": [
+              {
+                "modelRef": "msi-geforce-rtx-4060-ti-ventus-2x-black-8g-oc",
+                "quantity": "1",
+                "instancePrefix": "Graphics"
+              }
+            ]
+          },
+          {
+            "name": "RTX3060_12GiB",
+            "components": [
+              {
+                "modelRef": "msi-geforce-rtx-3060-ventus-2x-12g-oc",
+                "quantity": "1",
+                "instancePrefix": "Graphics"
+              }
+            ]
+          },
+          {
+            "name": "RX6600_8GiB",
+            "components": [
+              {
+                "modelRef": "msi-radeon-rx-6600-mech-2x-8g",
+                "quantity": "1",
+                "instancePrefix": "Graphics"
+              }
+            ]
+          },
+          {
+            "name": "RX6650XT_8GiB",
+            "components": [
+              {
+                "modelRef": "msi-radeon-rx-6650-xt-mech-2x-8g-oc",
+                "quantity": "1",
+                "instancePrefix": "Graphics"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "PowerSupplyChoice",
+        "minSelections": "1",
+        "maxSelections": "1",
+        "options": [
+          {
+            "name": "RM650",
+            "components": [
+              {
+                "modelRef": "corsair-cp-9020233",
+                "quantity": "1",
+                "instancePrefix": "Supply"
+              }
+            ]
+          },
+          {
+            "name": "RM750",
+            "components": [
+              {
+                "modelRef": "corsair-cp-9020234",
+                "quantity": "1",
+                "instancePrefix": "Supply"
+              }
+            ]
+          },
+          {
+            "name": "RM850",
+            "components": [
+              {
+                "modelRef": "corsair-cp-9020235",
+                "quantity": "1",
+                "instancePrefix": "Supply"
+              }
+            ]
+          },
+          {
+            "name": "RM650x",
+            "components": [
+              {
+                "modelRef": "corsair-cp-9020198",
+                "quantity": "1",
+                "instancePrefix": "Supply"
+              }
+            ]
+          },
+          {
+            "name": "RM750e",
+            "components": [
+              {
+                "modelRef": "corsair-cp-9020262",
+                "quantity": "1",
+                "instancePrefix": "Supply"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "CaseChoice",
+        "minSelections": "1",
+        "maxSelections": "1",
+        "options": [
+          {
+            "name": "PopAir",
+            "components": [
+              {
+                "modelRef": "fractal-pop-air-rgb-black-tg",
+                "quantity": "1",
+                "instancePrefix": "Case"
+              }
+            ]
+          },
+          {
+            "name": "PopMiniAir",
+            "components": [
+              {
+                "modelRef": "fractal-pop-mini-air-rgb-black-tg",
+                "quantity": "1",
+                "instancePrefix": "Case"
+              }
+            ]
+          },
+          {
+            "name": "PopXLAir",
+            "components": [
+              {
+                "modelRef": "fractal-pop-xl-air-rgb-black-tg",
+                "quantity": "1",
+                "instancePrefix": "Case"
+              }
+            ]
+          },
+          {
+            "name": "Meshify2Compact",
+            "components": [
+              {
+                "modelRef": "fractal-meshify-2-compact-black-dark-tg",
+                "quantity": "1",
+                "instancePrefix": "Case"
+              }
+            ]
+          },
+          {
+            "name": "Meshify2",
+            "components": [
+              {
+                "modelRef": "fractal-meshify-2-black-light-tg",
+                "quantity": "1",
+                "instancePrefix": "Case"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "CoolerChoice",
+        "minSelections": "1",
+        "maxSelections": "1",
+        "options": [
+          {
+            "name": "NH_U12S_Redux",
+            "components": [
+              {
+                "modelRef": "noctua-nh-u12s-redux",
+                "quantity": "1",
+                "instancePrefix": "Cooler"
+              }
+            ]
+          },
+          {
+            "name": "NH_U12S",
+            "components": [
+              {
+                "modelRef": "noctua-nh-u12s",
+                "quantity": "1",
+                "instancePrefix": "Cooler"
+              }
+            ]
+          },
+          {
+            "name": "NH_U12A",
+            "components": [
+              {
+                "modelRef": "noctua-nh-u12a",
+                "quantity": "1",
+                "instancePrefix": "Cooler"
+              }
+            ]
+          },
+          {
+            "name": "NH_D15",
+            "components": [
+              {
+                "modelRef": "noctua-nh-d15",
+                "quantity": "1",
+                "instancePrefix": "Cooler"
+              }
+            ]
+          },
+          {
+            "name": "NH_D15S",
+            "components": [
+              {
+                "modelRef": "noctua-nh-d15s",
+                "quantity": "1",
+                "instancePrefix": "Cooler"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "rules": {
+      "rulesets": [
+        {
+          "name": "DesktopFinalChecks",
+          "requirements": [
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "MainCPU_1.Socket",
+                "unit": ""
+              },
+              "operator": "==",
+              "right": {
+                "type": "reference",
+                "value": "Board_1.Socket",
+                "unit": ""
+              },
+              "message": "CPU socket mismatch"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Memory_1.Standards",
+                "unit": ""
+              },
+              "operator": "contains",
+              "right": {
+                "type": "reference",
+                "value": "Board_1.RAM_Type",
+                "unit": ""
+              },
+              "message": "Memory generation mismatch"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Memory_1.FormFactor",
+                "unit": ""
+              },
+              "operator": "==",
+              "right": {
+                "type": "reference",
+                "value": "Board_1.RAM_FormFactor",
+                "unit": ""
+              },
+              "message": "Memory form factor mismatch"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Case_1.SupportedFormFactors",
+                "unit": ""
+              },
+              "operator": "contains",
+              "right": {
+                "type": "reference",
+                "value": "Board_1.FormFactor",
+                "unit": ""
+              },
+              "message": "Motherboard does not fit"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Cooler_1.SupportedSockets",
+                "unit": ""
+              },
+              "operator": "contains",
+              "right": {
+                "type": "reference",
+                "value": "MainCPU_1.Socket",
+                "unit": ""
+              },
+              "message": "Cooler mounting socket mismatch"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Cooler_1.Height",
+                "unit": ""
+              },
+              "operator": "<=",
+              "right": {
+                "type": "reference",
+                "value": "Case_1.MaxCoolerHeight",
+                "unit": ""
+              },
+              "message": "CPU cooler exceeds case height"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Graphics_1.Length_mm",
+                "unit": ""
+              },
+              "operator": "<=",
+              "right": {
+                "type": "reference",
+                "value": "Case_1.MaxGPU_mm",
+                "unit": ""
+              },
+              "message": "GPU exceeds case length"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Supply_1.Wattage",
+                "unit": ""
+              },
+              "operator": ">=",
+              "right": {
+                "type": "reference",
+                "value": "Graphics_1.RecommendedPSU",
+                "unit": ""
+              },
+              "message": "PSU below GPU manufacturer recommendation"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Supply_1.PCIe8PinCableCount",
+                "unit": ""
+              },
+              "operator": ">=",
+              "right": {
+                "type": "reference",
+                "value": "Graphics_1.PCIe8PinRequired",
+                "unit": ""
+              },
+              "message": "Insufficient PCIe 8-pin power cables"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Case_1.SupportedPSUFormFactors",
+                "unit": ""
+              },
+              "operator": "contains",
+              "right": {
+                "type": "reference",
+                "value": "Supply_1.FormFactor",
+                "unit": ""
+              },
+              "message": "PSU form factor mismatch"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Supply_1.Length_mm",
+                "unit": ""
+              },
+              "operator": "<=",
+              "right": {
+                "type": "reference",
+                "value": "Case_1.MaxPSULength",
+                "unit": ""
+              },
+              "message": "PSU exceeds case length"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Board_1.RAMSlots",
+                "unit": ""
+              },
+              "operator": ">=",
+              "right": {
+                "type": "number",
+                "value": "1",
+                "unit": ""
+              },
+              "message": "This single-module example needs one memory slot"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Board_1.PrimaryM2Slots",
+                "unit": ""
+              },
+              "operator": ">=",
+              "right": {
+                "type": "number",
+                "value": "1",
+                "unit": ""
+              },
+              "message": "This example needs the primary M.2 slot"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Board_1.PrimaryM2FormFactors",
+                "unit": ""
+              },
+              "operator": "contains",
+              "right": {
+                "type": "reference",
+                "value": "SystemDisk_1.FormFactor",
+                "unit": ""
+              },
+              "message": "SSD does not fit primary M.2 slot"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "SystemDisk_1.Interface",
+                "unit": ""
+              },
+              "operator": "==",
+              "right": {
+                "type": "reference",
+                "value": "Board_1.PrimaryM2Interface",
+                "unit": ""
+              },
+              "message": "SSD interface mismatch"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        [
+          {
+            "kind": "apply",
+            "ruleset": "DesktopFinalChecks"
+          }
+        ]
+      ]
+    }
+  }
+}

@@ -80,3 +80,7 @@ def test_trailing_line_endings_rejected_by_emitter():
     assert 'error' in emit(draft(name='Name\n'))
     assert 'error' in emit(draft([dict(name='Power', type='number', value='65\n')]))
     assert 'error' in emit(draft([dict(name='Power', type='number', value='65', unit='W\n')]))
+
+
+# Keep historical examples independent of the current IDE defaults.
+pytestmark = [pytestmark, pytest.mark.usefixtures("legacy_resources")]

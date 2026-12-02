@@ -1,0 +1,2 @@
+# Keep catalog snapshot digests identical across clones.
+*.json text eol=lf

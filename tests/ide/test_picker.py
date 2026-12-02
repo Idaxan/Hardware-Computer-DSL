@@ -44,3 +44,7 @@ console.log(author.generate(project.decode(project.encode(draft))));
     component=parse_program(result.stdout,source_id='picked.dsl').declarations[0].items[0]
     assert component.category.text=='CPU' and component.name.text=='MainCPU'
     assert component.properties[0].value.value=='sample-cpu-a6'
+
+
+# Keep historical examples independent of the current IDE defaults.
+pytestmark = pytest.mark.usefixtures("legacy_resources")

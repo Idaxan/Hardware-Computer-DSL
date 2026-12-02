@@ -1,0 +1,375 @@
+{
+  "format": "hardware-dsl-project",
+  "version": 3,
+  "draft": {
+    "modelType": "Desktop",
+    "name": "CompleteDesktop",
+    "components": [
+      {
+        "category": "CPU",
+        "name": "MainCPU",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "amd-ryzen-7600",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "Motherboard",
+        "name": "Board",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "msi-mag-b650-tomahawk-wifi",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "SSD",
+        "name": "SystemDisk",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "samsung-990-pro-1tb",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "GPU",
+        "name": "Graphics",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "PSU",
+        "name": "Supply",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "corsair-cp-9020233",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "Chassis",
+        "name": "Case",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "fractal-pop-air-rgb-black-tg",
+            "unit": ""
+          }
+        ]
+      },
+      {
+        "category": "CPUCooler",
+        "name": "Cooler",
+        "properties": [
+          {
+            "name": "ModelRef",
+            "type": "string",
+            "value": "noctua-nh-u12s-redux",
+            "unit": ""
+          }
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "name": "MemoryChoice",
+        "minSelections": "1",
+        "maxSelections": "1",
+        "options": [
+          {
+            "name": "Basic8",
+            "components": [
+              {
+                "modelRef": "kingston-kvr48u40bs6-8",
+                "quantity": "1",
+                "instancePrefix": "Memory"
+              }
+            ]
+          },
+          {
+            "name": "Standard16",
+            "components": [
+              {
+                "modelRef": "kingston-kvr56u46bs8-16",
+                "quantity": "1",
+                "instancePrefix": "Memory"
+              }
+            ]
+          },
+          {
+            "name": "Expanded32",
+            "components": [
+              {
+                "modelRef": "kingston-kvr56u46bd8-32",
+                "quantity": "1",
+                "instancePrefix": "Memory"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "rules": {
+      "rulesets": [
+        {
+          "name": "RealDesktopChecks",
+          "requirements": [
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "MainCPU.Socket",
+                "unit": ""
+              },
+              "operator": "==",
+              "right": {
+                "type": "reference",
+                "value": "Board.Socket",
+                "unit": ""
+              },
+              "message": "CPU socket mismatch"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Memory_1.Standards",
+                "unit": ""
+              },
+              "operator": "contains",
+              "right": {
+                "type": "reference",
+                "value": "Board.RAM_Type",
+                "unit": ""
+              },
+              "message": "Memory generation mismatch"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Memory_1.FormFactor",
+                "unit": ""
+              },
+              "operator": "==",
+              "right": {
+                "type": "reference",
+                "value": "Board.RAM_FormFactor",
+                "unit": ""
+              },
+              "message": "Memory form factor mismatch"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Case.SupportedFormFactors",
+                "unit": ""
+              },
+              "operator": "contains",
+              "right": {
+                "type": "reference",
+                "value": "Board.FormFactor",
+                "unit": ""
+              },
+              "message": "Motherboard does not fit"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Cooler.SupportedSockets",
+                "unit": ""
+              },
+              "operator": "contains",
+              "right": {
+                "type": "reference",
+                "value": "MainCPU.Socket",
+                "unit": ""
+              },
+              "message": "Cooler mounting socket mismatch"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Cooler.Height",
+                "unit": ""
+              },
+              "operator": "<=",
+              "right": {
+                "type": "reference",
+                "value": "Case.MaxCoolerHeight",
+                "unit": ""
+              },
+              "message": "CPU cooler exceeds case height"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Graphics.Length_mm",
+                "unit": ""
+              },
+              "operator": "<=",
+              "right": {
+                "type": "reference",
+                "value": "Case.MaxGPU_mm",
+                "unit": ""
+              },
+              "message": "GPU exceeds case length"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Supply.Wattage",
+                "unit": ""
+              },
+              "operator": ">=",
+              "right": {
+                "type": "reference",
+                "value": "Graphics.RecommendedPSU",
+                "unit": ""
+              },
+              "message": "PSU below GPU manufacturer recommendation"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Supply.PCIe8PinCableCount",
+                "unit": ""
+              },
+              "operator": ">=",
+              "right": {
+                "type": "reference",
+                "value": "Graphics.PCIe8PinRequired",
+                "unit": ""
+              },
+              "message": "Insufficient PCIe 8-pin power cables"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Case.SupportedPSUFormFactors",
+                "unit": ""
+              },
+              "operator": "contains",
+              "right": {
+                "type": "reference",
+                "value": "Supply.FormFactor",
+                "unit": ""
+              },
+              "message": "PSU form factor mismatch"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Supply.Length_mm",
+                "unit": ""
+              },
+              "operator": "<=",
+              "right": {
+                "type": "reference",
+                "value": "Case.MaxPSULength",
+                "unit": ""
+              },
+              "message": "PSU exceeds case length"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Board.RAMSlots",
+                "unit": ""
+              },
+              "operator": ">=",
+              "right": {
+                "type": "number",
+                "value": "1",
+                "unit": ""
+              },
+              "message": "This single-module example needs one memory slot"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Board.PrimaryM2Slots",
+                "unit": ""
+              },
+              "operator": ">=",
+              "right": {
+                "type": "number",
+                "value": "1",
+                "unit": ""
+              },
+              "message": "This example needs the primary M.2 slot"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "Board.PrimaryM2FormFactors",
+                "unit": ""
+              },
+              "operator": "contains",
+              "right": {
+                "type": "reference",
+                "value": "SystemDisk.FormFactor",
+                "unit": ""
+              },
+              "message": "SSD does not fit primary M.2 slot"
+            },
+            {
+              "kind": "require",
+              "left": {
+                "type": "reference",
+                "value": "SystemDisk.Interface",
+                "unit": ""
+              },
+              "operator": "==",
+              "right": {
+                "type": "reference",
+                "value": "Board.PrimaryM2Interface",
+                "unit": ""
+              },
+              "message": "SSD interface mismatch"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        [
+          {
+            "kind": "apply",
+            "ruleset": "RealDesktopChecks"
+          }
+        ]
+      ]
+    }
+  }
+}

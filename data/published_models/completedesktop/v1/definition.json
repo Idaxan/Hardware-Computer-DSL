@@ -1,0 +1,157 @@
+{
+  "name": "CompleteDesktop",
+  "modelType": "Desktop",
+  "fixedComponents": [
+    {
+      "productId": "amd-ryzen-7600",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "amd-ryzen-7600"
+      },
+      "instanceName": "MainCPU",
+      "category": "CPU"
+    },
+    {
+      "productId": "msi-mag-b650-tomahawk-wifi",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "msi-mag-b650-tomahawk-wifi"
+      },
+      "instanceName": "Board",
+      "category": "Motherboard"
+    },
+    {
+      "productId": "samsung-990-pro-1tb",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "samsung-990-pro-1tb"
+      },
+      "instanceName": "SystemDisk",
+      "category": "SSD"
+    },
+    {
+      "productId": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "msi-geforce-rtx-4060-ventus-2x-black-8g-oc"
+      },
+      "instanceName": "Graphics",
+      "category": "GPU"
+    },
+    {
+      "productId": "corsair-cp-9020233",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "corsair-cp-9020233"
+      },
+      "instanceName": "Supply",
+      "category": "PSU"
+    },
+    {
+      "productId": "fractal-pop-air-rgb-black-tg",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "fractal-pop-air-rgb-black-tg"
+      },
+      "instanceName": "Case",
+      "category": "Chassis"
+    },
+    {
+      "productId": "noctua-nh-u12s-redux",
+      "quantity": 1,
+      "instancePrefix": null,
+      "properties": {
+        "ModelRef": "noctua-nh-u12s-redux"
+      },
+      "instanceName": "Cooler",
+      "category": "CPUCooler"
+    }
+  ],
+  "configurationGroups": [
+    {
+      "id": "MemoryChoice",
+      "minSelections": 1,
+      "maxSelections": 1,
+      "options": [
+        {
+          "id": "Basic8",
+          "components": [
+            {
+              "productId": "kingston-kvr48u40bs6-8",
+              "quantity": 1,
+              "instancePrefix": "Memory",
+              "properties": {
+                "ModelRef": "kingston-kvr48u40bs6-8",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "kingston-kvr48u40bs6-8",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Standard16",
+          "components": [
+            {
+              "productId": "kingston-kvr56u46bs8-16",
+              "quantity": 1,
+              "instancePrefix": "Memory",
+              "properties": {
+                "ModelRef": "kingston-kvr56u46bs8-16",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "kingston-kvr56u46bs8-16",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Expanded32",
+          "components": [
+            {
+              "productId": "kingston-kvr56u46bd8-32",
+              "quantity": 1,
+              "instancePrefix": "Memory",
+              "properties": {
+                "ModelRef": "kingston-kvr56u46bd8-32",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            }
+          ],
+          "properties": {
+            "Components": [
+              {
+                "ModelRef": "kingston-kvr56u46bd8-32",
+                "Quantity": 1,
+                "InstancePrefix": "Memory"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
