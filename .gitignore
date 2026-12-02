@@ -16,3 +16,14 @@ hardware_dsl_documentation.zip
 phase4_checkpoint.zip
 ide_step_*_review.zip
 integrations/
+
+# Submission: keep documentation locally, with only the root README tracked.
+/docs/
+/references/
+*.md
+*.rst
+*.pdf
+*.doc
+*.docx
+*.odt
+!/README.md
